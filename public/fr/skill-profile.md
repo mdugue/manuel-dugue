@@ -1,6 +1,6 @@
 ---
 published: 2021-04-20
-updated: 2026-09-23
+updated: 2026-12-05
 ---
 
 # Profil de compétences
@@ -41,6 +41,16 @@ J'intègre des fonctionnalités LLM et des agents sur mesure dans les équipes p
 | **Outils**            | VS Code, Cursor, Git, Docker, Figma                                                      |
 
 ## Projets
+
+### Urahn — depuis 2026
+
+Mon propre logiciel de généalogie pour macOS, Windows et le navigateur, en bêta publique depuis décembre 2026. Les données restent sur l'ordinateur de l'utilisateur : pas de compte, pas de cloud, une source derrière chaque fait. Après des années passées sur les arbres des autres, enfin l'outil que j'aurais toujours voulu avoir.
+
+_Rôle :_ Idée, conception, UX, développement, publication des versions.
+
+_Stack :_ React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app/en/)
 
 ### Fraunhofer Heinrich-Hertz-Institut — depuis 2025
 

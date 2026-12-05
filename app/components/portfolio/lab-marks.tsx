@@ -4,7 +4,7 @@
  * this page ships no geometry pipeline; the note above each constant says where
  * it came from.
  *
- * One drawing language across all three: a single line weight, no panel behind
+ * One drawing language across all of them: a single line weight, no panel behind
  * it, and the only tonal value is a gradient that belongs to the line itself —
  * under it where the subject has ground beneath it, along it where the subject
  * is a path.
@@ -39,6 +39,14 @@ const NEUMARKT =
 const TRACK =
   "M1.6 27.5L3.4 29.2L6 31.7L9.4 34.3L13.4 36L17.8 36.3L22.1 35L26.1 32.6L29.3 30L31.8 28.1L33.4 27.3L34.3 27.5L34.9 28.2L35.6 28.3L36.6 27.3L38.3 24.7L40.8 21.1L44.2 17.2L48.2 13.9L52.5 12L56.9 11.5L60.9 11.8L64.2 12.2L66.7 11.8L68.3 10.2L69.4 7.6L70 4.7L70.6 2.5L71.6 1.6L73.2 2.3L75.7 4.3L78.9 6.7L82.9 8.6L87.2 9.5L91.6 9.2L94.4 11L92.8 10.5L90.4 11.1L87.1 13.3L83.2 16.6L78.9 20.5L74.5 24L70.4 26.3L67 27.2L64.4 27.1L62.6 26.7L61.6 27L60.9 28.5L60.3 31.1L59.4 34.2L57.9 36.9L55.5 38.4L52.3 38.3L48.5 36.8L44.1 34.6L39.8 32.8L35.7 31.9L32.2 32.2L29.5 33.1L27.7 33.9L26.5 33.8L25.9 32.1L25.3 29.1L24.4 25.3L22.9 21.7L20.7 19.1L17.6 17.9L13.7 17.8L9.4 18.1L5 17.9L2.9 17.4";
 
+/** An ancestor chart four generations deep, the shape Urahn's own subject
+ *  takes: one person, two parents, four grandparents, eight great-grandparents,
+ *  each pair bracketed off its child. Drawn from the rule rather than traced
+ *  from a family: the doubling is the subject, and nobody's real tree belongs
+ *  on a portfolio. Generations grow left to right, so the draw-in follows them. */
+const PEDIGREE =
+  "M1 20H24.5M24.5 20V10H48M24.5 20V30H48M48 10V5H71.5M48 10V15H71.5M48 30V25H71.5M48 30V35H71.5M71.5 5V2.5H95M71.5 5V7.5H95M71.5 15V12.5H95M71.5 15V17.5H95M71.5 25V22.5H95M71.5 25V27.5H95M71.5 35V32.5H95M71.5 35V37.5H95";
+
 /**
  * `ground` marks a subject that stands on something — a climb, a street. Its
  * line closes to the baseline and the gradient sits under it. A `path` has no
@@ -48,6 +56,7 @@ const MARKS = {
   bergauf: { d: STELVIO, kind: "ground" },
   bridge: { d: NEUMARKT, kind: "ground" },
   effort: { d: TRACK, kind: "path" },
+  urahn: { d: PEDIGREE, kind: "path" },
 } as const;
 
 export type MarkId = keyof typeof MARKS;

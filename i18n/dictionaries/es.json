@@ -105,6 +105,13 @@
           "title": "Effort",
           "desc": "Cuatro horas sobre la bici merecen más que una captura de pantalla. Entra un GPX, sale un póster.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
+        },
+        "urahn": {
+          "num": "04",
+          "host": "urahn.app",
+          "title": "Urahn",
+          "desc": "¿Quién se casó con quién, y cómo lo sabemos? Un programa de genealogía para Mac, Windows y el navegador: sin cuenta, sin nube, una fuente detrás de cada dato.",
+          "stack": "React · SQLite · GEDCOM · PWA"
         }
       },
       "liveTemplate": "Abiertos hoy: {open} de {total}"
