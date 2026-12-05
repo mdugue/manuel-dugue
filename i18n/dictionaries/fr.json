@@ -108,6 +108,13 @@
           "title": "Effort",
           "desc": "Quatre heures en selle méritent mieux qu’une capture d’écran. GPX en entrée, affiche en sortie.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
+        },
+        "urahn": {
+          "num": "04",
+          "host": "urahn.app",
+          "title": "Urahn",
+          "desc": "Qui a épousé qui, et comment le sait-on ? Un logiciel de généalogie pour Mac, Windows et le navigateur : sans compte, sans cloud, une source derrière chaque fait.",
+          "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
       "liveTemplate": "Ouverts aujourd’hui : {open} sur {total}"

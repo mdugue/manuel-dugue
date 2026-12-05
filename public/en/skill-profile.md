@@ -1,6 +1,6 @@
 ---
 published: 2021-04-20
-updated: 2026-09-22
+updated: 2026-12-05
 ---
 
 # Skill Profile
@@ -41,6 +41,16 @@ Weaving LLM features and custom agents into product teams via MCP, Agent Skills 
 | **Tools**          | VS Code, Cursor, Git, Docker, Figma                                                      |
 
 ## Projects
+
+### Urahn — since 2026
+
+My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app. In the works since November 2026, in public beta since December. The data stays on the user's own computer: no account, no cloud, a source behind every fact. After years spent on other people's family trees, finally the tool I always wanted for the job.
+
+_Role:_ Idea, concept, UX, development, releases.
+
+_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app/en/)
 
 ### Fraunhofer Heinrich-Hertz-Institut — since 2025
 

@@ -1,6 +1,6 @@
 ---
 published: 2021-04-20
-updated: 2026-09-23
+updated: 2026-12-05
 ---
 
 # Perfil de competencias
@@ -41,6 +41,16 @@ Integro funcionalidades LLM y agentes a medida en equipos de producto con MCP, A
 | **Herramientas**    | VS Code, Cursor, Git, Docker, Figma                                                      |
 
 ## Proyectos
+
+### Urahn — desde 2026
+
+Mi propio programa de genealogía para macOS, Windows y el navegador, como app de escritorio con Tauri. En marcha desde noviembre de 2026, en beta pública desde diciembre. Los datos se quedan en el ordenador de quien lo usa: sin cuenta, sin nube, una fuente detrás de cada dato. Tras años con los árboles de otros, por fin la herramienta que siempre quise tener.
+
+_Rol:_ Idea, concepción, UX, desarrollo, publicación de versiones.
+
+_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 y 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app/en/)
 
 ### Fraunhofer Heinrich-Hertz-Institut — desde 2025
 

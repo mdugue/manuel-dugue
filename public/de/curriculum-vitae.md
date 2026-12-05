@@ -1,6 +1,6 @@
 ---
 published: 2021-04-20
-updated: 2026-09-23
+updated: 2026-12-05
 ---
 
 # Lebenslauf
@@ -17,6 +17,7 @@ Resiliente Software-Stacks, automatisierte Qualitätssicherung und KI-native Arb
 - **weg.de (jetzt lastminute.com-Gruppe), 2016–2020.** Relaunch des Buchungsportals, Implementierung der Kernkomponenten, Team-Enablement von zehn Entwicklern und zwei Designern. Weniger Bugs, niedrigere Bounce- und Churn-Raten, schnellere Iteration, u. a. Grundlage für die Übernahme durch lastminute.com.
 - **Barkhausen Institut, seit 2024.** Resiliente Architektur und automatisierte Qualitätssicherung für das interne Portal eines Forschungsinstituts.
 - **Stammbäume, seit 2020.** Familienbaum-Plattform für vier große deutsche Dynastien. Sorgfältige und diskrete Abbildung menschlicher und gesellschaftlicher Komplexität.
+- **Urahn, seit 2026.** Eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri; seit November 2026 in Arbeit, seit Dezember in der öffentlichen Beta. Offline, ohne Konto und ohne Cloud; liest und schreibt GEDCOM 5.5.1 und 7.0. [urahn.app](https://urahn.app)
 - **Fraunhofer Heinrich-Hertz-Institut, seit 2025.** Agent-first-Katalog für 5G-Komponenten mit Lifecycle-Management und feingranularer Autorisierung. Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Stakeholder-Abstimmung.
 
 ## Ausbildung

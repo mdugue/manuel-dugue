@@ -1,6 +1,6 @@
 ---
 published: 2021-04-20
-updated: 2026-09-23
+updated: 2026-12-05
 ---
 
 # Kompetenzprofil
@@ -41,6 +41,16 @@ Coaching zu Themen wie resilienten End-to-End-Stacks, automatisierter Qualitäts
 | **Tools**           | VS Code, Cursor, Git, Docker, Figma                                                      |
 
 ## Projekte
+
+### Urahn — seit 2026
+
+Mein eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri. Seit November 2026 in Arbeit, seit Dezember in der öffentlichen Beta. Die Daten bleiben auf dem eigenen Rechner: kein Konto, keine Cloud, zu jeder Angabe ein Beleg. Nach Jahren mit den Stammbäumen anderer endlich das Werkzeug, das ich mir dabei immer gewünscht habe.
+
+_Rolle:_ Idee, Konzeption, UX, Entwicklung, Releases.
+
+_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 und 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app)
 
 ### Fraunhofer Heinrich-Hertz-Institut — seit 2025
 

@@ -105,6 +105,13 @@
           "title": "Effort",
           "desc": "Vier Stunden im Sattel verdienen mehr als einen Screenshot. GPX rein, Poster raus.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
+        },
+        "urahn": {
+          "num": "04",
+          "host": "urahn.app",
+          "title": "Urahn",
+          "desc": "Wer hat wen geheiratet, und woher weiß man das? Ein Stammbaum-Programm für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einem Beleg zu jeder Angabe.",
+          "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
       "liveTemplate": "Heute befahrbar: {open} von {total}"
