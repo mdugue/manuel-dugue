@@ -89,6 +89,14 @@
     stroke-dashoffset: 0;
   }
 }
+@keyframes lab-sweep {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
 @keyframes lab-fade {
   from {
     opacity: 0;
@@ -102,13 +110,17 @@
    * stop it; opt in explicitly instead. */
   @media (prefers-reduced-motion: no-preference) {
     .lab-draw,
-    .lab-fade {
+    .lab-fade,
+    .lab-sweep {
       animation: lab-draw linear both;
       animation-timeline: view();
       animation-range: entry 10% cover 35%;
     }
     .lab-fade {
       animation-name: lab-fade;
+    }
+    .lab-sweep {
+      animation-name: lab-sweep;
     }
   }
 }

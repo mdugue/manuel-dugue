@@ -44,9 +44,9 @@ const TRACK =
  *  tree is uneven: lines part at different points, some reach further back
  *  than others, and one branch has only a single known ancestor. The lines
  *  share their first stretch, so the trunk reads denser than the branches,
- *  and they draw in together, flowing outwards into the past. Drawn by hand
- *  rather than traced from a family: nobody's real tree belongs on a
- *  portfolio. */
+ *  and a vertical front reveals them, generation by generation, into the
+ *  past. Drawn by hand rather than traced from a family: nobody's real tree
+ *  belongs on a portfolio. */
 const BLOODLINES = [
   "M1 20.4C15.3 20.4 12.7 13.6 27 13.6C40.5 13.6 40.5 7.2 54 7.2C78.6 7.2 70.4 1.4 95 2.6",
   "M1 20.4C15.3 20.4 12.7 13.6 27 13.6C40.5 13.6 40.5 7.2 54 7.2C68.8 7.2 72.2 9.9 87 9.1",
@@ -77,8 +77,11 @@ export type MarkId = keyof typeof MARKS;
  */
 export function LabMark({ id }: { id: MarkId }) {
   const { d, kind } = MARKS[id];
-  // A mark is one line, or several that draw in side by side.
+  // A mark is one line, drawn along its length, or several lines that are
+  // revealed together by a front sweeping left to right, so every line reaches
+  // the same point at the same moment and a short one simply stops.
   const lines: readonly string[] = typeof d === "string" ? [d] : d;
+  const sweep = lines.length > 1;
   const gradientId = `lab-mark-${id}`;
   const onGround = kind === "ground";
 
@@ -124,12 +127,25 @@ export function LabMark({ id }: { id: MarkId }) {
         />
       ) : null}
 
-      {lines.map((line) => (
+      {sweep ? (
+        <g className="lab-sweep">
+          {lines.map((line) => (
+            <path
+              d={line}
+              fill="none"
+              key={line}
+              stroke={`url(#${gradientId})`}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={STROKE}
+            />
+          ))}
+        </g>
+      ) : (
         <path
           className="lab-draw"
-          d={line}
+          d={lines[0]}
           fill="none"
-          key={line}
           pathLength={1}
           stroke={onGround ? "currentColor" : `url(#${gradientId})`}
           strokeLinecap="round"
@@ -137,7 +153,7 @@ export function LabMark({ id }: { id: MarkId }) {
           strokeLinejoin="round"
           strokeWidth={STROKE}
         />
-      ))}
+      )}
     </svg>
   );
 }
