@@ -17,7 +17,7 @@ Integro funcionalidades LLM y agentes a medida en equipos de producto con MCP, A
 - **weg.de (ahora grupo lastminute.com), 2016–2020.** Relanzamiento del portal de reservas, componentes centrales, capacitación de un equipo de diez desarrolladores y dos diseñadores. Menos bugs, rebote y churn a la baja, iteración más rápida, parte de la base para la adquisición por lastminute.com.
 - **Barkhausen Institut, desde 2024.** Arquitectura resiliente y garantía de calidad automatizada para el portal interno de un instituto de investigación.
 - **Árboles genealógicos, desde 2020.** Plataforma para cuatro grandes dinastías alemanas. Tratamiento cuidadoso y discreto de la complejidad humana y social.
-- **Urahn, desde 2026.** Mi propio programa de genealogía para macOS, Windows y el navegador, en beta pública desde diciembre de 2026. Sin conexión, sin cuenta, sin nube; lee y escribe GEDCOM 5.5.1 y 7.0. [urahn.app](https://urahn.app/en/)
+- **Urahn, desde 2026.** Mi propio programa de genealogía para macOS, Windows y el navegador, como app de escritorio con Tauri; en marcha desde noviembre de 2026, en beta pública desde diciembre. Sin conexión, sin cuenta, sin nube; lee y escribe GEDCOM 5.5.1 y 7.0. [urahn.app](https://urahn.app/en/)
 - **Fraunhofer Heinrich-Hertz-Institut, desde 2025.** Catálogo agent-first de componentes 5G con gestión del ciclo de vida y autorización fina. Asesoramiento a tres ingenieros, tres diseñadores y dos responsables de producto: arquitectura, entrega y alineación de interesados.
 
 ## Formación

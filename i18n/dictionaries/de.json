@@ -111,7 +111,7 @@
           "host": "urahn.app",
           "title": "Urahn",
           "desc": "Wer hat wen geheiratet, und woher weiß man das? Ein Stammbaum-Programm für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einem Beleg zu jeder Angabe.",
-          "stack": "React · SQLite · GEDCOM · PWA"
+          "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
       "liveTemplate": "Heute befahrbar: {open} von {total}"

@@ -44,11 +44,11 @@ J'intègre des fonctionnalités LLM et des agents sur mesure dans les équipes p
 
 ### Urahn — depuis 2026
 
-Mon propre logiciel de généalogie pour macOS, Windows et le navigateur, en bêta publique depuis décembre 2026. Les données restent sur l'ordinateur de l'utilisateur : pas de compte, pas de cloud, une source derrière chaque fait. Après des années passées sur les arbres des autres, enfin l'outil que j'aurais toujours voulu avoir.
+Mon propre logiciel de généalogie pour macOS, Windows et le navigateur, en application de bureau Tauri. En chantier depuis novembre 2026, en bêta publique depuis décembre. Les données restent sur l'ordinateur de l'utilisateur : pas de compte, pas de cloud, une source derrière chaque fait. Après des années passées sur les arbres des autres, enfin l'outil que j'aurais toujours voulu avoir.
 
 _Rôle :_ Idée, conception, UX, développement, publication des versions.
 
-_Stack :_ React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
+_Stack :_ Tauri, React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
 
 [urahn.app](https://urahn.app/en/)
 

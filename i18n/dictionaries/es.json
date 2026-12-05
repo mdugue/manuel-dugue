@@ -111,7 +111,7 @@
           "host": "urahn.app",
           "title": "Urahn",
           "desc": "¿Quién se casó con quién, y cómo lo sabemos? Un programa de genealogía para Mac, Windows y el navegador: sin cuenta, sin nube, una fuente detrás de cada dato.",
-          "stack": "React · SQLite · GEDCOM · PWA"
+          "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
       "liveTemplate": "Abiertos hoy: {open} de {total}"

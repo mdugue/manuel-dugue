@@ -44,11 +44,11 @@ Weaving LLM features and custom agents into product teams via MCP, Agent Skills 
 
 ### Urahn — since 2026
 
-My own family-tree program for macOS, Windows and the browser, in public beta since December 2026. The data stays on the user's own computer: no account, no cloud, a source behind every fact. After years spent on other people's family trees, finally the tool I always wanted for the job.
+My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app. In the works since November 2026, in public beta since December. The data stays on the user's own computer: no account, no cloud, a source behind every fact. After years spent on other people's family trees, finally the tool I always wanted for the job.
 
 _Role:_ Idea, concept, UX, development, releases.
 
-_Stack:_ React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
+_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
 
 [urahn.app](https://urahn.app/en/)
 

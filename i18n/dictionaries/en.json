@@ -111,7 +111,7 @@
           "host": "urahn.app",
           "title": "Urahn",
           "desc": "Who married whom, and how do we know? A family-tree program for Mac, Windows and the browser: no account, no cloud, a source behind every fact.",
-          "stack": "React · SQLite · GEDCOM · PWA"
+          "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
       "liveTemplate": "Open today: {open} of {total}"
