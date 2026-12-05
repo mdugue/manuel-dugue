@@ -39,13 +39,22 @@ const NEUMARKT =
 const TRACK =
   "M1.6 27.5L3.4 29.2L6 31.7L9.4 34.3L13.4 36L17.8 36.3L22.1 35L26.1 32.6L29.3 30L31.8 28.1L33.4 27.3L34.3 27.5L34.9 28.2L35.6 28.3L36.6 27.3L38.3 24.7L40.8 21.1L44.2 17.2L48.2 13.9L52.5 12L56.9 11.5L60.9 11.8L64.2 12.2L66.7 11.8L68.3 10.2L69.4 7.6L70 4.7L70.6 2.5L71.6 1.6L73.2 2.3L75.7 4.3L78.9 6.7L82.9 8.6L87.2 9.5L91.6 9.2L94.4 11L92.8 10.5L90.4 11.1L87.1 13.3L83.2 16.6L78.9 20.5L74.5 24L70.4 26.3L67 27.2L64.4 27.1L62.6 26.7L61.6 27L60.9 28.5L60.3 31.1L59.4 34.2L57.9 36.9L55.5 38.4L52.3 38.3L48.5 36.8L44.1 34.6L39.8 32.8L35.7 31.9L32.2 32.2L29.5 33.1L27.7 33.9L26.5 33.8L25.9 32.1L25.3 29.1L24.4 25.3L22.9 21.7L20.7 19.1L17.6 17.9L13.7 17.8L9.4 18.1L5 17.9L2.9 17.4";
 
-/** An ancestor chart four generations deep, the shape Urahn's own subject
- *  takes: one person, two parents, four grandparents, eight great-grandparents,
- *  each pair bracketed off its child. Drawn from the rule rather than traced
- *  from a family: the doubling is the subject, and nobody's real tree belongs
- *  on a portfolio. Generations grow left to right, so the draw-in follows them. */
-const PEDIGREE =
-  "M1 20H24.5M24.5 20V10H48M24.5 20V30H48M48 10V5H71.5M48 10V15H71.5M48 30V25H71.5M48 30V35H71.5M71.5 5V2.5H95M71.5 5V7.5H95M71.5 15V12.5H95M71.5 15V17.5H95M71.5 25V22.5H95M71.5 25V27.5H95M71.5 35V32.5H95M71.5 35V37.5H95";
+/** Urahn's bloodlines: one line from a person to each of their eight
+ *  great-grandparents, branching where the lines part at a parent and a
+ *  grandparent. The lines share their first stretch, so the trunk reads denser
+ *  than the branches, and they draw in together, flowing outwards into the
+ *  past. Drawn from the rule rather than traced from a family: nobody's real
+ *  tree belongs on a portfolio. */
+const BLOODLINES = [
+  "M1 20C15.9 20 13.1 14 28 14C45.6 14 42.4 7.2 60 7.2C79.2 7.2 75.8 2.5 95 2.5",
+  "M1 20C15.9 20 13.1 14 28 14C45.6 14 42.4 7.2 60 7.2C79.2 7.2 75.8 7.5 95 7.5",
+  "M1 20C15.9 20 13.1 14 28 14C45.6 14 42.4 15.8 60 15.8C79.2 15.8 75.8 12.5 95 12.5",
+  "M1 20C15.9 20 13.1 14 28 14C45.6 14 42.4 15.8 60 15.8C79.2 15.8 75.8 17.5 95 17.5",
+  "M1 20C15.9 20 13.1 26 28 26C45.6 26 42.4 24.2 60 24.2C79.2 24.2 75.8 22.5 95 22.5",
+  "M1 20C15.9 20 13.1 26 28 26C45.6 26 42.4 24.2 60 24.2C79.2 24.2 75.8 27.5 95 27.5",
+  "M1 20C15.9 20 13.1 26 28 26C45.6 26 42.4 32.8 60 32.8C79.2 32.8 75.8 32.5 95 32.5",
+  "M1 20C15.9 20 13.1 26 28 26C45.6 26 42.4 32.8 60 32.8C79.2 32.8 75.8 37.5 95 37.5",
+];
 
 /**
  * `ground` marks a subject that stands on something — a climb, a street. Its
@@ -56,7 +65,7 @@ const MARKS = {
   bergauf: { d: STELVIO, kind: "ground" },
   bridge: { d: NEUMARKT, kind: "ground" },
   effort: { d: TRACK, kind: "path" },
-  urahn: { d: PEDIGREE, kind: "path" },
+  urahn: { d: BLOODLINES, kind: "path" },
 } as const;
 
 export type MarkId = keyof typeof MARKS;
@@ -67,6 +76,8 @@ export type MarkId = keyof typeof MARKS;
  */
 export function LabMark({ id }: { id: MarkId }) {
   const { d, kind } = MARKS[id];
+  // A mark is one line, or several that draw in side by side.
+  const lines: readonly string[] = typeof d === "string" ? [d] : d;
   const gradientId = `lab-mark-${id}`;
   const onGround = kind === "ground";
 
@@ -103,23 +114,26 @@ export function LabMark({ id }: { id: MarkId }) {
 
       {onGround ? (
         <path
-          d={`M0 ${PLATE_H}${d.replace("M", "L")}L${PLATE_W} ${PLATE_H}Z`}
+          d={`M0 ${PLATE_H}${lines.join("").replace("M", "L")}L${PLATE_W} ${PLATE_H}Z`}
           className="lab-fade"
           fill={`url(#${gradientId})`}
         />
       ) : null}
 
-      <path
-        className="lab-draw"
-        d={d}
-        fill="none"
-        pathLength={1}
-        stroke={onGround ? "currentColor" : `url(#${gradientId})`}
-        strokeLinecap="round"
-        strokeDasharray={1}
-        strokeLinejoin="round"
-        strokeWidth={STROKE}
-      />
+      {lines.map((line) => (
+        <path
+          className="lab-draw"
+          d={line}
+          fill="none"
+          key={line}
+          pathLength={1}
+          stroke={onGround ? "currentColor" : `url(#${gradientId})`}
+          strokeLinecap="round"
+          strokeDasharray={1}
+          strokeLinejoin="round"
+          strokeWidth={STROKE}
+        />
+      ))}
     </svg>
   );
 }
