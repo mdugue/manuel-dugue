@@ -44,9 +44,9 @@ const TRACK =
  *  tree is uneven: lines part at different points, some reach further back
  *  than others, and one branch has only a single known ancestor. The lines
  *  share their first stretch, so the trunk reads denser than the branches,
- *  and a vertical front reveals them, generation by generation, into the
- *  past. Drawn by hand rather than traced from a family: nobody's real tree
- *  belongs on a portfolio. */
+ *  and they set off one after another from top to bottom, flowing outwards
+ *  into the past. Drawn by hand rather than traced from a family: nobody's
+ *  real tree belongs on a portfolio. */
 const BLOODLINES = [
   "M1 20.4C15.3 20.4 12.7 13.6 27 13.6C40.5 13.6 40.5 7.2 54 7.2C78.6 7.2 70.4 1.4 95 2.6",
   "M1 20.4C15.3 20.4 12.7 13.6 27 13.6C40.5 13.6 40.5 7.2 54 7.2C68.8 7.2 72.2 9.9 87 9.1",
@@ -71,17 +71,24 @@ const MARKS = {
 
 export type MarkId = keyof typeof MARKS;
 
+/** Where each of several lines draws in along the scroll: the same length of
+ *  scroll for every line, each starting a little later than the one above. */
+const STAGGER_STEP = 3;
+const DRAW_SPAN = 24;
+
+function staggeredRange(index: number) {
+  const start = index * STAGGER_STEP;
+  return { animationRange: `cover ${start}% cover ${start + DRAW_SPAN}%` };
+}
+
 /**
  * A project's signature. Purely decorative — the heading and description beside
  * it carry the meaning, so it stays out of the accessibility tree.
  */
 export function LabMark({ id }: { id: MarkId }) {
   const { d, kind } = MARKS[id];
-  // A mark is one line, drawn along its length, or several lines that are
-  // revealed together by a front sweeping left to right, so every line reaches
-  // the same point at the same moment and a short one simply stops.
+  // A mark is one line, or several that start one after another, top first.
   const lines: readonly string[] = typeof d === "string" ? [d] : d;
-  const sweep = lines.length > 1;
   const gradientId = `lab-mark-${id}`;
   const onGround = kind === "ground";
 
@@ -127,33 +134,21 @@ export function LabMark({ id }: { id: MarkId }) {
         />
       ) : null}
 
-      {sweep ? (
-        <g className="lab-sweep">
-          {lines.map((line) => (
-            <path
-              d={line}
-              fill="none"
-              key={line}
-              stroke={`url(#${gradientId})`}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={STROKE}
-            />
-          ))}
-        </g>
-      ) : (
+      {lines.map((line, index) => (
         <path
           className="lab-draw"
-          d={lines[0]}
+          d={line}
           fill="none"
+          key={line}
           pathLength={1}
+          style={lines.length > 1 ? staggeredRange(index) : undefined}
           stroke={onGround ? "currentColor" : `url(#${gradientId})`}
           strokeLinecap="round"
-          strokeDasharray={1}
+          strokeDasharray="1 2"
           strokeLinejoin="round"
           strokeWidth={STROKE}
         />
-      )}
+      ))}
     </svg>
   );
 }
