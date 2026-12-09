@@ -1,5 +1,6 @@
 "use client";
 
+import { Button } from "@ui-sdk/react/button";
 import { DialogClose } from "@ui-sdk/react/dialog";
 import { useState } from "react";
 
@@ -28,18 +29,19 @@ export function DocSheetToolbar({
     <div className="bg-paper sticky top-0 z-10 -mx-18 mb-10 flex min-h-16 items-center justify-between gap-4 px-18 py-3 max-md:-mx-6 max-md:px-6">
       <div className="min-w-0">{lead}</div>
       <div className="flex items-center gap-2">
-        <a
+        <Button
           className="doc-pdf bg-accent text-paper hover:bg-ink focus-visible:outline-accent inline-flex h-10 items-center gap-2.5 px-4 font-mono text-xs tracking-[0.12em] whitespace-nowrap uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-3"
           data-dropping={dropping || undefined}
-          href={pdfHref}
           onAnimationEnd={() => {
             setDropping(false);
           }}
           onClick={() => {
             setDropping(true);
           }}
-          rel="noopener noreferrer"
-          target="_blank"
+          render={
+            // oxlint-disable-next-line jsx-a11y/control-has-associated-label -- the Button's children label it.
+            <a href={pdfHref} rel="noopener noreferrer" target="_blank" />
+          }
         >
           <svg
             aria-hidden="true"
@@ -57,7 +59,7 @@ export function DocSheetToolbar({
             <path d="M1.5 12.5h11" />
           </svg>
           {downloadLabel}
-        </a>
+        </Button>
         {close}
       </div>
       <span aria-hidden="true" className="doc-progress" />

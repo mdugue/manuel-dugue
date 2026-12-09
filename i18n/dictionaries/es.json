@@ -38,6 +38,7 @@
         "curiosity": "Lo que quiero averiguar"
       },
       "cycle": "Siguiente capítulo",
+      "picker": "Elegir un modelo",
       "errorRetry": "No ha funcionado. ¿Intentarlo de nuevo?",
       "modelLabel": "modelo:",
       "tooltip": {
@@ -47,7 +48,11 @@
       },
       "photoCaption": "Foto · no generada",
       "photoAlt": "Retrato de Manuel Dugué",
-      "fallback": "Desde 2004 desarrollo software con el que a la gente le gusta trabajar.\n\nEn Estino hago legibles las señales de vehículos comerciales. En el Fraunhofer HHI diseño una arquitectura en la que también pueden trabajar agentes de código."
+      "fallback": "Desde 2004 desarrollo software con el que a la gente le gusta trabajar.\n\nEn Estino hago legibles las señales de vehículos comerciales. En el Fraunhofer HHI diseño una arquitectura en la que también pueden trabajar agentes de código.",
+      "toast": {
+        "title": "Nuevo capítulo de {model}",
+        "undo": "Deshacer"
+      }
     },
     "docs": {
       "label": "Documentos",

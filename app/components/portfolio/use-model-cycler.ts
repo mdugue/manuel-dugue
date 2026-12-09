@@ -8,11 +8,12 @@ import type { AiModelId } from "@/i18n/ai-models";
 const MODEL_COUNT = aiModels.length;
 
 /**
- * Cycles through the models. The first model is requested on mount unless
- * `requestOnMount` is false, for when the server already rendered its text.
+ * Cycles through the models, or picks one. The first model is requested on
+ * mount unless `requestOnMount` is false, for when the server already rendered
+ * its text. A change a person asks for says which model it moves `from`.
  */
 export function useModelCycler(
-  onModelChange: (_model: AiModelId) => void,
+  onModelChange: (_model: AiModelId, _from?: AiModelId) => void,
   { requestOnMount = true }: { requestOnMount?: boolean } = {}
 ) {
   const [modelIndex, setModelIndex] = useState(0);
@@ -36,11 +37,27 @@ export function useModelCycler(
     }
   }, [currentModel, requestOnMount]);
 
+  const select = (id: AiModelId) => {
+    const index = aiModels.findIndex((m) => m.id === id);
+    if (index === -1 || !currentModel) {
+      return;
+    }
+    setModelIndex(index);
+    onModelChange(id, currentModel.id);
+  };
+
   const regenerate = () => {
-    setModelIndex(nextIndex);
     const model = aiModels[nextIndex];
     if (model) {
-      onModelChange(model.id);
+      select(model.id);
+    }
+  };
+
+  /** Shows `id` as the current model again without requesting a text. */
+  const restore = (id: AiModelId) => {
+    const index = aiModels.findIndex((m) => m.id === id);
+    if (index !== -1) {
+      setModelIndex(index);
     }
   };
 
@@ -50,5 +67,5 @@ export function useModelCycler(
     throw new Error("useModelCycler: invalid model index");
   }
 
-  return { currentModel, nextModel, position, regenerate };
+  return { currentModel, nextModel, position, regenerate, restore, select };
 }

@@ -111,26 +111,31 @@ export function AiControls({
   disabled,
   tooltip,
   className,
+  lead,
 }: {
-  modelId: string;
-  modelLabel: string;
-  position: string;
+  modelId?: string;
+  modelLabel?: string;
+  position?: string;
   cycleLabel: string;
   onRegenerate: () => void;
   disabled: boolean;
   tooltip: RegenerateTooltip;
   className?: string;
+  /** Takes the place of the model and position line, like a model picker. */
+  lead?: React.ReactNode;
 }) {
   return (
     <div
       className={`text-ink-faint text-nano tracking-label flex flex-wrap items-center justify-between gap-4 font-mono uppercase ${className}`}
     >
-      <div className="flex flex-wrap gap-4.5">
-        <span>
-          {modelLabel} {modelId}
-        </span>
-        <span>{position}</span>
-      </div>
+      {lead ?? (
+        <div className="flex flex-wrap gap-4.5">
+          <span>
+            {modelLabel} {modelId}
+          </span>
+          <span>{position}</span>
+        </div>
+      )}
       <Tooltip closeDelay={80} delay={250}>
         <TooltipTrigger
           className="border-rule font-inherit text-ink-soft tracking-label hover:border-accent hover:text-accent focus-visible:border-accent focus-visible:text-accent focus-visible:outline-accent inline-flex cursor-pointer items-center gap-2 border bg-none px-3.5 py-2 uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 data-disabled:cursor-not-allowed data-disabled:opacity-40"
