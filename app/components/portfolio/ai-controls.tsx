@@ -1,6 +1,7 @@
 "use client";
 
-import { Tooltip } from "@base-ui/react";
+import { Button } from "@ui-sdk/react/button";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@ui-sdk/react/tooltip";
 import { useSyncExternalStore } from "react";
 
 import type { Locale } from "@/i18n/config";
@@ -130,28 +131,29 @@ export function AiControls({
         </span>
         <span>{position}</span>
       </div>
-      <Tooltip.Provider closeDelay={80} delay={250}>
-        <Tooltip.Root>
-          <Tooltip.Trigger
-            className="border-rule font-inherit text-ink-soft tracking-label hover:border-accent hover:text-accent focus-visible:border-accent focus-visible:text-accent focus-visible:outline-accent inline-flex cursor-pointer items-center gap-2 border bg-none px-3.5 py-2 uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40"
-            disabled={disabled}
-            onClick={onRegenerate}
-            type="button"
-          >
-            <span aria-hidden="true" className="text-[13px]">
-              ↻
-            </span>
-            {cycleLabel}
-          </Tooltip.Trigger>
-          <Tooltip.Portal>
-            <Tooltip.Positioner side="top" sideOffset={10}>
-              <Tooltip.Popup className="border-rule bg-paper text-ink-faint tracking-label max-w-70 origin-(--transform-origin) border px-4 py-3 font-mono text-[10.5px] leading-[1.55] uppercase shadow-[0_10px_30px_-12px_rgba(30,22,14,0.25)] transition-[transform,opacity] duration-150 data-ending-style:scale-95 data-ending-style:opacity-0 data-starting-style:scale-95 data-starting-style:opacity-0">
-                <RegenerateTooltipContent {...tooltip} />
-              </Tooltip.Popup>
-            </Tooltip.Positioner>
-          </Tooltip.Portal>
-        </Tooltip.Root>
-      </Tooltip.Provider>
+      <Tooltip closeDelay={80} delay={250} type="description">
+        <TooltipTrigger
+          className="border-rule font-inherit text-ink-soft tracking-label hover:border-accent hover:text-accent focus-visible:border-accent focus-visible:text-accent focus-visible:outline-accent inline-flex cursor-pointer items-center gap-2 border bg-none px-3.5 py-2 uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 data-disabled:cursor-not-allowed data-disabled:opacity-40"
+          render={
+            <Button
+              disabled={disabled}
+              focusableWhenDisabled
+              onClick={onRegenerate}
+            />
+          }
+        >
+          <span aria-hidden="true" className="text-[13px]">
+            ↻
+          </span>
+          {cycleLabel}
+        </TooltipTrigger>
+        <TooltipContent
+          className="border-rule bg-paper text-ink-faint tracking-label max-w-70 origin-(--transform-origin) border px-4 py-3 font-mono text-[10.5px] leading-[1.55] uppercase shadow-[0_10px_30px_-12px_rgba(30,22,14,0.25)] transition-[scale,opacity] duration-150 data-ending-style:scale-95 data-ending-style:opacity-0 data-instant:transition-none data-starting-style:scale-95 data-starting-style:opacity-0"
+          sideOffset={10}
+        >
+          <RegenerateTooltipContent {...tooltip} />
+        </TooltipContent>
+      </Tooltip>
     </div>
   );
 }

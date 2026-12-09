@@ -1,13 +1,8 @@
 "use client";
 
+import { Dialog, DialogBackdrop, DialogContent } from "@ui-sdk/react/dialog";
 import { useRouter } from "next/navigation";
-import {
-  useEffect,
-  useEffectEvent,
-  useRef,
-  useState,
-  ViewTransition,
-} from "react";
+import { useState, ViewTransition } from "react";
 
 import type { Locale } from "@/i18n/config";
 
@@ -22,14 +17,11 @@ interface Labels {
   escHint: string;
 }
 
-/** Marks the modal's own top-level nodes, which stay interactive while the
- *  rest of the page is made inert. */
-const MODAL_ATTR = "data-doc-modal";
-
 /**
- * The document sheet over the home page. Rendered in place rather than through
- * a portal: the sheet has to be in the DOM in the same commit as the
- * navigation, or the card on the home page has nothing to morph into.
+ * The document sheet over the home page, as a ui-sdk Dialog that stays open
+ * while its route is mounted: closing it is a navigation. It renders in place,
+ * not through a portal, so the sheet is in the DOM in the same commit as the
+ * navigation and the card on the home page has something to morph into.
  */
 export function DocSheetModal({
   lang,
@@ -53,7 +45,6 @@ export function DocSheetModal({
   updatedLine?: UpdatedLine;
 }) {
   const router = useRouter();
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [escPressed, setEscPressed] = useState(false);
 
   const close = () => {
@@ -65,75 +56,35 @@ export function DocSheetModal({
     }
   };
 
-  // Esc and a click beside the sheet close it. Listeners rather than JSX
-  // handlers, since the dialog element itself is not a control.
-  const onDismiss = useEffectEvent(close);
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setEscPressed(true);
-        onDismiss();
-      }
-    };
-    const onClick = (event: MouseEvent) => {
-      if (event.target === dialog) {
-        onDismiss();
-      }
-    };
-    document.addEventListener("keydown", onKeyDown);
-    dialog?.addEventListener("click", onClick);
-    return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      dialog?.removeEventListener("click", onClick);
-    };
-  }, []);
-
-  // Modal behaviour without a portal: everything else on the page goes inert,
-  // the page stops scrolling underneath, focus moves into the sheet.
-  useEffect(() => {
-    const root = document.documentElement;
-    const scrollbar = window.innerWidth - root.clientWidth;
-    const { overflow, paddingRight } = document.body.style;
-    document.body.style.overflow = "hidden";
-    document.body.style.paddingRight = `${scrollbar}px`;
-
-    const inerted: Element[] = [];
-    for (const el of document.body.children) {
-      if (!(el.hasAttribute(MODAL_ATTR) || el.hasAttribute("inert"))) {
-        el.setAttribute("inert", "");
-        inerted.push(el);
-      }
-    }
-    dialogRef.current?.focus({ preventScroll: true });
-
-    return () => {
-      document.body.style.overflow = overflow;
-      document.body.style.paddingRight = paddingRight;
-      for (const el of inerted) {
-        el.removeAttribute("inert");
-      }
-    };
-  }, []);
-
   return (
-    <>
+    <Dialog
+      closeOnOutsidePress
+      onOpenChange={(open, details) => {
+        if (open) {
+          return;
+        }
+        if (details.reason === "escape-key") {
+          setEscPressed(true);
+        }
+        close();
+      }}
+      open
+    >
       <ViewTransition default="none" enter="doc-scrim-in" exit="doc-scrim-out">
-        <div
-          aria-hidden="true"
-          className="doc-scrim fixed inset-0 z-[100] bg-[rgba(30,22,14,0.55)] [backdrop-filter:blur(4px)] [-webkit-backdrop-filter:blur(4px)]"
-          data-doc-modal
-        />
+        <DialogBackdrop className="doc-scrim fixed inset-0 bg-[rgba(30,22,14,0.55)] [backdrop-filter:blur(4px)] [-webkit-backdrop-filter:blur(4px)]" />
       </ViewTransition>
       <ViewTransition default="none" enter="doc-sheet-in" exit="doc-sheet-out">
-        <dialog
+        <DialogContent
           aria-labelledby="doc-sheet-title"
-          aria-modal="true"
-          className="fixed inset-0 z-[101] m-0 flex size-full max-h-none max-w-none items-start justify-center overflow-y-auto overscroll-contain border-0 bg-transparent p-0 text-inherit outline-none"
-          data-doc-modal
-          open
-          ref={dialogRef}
-          tabIndex={-1}
+          className="fixed inset-0 m-0 flex size-full max-h-none max-w-none items-start justify-center overflow-y-auto overscroll-contain border-0 bg-transparent p-0 text-inherit outline-none"
+          initialFocus="content"
+          onClick={(event) => {
+            // The content fills the viewport around the sheet, so a press
+            // beside the sheet lands on it rather than on the backdrop.
+            if (event.target === event.currentTarget) {
+              close();
+            }
+          }}
         >
           <ViewTransition
             default="none"
@@ -149,7 +100,7 @@ export function DocSheetModal({
               title={title}
               toolbar={
                 <DocSheetToolbar
-                  close={<CloseButton label={labels.close} onClick={close} />}
+                  close={<CloseButton label={labels.close} />}
                   downloadLabel={labels.download}
                   lead={<EscHint pressed={escPressed} text={labels.escHint} />}
                   pdfHref={pdfHref}
@@ -160,8 +111,8 @@ export function DocSheetModal({
               {children}
             </DocSheetChrome>
           </ViewTransition>
-        </dialog>
+        </DialogContent>
       </ViewTransition>
-    </>
+    </Dialog>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { DialogClose } from "@ui-sdk/react/dialog";
 import { useState } from "react";
 
 const ESC_KEY = /^(?<before>.*?)(?<key>Esc|Échap)(?<after>.*)$/u;
@@ -83,21 +84,14 @@ export function EscHint({ text, pressed }: { text: string; pressed: boolean }) {
   );
 }
 
-/** Square close button with a drawn cross that sits dead centre (the old
- *  `×` glyph rode on the font's baseline). The cross turns a quarter on hover. */
-export function CloseButton({
-  label,
-  onClick,
-}: {
-  label: string;
-  onClick: () => void;
-}) {
+/** The dialog's close part: a square button with a drawn cross that sits dead
+ *  centre (the old `×` glyph rode on the font's baseline). The cross turns a
+ *  quarter on hover. Only valid inside a ui-sdk Dialog. */
+export function CloseButton({ label }: { label: string }) {
   return (
-    <button
+    <DialogClose
       aria-label={label}
       className="doc-close border-rule text-ink hover:border-ink hover:bg-ink hover:text-paper focus-visible:outline-accent inline-flex size-10 shrink-0 cursor-pointer items-center justify-center border bg-transparent p-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-3"
-      onClick={onClick}
-      type="button"
     >
       <svg
         aria-hidden="true"
@@ -110,6 +104,6 @@ export function CloseButton({
       >
         <path d="M2 2l10 10M12 2 2 12" />
       </svg>
-    </button>
+    </DialogClose>
   );
 }
