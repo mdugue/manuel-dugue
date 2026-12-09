@@ -58,11 +58,7 @@ export function DocSheetModal({
 
   return (
     <Dialog
-      closeOnOutsidePress
-      onOpenChange={(open, details) => {
-        if (open) {
-          return;
-        }
+      onOpenChange={(_open, details) => {
         if (details.reason === "escape-key") {
           setEscPressed(true);
         }
@@ -80,8 +76,10 @@ export function DocSheetModal({
           initialFocus="content"
           onClick={(event) => {
             // The content fills the viewport around the sheet, so a press
-            // beside the sheet lands on it rather than on the backdrop.
-            if (event.target === event.currentTarget) {
+            // beside the sheet lands on it, never on the backdrop. A text
+            // selection dragged out of the sheet ends here too: keep it open.
+            const selecting = !(window.getSelection()?.isCollapsed ?? true);
+            if (event.target === event.currentTarget && !selecting) {
               close();
             }
           }}
