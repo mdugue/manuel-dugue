@@ -51,11 +51,7 @@
       },
       "photoCaption": "Photo · non générée",
       "photoAlt": "Portrait de Manuel Dugué",
-      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je conçois une architecture dans laquelle des agents de code peuvent aussi travailler.",
-      "toast": {
-        "title": "Nouveau chapitre de {model}",
-        "undo": "Annuler"
-      }
+      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je conçois une architecture dans laquelle des agents de code peuvent aussi travailler."
     },
     "docs": {
       "label": "Documents",
