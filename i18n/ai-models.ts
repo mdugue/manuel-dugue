@@ -1,7 +1,7 @@
 export const aiModels = [
   {
-    id: "openai/gpt-6.1-sol",
-    label: "GPT-6.1 Sol",
+    id: "openai/gpt-6.2-sol",
+    label: "GPT-6.2 Sol",
   },
   {
     id: "anthropic/claude-sonnet-5.5",
