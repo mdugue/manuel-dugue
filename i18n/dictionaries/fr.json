@@ -41,6 +41,7 @@
         "curiosity": "Ce que je cherche à savoir"
       },
       "cycle": "Chapitre suivant",
+      "picker": "Choisir un modèle",
       "errorRetry": "Ça n'a pas marché. Réessayer ?",
       "modelLabel": "modèle :",
       "tooltip": {

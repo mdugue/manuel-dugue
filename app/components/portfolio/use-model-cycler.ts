@@ -8,8 +8,9 @@ import type { AiModelId } from "@/i18n/ai-models";
 const MODEL_COUNT = aiModels.length;
 
 /**
- * Cycles through the models. The first model is requested on mount unless
- * `requestOnMount` is false, for when the server already rendered its text.
+ * Cycles through the models, or picks one. The first model is requested on
+ * mount unless `requestOnMount` is false, for when the server already rendered
+ * its text.
  */
 export function useModelCycler(
   onModelChange: (_model: AiModelId) => void,
@@ -36,11 +37,19 @@ export function useModelCycler(
     }
   }, [currentModel, requestOnMount]);
 
+  const select = (id: AiModelId) => {
+    const index = aiModels.findIndex((m) => m.id === id);
+    if (index === -1) {
+      return;
+    }
+    setModelIndex(index);
+    onModelChange(id);
+  };
+
   const regenerate = () => {
-    setModelIndex(nextIndex);
     const model = aiModels[nextIndex];
     if (model) {
-      onModelChange(model.id);
+      select(model.id);
     }
   };
 
@@ -50,5 +59,5 @@ export function useModelCycler(
     throw new Error("useModelCycler: invalid model index");
   }
 
-  return { currentModel, nextModel, position, regenerate };
+  return { currentModel, nextModel, position, regenerate, select };
 }

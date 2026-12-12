@@ -1,5 +1,6 @@
 "use client";
 
+import { Button } from "@ui-sdk/react/button";
 import type { Route } from "next";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -37,6 +38,7 @@ function Named({
  * A document card that lifts off the page and becomes the sheet. While its
  * document is open the card hands its view-transition names to the sheet and
  * leaves a dashed outline behind, the spot the sheet flies back to on close.
+ * A ui-sdk Button rendered as the link, so a browser agent can open it.
  */
 export function DocCard({
   href,
@@ -53,12 +55,10 @@ export function DocCard({
 
   return (
     <Named active={!open} name={docSheetName(slug)} share="doc-morph">
-      <Link
+      <Button
         className="doc-card border-rule bg-paper hover:border-accent focus-visible:border-accent focus-visible:outline-accent relative flex min-h-55 cursor-pointer flex-col gap-5 border px-7 pt-7 pb-6 text-left text-inherit transition-[translate,border-color,box-shadow] duration-[250ms] hover:-translate-y-0.5 focus-visible:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2"
         data-lifted={open || undefined}
-        href={href}
-        prefetch
-        transitionTypes={["doc-open"]}
+        render={<Link href={href} prefetch transitionTypes={["doc-open"]} />}
       >
         <div className="text-ink-faint text-nano font-mono tracking-[0.18em] uppercase">
           {kicker} · {card.num}
@@ -77,7 +77,7 @@ export function DocCard({
             →
           </span>
         </div>
-      </Link>
+      </Button>
     </Named>
   );
 }
