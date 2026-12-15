@@ -1,11 +1,17 @@
 "use client";
 
+import { Button } from "@ui-sdk/react/button";
 import type { Route } from "next";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
-import { localeGreetings, localeLabels, locales } from "@/i18n/config";
+import {
+  localeGreetings,
+  localeLabels,
+  localeNames,
+  locales,
+} from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { swapLang } from "@/i18n/swap-lang";
@@ -98,11 +104,11 @@ export function SideRail({
           className="text-nano flex flex-col items-center gap-0.5 font-mono tracking-widest"
         >
           {locales.map((code) => (
-            <Link
+            <Button
               aria-current={lang === code ? "true" : undefined}
+              aria-label={localeNames[code]}
               className="text-ink-faint hover:text-ink focus-visible:outline-accent data-[active=true]:text-accent data-[active=true]:before:bg-accent relative px-1.5 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 data-[active=true]:before:absolute data-[active=true]:before:top-1/2 data-[active=true]:before:-left-1 data-[active=true]:before:h-[3px] data-[active=true]:before:w-[3px] data-[active=true]:before:-translate-y-1/2 data-[active=true]:before:rounded-full data-[active=true]:before:content-['']"
               data-active={lang === code}
-              href={swapLang(current, code)}
               key={code}
               lang={code}
               onBlur={fadeGreeting}
@@ -113,10 +119,12 @@ export function SideRail({
                 greet(code);
               }}
               onMouseLeave={fadeGreeting}
-              prefetch={prefetch}
+              render={
+                <Link href={swapLang(current, code)} prefetch={prefetch} />
+              }
             >
               {localeLabels[code]}
-            </Link>
+            </Button>
           ))}
         </nav>
         {/* Fixed height, so the greeting never moves the rail. */}
@@ -162,17 +170,17 @@ export function MobileBar({
         className="text-micro tracking-label-tight flex gap-0.5 font-mono"
       >
         {locales.map((code) => (
-          <Link
+          <Button
             aria-current={lang === code ? "true" : undefined}
+            aria-label={localeNames[code]}
             className="text-ink-faint focus-visible:outline-accent data-[active=true]:text-accent px-1.5 py-1 focus-visible:outline-2 focus-visible:outline-offset-2"
             data-active={lang === code}
-            href={swapLang(current, code)}
             key={code}
             lang={code}
-            prefetch={prefetch}
+            render={<Link href={swapLang(current, code)} prefetch={prefetch} />}
           >
             {localeLabels[code]}
-          </Link>
+          </Button>
         ))}
       </nav>
     </header>

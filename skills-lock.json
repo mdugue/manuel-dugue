@@ -42,6 +42,13 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "ui-sdk": {
+      "commit": "b9eb6c018ba99636eca2150f9952285210bf39a9",
+      "computedHash": "5538091cb01d665527d95b848318c7653bce8dcbda85875660f8fe1286ca4c27",
+      "skillPath": "packages/core/skills/ui-sdk/SKILL.md",
+      "source": "vercel-labs/ui",
+      "sourceType": "github"
+    },
     "ultracite": {
       "commit": "3005ae545f33ee7431d6d54524a420ee38eb433f",
       "computedHash": "3d6db81e34b5bb93ace2a8a39f0c58310e0be607f5fccab19ca27612c8f28e28",

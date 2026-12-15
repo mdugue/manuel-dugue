@@ -1,6 +1,11 @@
 "use client";
 
 import { useCompletion } from "@ai-sdk/react";
+import {
+  ScrollArea,
+  ScrollAreaContent,
+  ScrollAreaViewport,
+} from "@ui-sdk/react/scroll-area";
 import { useRef, useState } from "react";
 
 import type { AiModelId } from "@/i18n/ai-models";
@@ -10,6 +15,7 @@ import { selfPresentationAngle } from "@/lib/self-presentation-angle";
 import type { SelfPresentationAngle } from "@/lib/self-presentation-angle";
 
 import { AiControls } from "./ai-controls";
+import { ModelPicker } from "./model-picker";
 import { SectionHead } from "./section-head";
 import { useAiCacheStatuses } from "./use-ai-cache-statuses";
 import { useModelCycler } from "./use-model-cycler";
@@ -59,9 +65,11 @@ export function SelfPresentationClient({
     void complete("", { body: { lang, model } });
   };
 
-  const { currentModel, nextModel, position, regenerate } = useModelCycler(
+  const { currentModel, nextModel, regenerate, select } = useModelCycler(
     onModelChange,
-    { requestOnMount: initialAngle === undefined }
+    {
+      requestOnMount: initialAngle === undefined,
+    }
   );
 
   return (
@@ -83,19 +91,34 @@ export function SelfPresentationClient({
           </h3>
         ) : null}
 
-        <p
-          aria-busy={isLoading}
-          aria-live="polite"
-          className="font-display text-ink m-0 min-h-[7em] text-[clamp(19px,1.75vw,24px)] leading-[1.55] whitespace-pre-line"
+        {/* Follows a streaming chapter to its last line, and lets go as
+            soon as the reader scrolls back up. */}
+        <ScrollArea
+          className="after:from-paper relative max-h-[min(60vh,32rem)] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:h-[min(2rem,var(--scroll-area-overflow-y-end))] after:bg-linear-to-t after:content-['']"
+          stickToEnd={isLoading}
         >
-          {completion ?? initialText}
-          {isLoading ? (
-            <span
-              aria-hidden="true"
-              className="animate-pulse-dot bg-accent ml-1.5 inline-block h-[0.45em] w-[0.45em] rounded-full align-middle motion-reduce:hidden"
-            />
-          ) : null}
-        </p>
+          <ScrollAreaViewport
+            aria-label={self.heading}
+            className="max-h-[inherit] overscroll-contain"
+            render={<section />}
+          >
+            <ScrollAreaContent>
+              <p
+                aria-busy={isLoading}
+                aria-live="polite"
+                className="font-display text-ink m-0 min-h-[7em] text-[clamp(19px,1.75vw,24px)] leading-[1.55] whitespace-pre-line"
+              >
+                {completion ?? initialText}
+                {isLoading ? (
+                  <span
+                    aria-hidden="true"
+                    className="animate-pulse-dot bg-accent ml-1.5 inline-block h-[0.45em] w-[0.45em] rounded-full align-middle motion-reduce:hidden"
+                  />
+                ) : null}
+              </p>
+            </ScrollAreaContent>
+          </ScrollAreaViewport>
+        </ScrollArea>
 
         {error || endedEmpty ? (
           <p
@@ -110,10 +133,15 @@ export function SelfPresentationClient({
           className="border-rule mt-7 border-t border-dashed pt-5"
           cycleLabel={self.cycle}
           disabled={isLoading}
-          modelId={currentModel.id}
-          modelLabel={self.modelLabel}
+          lead={
+            <ModelPicker
+              disabled={isLoading}
+              label={self.picker}
+              onSelect={select}
+              value={currentModel.id}
+            />
+          }
           onRegenerate={regenerate}
-          position={position}
           tooltip={{
             labels: self.tooltip,
             locale: lang,

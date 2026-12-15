@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { AgentBridge } from "@/app/components/agent-bridge";
 import { Analytics } from "@/app/components/analytics";
 import { ConsoleHello } from "@/app/components/console-hello";
 import { fontVariables } from "@/app/fonts";
@@ -55,6 +56,7 @@ export default async function RootLayout({
         {children}
         {modal}
         <Analytics />
+        <AgentBridge />
         <ConsoleHello message={dict.portfolio.console} />
       </body>
     </html>

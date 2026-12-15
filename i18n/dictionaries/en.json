@@ -38,6 +38,7 @@
         "curiosity": "What I want to find out"
       },
       "cycle": "Next chapter",
+      "picker": "Choose a model",
       "errorRetry": "That didn't work. Try again?",
       "modelLabel": "model:",
       "tooltip": {

@@ -18,6 +18,14 @@ This project runs on **Bun** (version pinned in `packageManager` in `package.jso
 
 [Ultracite](https://ultracite.ai) presets on top of `oxlint` + `oxfmt` (`oxlint.config.ts`, `oxfmt.config.ts`), with type-aware rules via `oxlint-tsgolint` (`options.typeAware`). `bun run lint` runs `ultracite check` (lint + format check), `bun run fix` runs `ultracite fix`. There is no Biome, ESLint or Prettier. The type-aware rules read `.next/types` (typed routes), so run `next typegen` (or `next build`/`next dev`) once before linting or type-checking a fresh clone. `bun run typecheck` type-checks with `bun check`. The `typescript` package stays installed: `next build` refuses to run without it, and editors use it.
 
+## UI components: ui-sdk
+
+Interactive UI is built on [ui-sdk](https://ui-sdk.dev) (`@ui-sdk/react` + `@ui-sdk/core`, from `vercel-labs/ui`): behaviors and unstyled parts, styled here with Tailwind through `data-slot` and state attributes (`data-open`, `data-starting-style`, `data-disabled`, …). There is no shadcn/ui, Base UI or Radix. Before using ui-sdk, follow the `ui-sdk` skill (`.agents/skills/ui-sdk`) and read `node_modules/@ui-sdk/react/docs/llms.txt`, then only the component pages you need. To build a component ui-sdk doesn't ship, also search `node_modules/@ui-sdk/react/docs/core.md` by heading and read `rendering.md` next to it.
+
+- Import each component from its own entry (`@ui-sdk/react/dialog`), never a package root. `@import "@ui-sdk/core/layer.css"` stays the first line of `app/globals.css`.
+- Popups render in place and use the top layer: no portals. The document sheet (`app/components/modal.tsx`) depends on that, because the View Transition morph needs the dialog in the DOM in the same commit as the navigation.
+- `app/components/agent-bridge.tsx` offers the page's ui-sdk components to a browser agent through WebMCP. Only ui-sdk parts show up there, so an action a person can take should be one of ours (`Button`, `DialogClose`, …), not a bare `<button>`. Mark anything an agent must not do alone with `data-agent-confirm`.
+
 # Ultracite Code Standards
 
 This project uses **Ultracite**, a zero-config preset that enforces strict code quality standards through automated formatting and linting.
