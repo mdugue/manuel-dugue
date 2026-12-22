@@ -8,7 +8,7 @@ import type { ModelMessage } from "ai";
 
 import { readMarkdownSource } from "@/app/components/markdown-source";
 import {
-  aiModelReasoning,
+  aiModelSettings,
   aiModelsThatReviseDraft,
   isAiModelId,
 } from "@/i18n/ai-models";
@@ -40,11 +40,10 @@ async function writeDraft(options: {
   instructions: string;
   messages: ModelMessage[];
   model: AiModelId;
-  reasoning: (typeof aiModelReasoning)[AiModelId];
-  temperature: number;
 }): Promise<string> {
   try {
     const { text } = await generateText({
+      ...aiModelSettings[options.model],
       ...options,
       timeout: DRAFT_TIMEOUT_MS,
     });
@@ -124,8 +123,6 @@ export async function POST(req: Request) {
   ]);
 
   const instructions = buildSelfPresentationInstructions(locale, angle, focus);
-  const reasoning = aiModelReasoning[model];
-  const temperature = 0.85;
   const messages: ModelMessage[] = [
     {
       content: buildSelfPresentationPrompt(locale, angle, {
@@ -137,13 +134,7 @@ export async function POST(req: Request) {
     },
   ];
   const draft = aiModelsThatReviseDraft.has(model)
-    ? await writeDraft({
-        instructions,
-        messages,
-        model,
-        reasoning,
-        temperature,
-      })
+    ? await writeDraft({ instructions, messages, model })
     : "";
   if (draft) {
     messages.push(
@@ -153,6 +144,7 @@ export async function POST(req: Request) {
   }
 
   const result = streamText({
+    ...aiModelSettings[model],
     instructions,
     messages,
     model,
@@ -168,8 +160,6 @@ export async function POST(req: Request) {
         variant: angle,
       });
     },
-    reasoning,
-    temperature,
   });
 
   return createTextStreamResponse({

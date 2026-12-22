@@ -4,6 +4,8 @@ import next from "ultracite/oxlint/next";
 import react from "ultracite/oxlint/react";
 
 export default defineConfig({
+  // Oxlint doesn't inherit `env` through `extends`.
+  env: core.env,
   extends: [core, next, react],
   ignorePatterns: [
     ...(core.ignorePatterns ?? []),
