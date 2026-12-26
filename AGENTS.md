@@ -12,7 +12,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Runtime
 
-This project runs on **Bun** (version pinned in `packageManager` in `package.json`). Bun is the package manager (`bun.lock`; there is no `package-lock.json`), `dev`/`build`/`start` run Next.js on the Bun runtime (`bun --bun next …`), and Vercel runs the Functions on Bun (`bunVersion` in `vercel.json`). Use `bun`/`bunx`, never `npm`/`npx`. Next.js 16.3 failed under the Bun runtime (`Expected CommonJS module to have a function wrapper` during "Collecting page data"); Next.js 16.4 with Bun 1.4.4 (and 16.5 with Bun 1.4.5) builds and runs cleanly, so if that error comes back after an upgrade, that is where to look.
+This project runs on **Bun** (version pinned in `packageManager` in `package.json`). Bun is the package manager (`bun.lock`; there is no `package-lock.json`), `dev`/`build`/`start` run Next.js on the Bun runtime (`bun --bun next …`), and Vercel runs the Functions on Bun (`bunVersion` in `vercel.json`). Vercel offers no 1.5 runtime yet, so the Functions stay on `1.4.x` and their code must not use APIs new in Bun 1.5; don't switch to `1.x`, which is Bun 1.3. Use `bun`/`bunx`, never `npm`/`npx`. Next.js 16.3 failed under the Bun runtime (`Expected CommonJS module to have a function wrapper` during "Collecting page data"); Next.js 16.4 with Bun 1.4.4 (and 16.5 with Bun 1.4.5 and 1.5.0) builds and runs cleanly, so if that error comes back after an upgrade, that is where to look.
 
 ## Lint & format
 
