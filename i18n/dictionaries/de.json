@@ -5,8 +5,8 @@
     "contact": ["Manuel Dugué", "mail@manuel.fyi", "Dresden / Remote"],
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
-      "title": ["Ich entwickle Software.", "<em>Neugierig</em> seit 2004."],
-      "lede": "Architektur, UX und KI mache ich selbst, am liebsten von der ersten Idee bis zum fertigen Produkt.",
+      "title": ["Von der Idee bis live.", "<em>Neugierig</em> seit 2004."],
+      "lede": "Architektur, UX und KI aus einer Hand. Damit aus Strategie Software wird.",
       "facts": {
         "base": {
           "label": "Basis",
@@ -28,14 +28,14 @@
     "self": {
       "label": "Über mich",
       "heading": "Selbstporträt, ausgelagert",
-      "sub": "Jeden Tag neu geschrieben, von drei KI-Modellen.",
+      "sub": "Drei Modelle, drei Kapitel am Tag. Bitte nicht lyrisch.",
       "tag": "Text · KI-generiert, von Manuel abgenickt",
       "angles": {
-        "theme": "Womit ich immer wieder zu tun habe",
+        "theme": "Was immer wiederkommt",
         "path": "Wie ich hierher kam",
         "collaboration": "Wie es ist, mit mir zu arbeiten",
-        "stance": "Wo ich meine Meinung geändert habe",
-        "curiosity": "Was mich gerade beschäftigt"
+        "stance": "Was ich heute anders sehe",
+        "curiosity": "Was ich gerade wissen will"
       },
       "cycle": "Nächstes Kapitel",
       "picker": "Modell wählen",
@@ -43,12 +43,12 @@
       "modelLabel": "Modell:",
       "tooltip": {
         "nextModel": "Nächstes Modell",
-        "cached": "Schon geschrieben, neuer Text",
-        "fresh": "Schreibt einen neuen Text"
+        "cached": "Aus dem Cache. Neuer Text",
+        "fresh": "Erzeugt einen neuen Text"
       },
       "photoCaption": "Foto · nicht generiert",
       "photoAlt": "Porträt von Manuel Dugué",
-      "fallback": "Ich entwickle seit 2004 Software, und am meisten interessieren mich dabei die Leute, die sie später benutzen.\n\nFür Estino mache ich Dashboards, auf denen man sieht, was in einem Nutzfahrzeug passiert. Beim Fraunhofer HHI arbeite ich an einem Katalog für 5G-Komponenten und berate das Team."
+      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
     },
     "docs": {
       "label": "Dokumente",
@@ -62,56 +62,56 @@
         "desc": "Über zwanzig Jahre auf einer Seite.",
         "cta": "Öffnen",
         "sheetTitle": "Lebenslauf",
-        "sheetSubtitle": "Was ich seit 2004 gemacht habe, in Kurzform."
+        "sheetSubtitle": "Software-Produkte seit 2004: Architektur, UX, KI und Coaching."
       },
       "profile": {
         "num": "02",
         "title": "Kompetenzprofil",
-        "desc": "Was ich kann, womit ich arbeite und für wen ich schon gearbeitet habe.",
+        "desc": "Was ich entwickle, wie ich arbeite und wo Agenten mitarbeiten.",
         "cta": "Öffnen",
         "sheetTitle": "Kompetenzprofil",
-        "sheetSubtitle": "Alle Projekte seit 2008, und womit ich sie umgesetzt habe."
+        "sheetSubtitle": "Kompetenzen, Stack und alle Projekte im Detail."
       },
       "notes": {
         "num": "03",
         "title": "Notizen",
-        "desc": "Was im Lebenslauf keinen Platz hat: wie ich arbeite und was mich gerade beschäftigt.",
+        "desc": "Was nicht im Lebenslauf steht: wie ich arbeite und was ich gerade wissen will.",
         "cta": "Öffnen",
         "sheetTitle": "Notizen",
-        "sheetSubtitle": "Wie ich arbeite, was mich geprägt hat und was mich gerade beschäftigt."
+        "sheetSubtitle": "Arbeitsweise, Haltung, offene Fragen und ein wenig Privates."
       }
     },
     "lab": {
       "label": "Labor",
-      "heading": "Aus Neugier gebaut",
-      "sub": "Eigene Projekte, die niemand bestellt hat.",
+      "heading": "Gebaut aus Neugier",
+      "sub": "Ohne Auftrag, ohne Deadline. Echte Daten, echte Fragen.",
       "projects": {
         "bergauf": {
           "num": "01",
           "host": "bergauf.manuel.fyi",
           "title": "Bergauf",
-          "desc": "Zeigt, wann man mit dem Rennrad wo fahren kann. Drin sind Pässe und Anstiege von den Alpen über das Erzgebirge bis Mallorca, für jeden Halbmonat und mit dem Gipfelwetter der letzten zehn Jahre.",
+          "desc": "Wohin mit dem Rennrad, und wann? Pässe und Anstiege von den Alpen über das Erzgebirge bis Mallorca, mit Befahrbarkeit für jeden Halbmonat und Gipfelwetter aus zehn Jahren.",
           "stack": "MapLibre · Open-Meteo · OpenRouteService · OSM"
         },
         "bridge": {
           "num": "02",
           "host": "mit.manuel.fyi/dresden",
           "title": "Mit Manuel in Dresden",
-          "desc": "Ein 3D-Modell von Dresden aus offenen Geodaten, durch das man im Browser laufen kann. Wie ein Foto muss es nicht aussehen, aber schön.",
+          "desc": "Dresden als digitaler Zwilling aus offenen Geodaten. Schön statt fotorealistisch, begehbar im Browser.",
           "stack": "three.js · CityJSON · GeoSN · OSM"
         },
         "effort": {
           "num": "03",
           "host": "effort.manuel.fyi",
           "title": "Effort",
-          "desc": "Macht aus einer GPX-Datei ein Poster. Nach vier Stunden im Sattel darf es ruhig mehr sein als ein Screenshot.",
+          "desc": "Vier Stunden im Sattel verdienen mehr als einen Screenshot. GPX rein, Poster raus.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
         },
         "urahn": {
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Ein Stammbaum-Programm für Mac, Windows und den Browser. Es braucht kein Konto und keine Cloud, und zu jeder Angabe steht dabei, woher sie stammt.",
+          "desc": "Wer hat wen geheiratet, und woher weiß man das? Ein Stammbaum-Programm für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einem Beleg zu jeder Angabe.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -129,16 +129,16 @@
     },
     "proof": {
       "label": "Social Proof",
-      "heading": "Was Kunden sagen könnten",
-      "sub": "Die Stimmen sind erfunden, die Projekte gibt es wirklich.",
+      "heading": "Was Kunden vermutlich sagten",
+      "sub": "Vollständig synthetisch: erfundene Stimmen, echte Projekte.",
       "cycle": "Neu generieren",
       "errorRetry": "Das hat nicht geklappt. Nochmal versuchen?",
       "modelLabel": "Modell:",
-      "banner": "Diese Zitate hat ein Sprachmodell geschrieben. Kein Kunde hat das je gesagt, und gefragt habe ich auch keinen.",
+      "banner": "Alle obigen Zitate stammen von einem Sprachmodell. Sie wurden von keinem Kunden abgesegnet, denn es wurde keiner gefragt. Die Ähnlichkeit mit echtem Lob ist beabsichtigt.",
       "tooltip": {
         "nextModel": "Nächstes Modell",
-        "cached": "Schon geschrieben, neue Zitate",
-        "fresh": "Schreibt neue Zitate"
+        "cached": "Aus dem Cache — frische Ausgabe",
+        "fresh": "Erzeugt eine frische Ausgabe"
       }
     },
     "footer": {
@@ -166,10 +166,10 @@
     },
     "notFound": {
       "metaTitle": "Seite nicht gefunden",
-      "metaDescription": "Unter dieser Adresse gibt es nichts. Von hier kommst du zurück zur Startseite.",
+      "metaDescription": "Diese Adresse führt ins Leere. Der Weg zurück ist einen Klick entfernt.",
       "eyebrow": "404 · Seite nicht gefunden",
-      "title": ["Ich entwickle Software.", "<em>Nur diese Seite fehlt.</em>"],
-      "lede": "Unter dieser Adresse gibt es nichts. Vielleicht hast du dich vertippt, oder der Link ist schon älter. Weiter unten geht es zurück.",
+      "title": ["Von der Idee bis live.", "<em>Nur diese Seite nicht.</em>"],
+      "lede": "Diese Adresse führt ins Leere. Vielleicht ein Tippfehler, vielleicht ein Link, der seine Seite überlebt hat. Die Wege weiter unten sind jedenfalls frei.",
       "facts": {
         "requested": "Angefragt",
         "status": {
@@ -186,14 +186,14 @@
       "detours": {
         "label": "Umleitung",
         "heading": "Wege zurück",
-        "sub": "Der Pass hier ist gesperrt, aber diese Straßen sind das ganze Jahr offen.",
+        "sub": "Der Pass ist gesperrt. Diese Straßen sind ganzjährig befahrbar.",
         "home": {
           "title": "Startseite",
-          "desc": "Dort findest du alles, was es hier wirklich gibt."
+          "desc": "Selbstporträt, Dokumente, Labor — alles, was es tatsächlich gibt."
         },
         "report": {
           "title": "Sackgasse melden",
-          "desc": "Hat dich ein Link auf dieser Website hierher geführt? Dann schreib mir kurz, ich repariere ihn.",
+          "desc": "Ein Link auf dieser Website hat hierher geführt? Dann freue ich mich über einen kurzen Hinweis.",
           "subject": "Sackgasse: {path}"
         }
       },
@@ -210,23 +210,23 @@
         "hhi": {
           "kind": "Architektur & Neubau",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Ein Katalog für 5G-Komponenten. Ich habe die alte Architektur geprüft, den Neubau entworfen und setze ihn jetzt mit um. Der Code ist so angelegt, dass auch Coding-Agenten damit zurechtkommen.",
+          "desc": "Architektur-Audit und Neubau eines Katalogs für 5G-Komponenten. Typsicher von der Datenbank bis zur Oberfläche und so angelegt, dass Coding-Agenten mitarbeiten können.",
           "meta": "Seit 2025 · 8 Personen beraten"
         },
         "estino": {
           "kind": "Daten lesbar machen",
           "client": "Estino",
-          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Man sieht darauf Signale aus der Maschine, die sonst verborgen bleiben. Inzwischen gehören auch eigene Agenten dazu.",
+          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert, inzwischen mit eigenen Agenten.",
           "meta": "Seit 2018 · D3 · DeckGL · AI SDK"
         },
         "wegde": {
           "kind": "Teams schneller machen",
           "client": "weg.de / lastminute.com",
-          "desc": "Relaunch des Buchungsportals mit zehn Entwicklern und zwei Designern. Danach gab es weniger Bugs, und weniger Besucher sprangen ab. Für die Übernahme durch lastminute.com war das eine der Grundlagen.",
+          "desc": "Relaunch des Buchungsportals mit zehn Entwicklern und zwei Designern. Weniger Bugs, weniger Absprünge und eine der Grundlagen für die Übernahme durch lastminute.com.",
           "meta": "2016–2020 · über Comvel"
         }
       }
     },
-    "console": "Du schaust dir den Code an? Dann schreib mir gern: mail@manuel.fyi"
+    "console": "Du schaust unter die Haube? Dann sollten wir reden: mail@manuel.fyi"
   }
 }

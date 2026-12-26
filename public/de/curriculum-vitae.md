@@ -7,18 +7,18 @@ updated: 2026-12-26
 
 ## Profil
 
-Ich entwickle seit 2004 Software, meistens fürs Web, und denke dabei vor allem an die Leute, die sie benutzen. Neben dem Programmieren kümmere ich mich um UX und Informationsarchitektur, und ich schule Teams.
+Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten. Mein Schwerpunkt ist das Web, dazu kommen UX, Informationsarchitektur, KI-Agenten und Coaching.
 
-Inzwischen gehört auch KI dazu. Ich baue LLM-Funktionen und eigene Agenten in Produkte ein (mit MCP, Agent Skills und AI-SDKs) und zeige Teams, wie sie mit KI arbeiten und ihre Software automatisch testen. Am liebsten bin ich schon dabei, wenn noch überlegt wird, was entstehen soll, und setze es dann selbst mit um.
+Ich integriere LLM-Features und eigene Agenten in Produkte, mit MCP, Agent Skills und AI-SDKs. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 
 ## Ausgewählte Engagements
 
-- **Estino GmbH, seit 2018.** B2B-Dashboards für die Entwicklung von Nutzfahrzeugen. Ich visualisiere Signale, kümmere mich um das Entity Management und entwerfe Agenten. Gearbeitet wird wie in einem Startup, in kurzen Schritten und mit direktem Kontakt zu den Kunden.
-- **weg.de (jetzt lastminute.com-Gruppe), 2016–2020.** Relaunch des Buchungsportals. Ich habe die Kernkomponenten umgesetzt und zehn Entwickler und zwei Designer geschult. Danach gab es weniger Bugs, Bounce- und Churn-Rate gingen zurück, und neue Versionen kamen schneller. Das war auch eine Grundlage für die Übernahme durch lastminute.com.
-- **Barkhausen Institut, seit 2024.** Internes Portal eines Forschungsinstituts. Ich kümmere mich um eine robuste Architektur und um automatisierte Tests.
-- **Stammbäume, seit 2020.** Eine Plattform für die Stammbäume von vier großen deutschen Familien. Vieles daran ist menschlich kompliziert, und damit gehe ich sorgfältig und diskret um.
-- **Urahn, seit 2026.** Mein eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri. Ich arbeite seit November 2026 daran, seit Dezember gibt es eine öffentliche Beta. Es läuft offline, ohne Konto und ohne Cloud, und liest und schreibt GEDCOM 5.5.1 und 7.0. [urahn.app](https://urahn.app)
-- **Fraunhofer Heinrich-Hertz-Institut, seit 2025.** Ein Katalog für 5G-Komponenten mit Lifecycle-Management und fein abgestuften Zugriffsrechten. Der Code ist so angelegt, dass auch Coding-Agenten mitarbeiten können. Ich berate drei Entwickler, drei Designer und zwei Führungskräfte, zur Architektur, zur Delivery und zur Abstimmung mit den Beteiligten.
+- **Estino GmbH, seit 2018.** B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung, Entity Management, Agenten-Design. Kurze Zyklen und direkter Kundenkontakt.
+- **weg.de (jetzt lastminute.com-Gruppe), 2016–2020.** Relaunch des Buchungsportals, Umsetzung der Kernkomponenten, Coaching von zehn Entwicklern und zwei Designern. Weniger Bugs, niedrigere Bounce- und Churn-Raten, schnellere Iteration. Eine der Grundlagen für die Übernahme durch lastminute.com.
+- **Barkhausen Institut, seit 2024.** Robuste Architektur und automatisierte Qualitätssicherung für das interne Portal eines Forschungsinstituts.
+- **Stammbäume, seit 2020.** Stammbaum-Plattform für vier große deutsche Familien, sorgfältig und diskret umgesetzt.
+- **Urahn, seit 2026.** Eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri; seit November 2026 in Arbeit, seit Dezember in der öffentlichen Beta. Offline, ohne Konto und ohne Cloud; liest und schreibt GEDCOM 5.5.1 und 7.0. [urahn.app](https://urahn.app)
+- **Fraunhofer Heinrich-Hertz-Institut, seit 2025.** Katalog für 5G-Komponenten mit Lifecycle-Management und feingranularer Autorisierung, ausgelegt auf die Mitarbeit von Coding-Agenten. Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung.
 
 ## Ausbildung
 
@@ -30,10 +30,10 @@ Inzwischen gehört auch KI dazu. Ich baue LLM-Funktionen und eigene Agenten in P
 ## Fähigkeiten
 
 - **Agentic & KI.** Custom Agents, MCP, Agent Skills, AI-SDKs, Claude Code, Cursor, OpenRouter, SGLang.
-- **Architektur.** End-to-End-Typsicherheit, Code, in dem auch Agenten arbeiten können, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM.
+- **Architektur.** End-to-End-Typsicherheit, Agent-first-Codestacks, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM.
 - **Visualisierung.** Informationsdesign für dynamische, komplexe und geografische Daten, D3, Mapbox, DeckGL, Three.js, WebGL.
 - **Runtime & Daten.** Bun, Node.js, PostgreSQL, GraphQL, Vektordatenbanken.
-- **Coaching.** Workshops, Code Reviews, Abstimmung zwischen Entwicklung und Business.
+- **Coaching.** Workshops, Code Reviews, Stakeholder-Abstimmung zwischen Engineering und Business.
 
 ## Sprachen
 
@@ -41,4 +41,4 @@ Deutsch und Französisch (Muttersprache), Englisch und Spanisch (fließend), Por
 
 ## Am Rande
 
-Ein Stück Code von mir liegt im Arctic Code Vault von GitHub. Beim Logo-Pitch am Lehrstuhl Mikrocomputer der TU Dresden habe ich einen Preis gewonnen und beim Fotowettbewerb „Go-Out Studying“ den zweiten Platz. Früher habe ich auch Kurzfilme gemacht, für Dell Mexiko, den Vodafone-Lehrstuhl (TU Dresden), das Kunstfestival Ostrale und T-Systems.
+GitHub Arctic Code Vault Contributor, Preisträger des Logo-Pitchs am Lehrstuhl Mikrocomputer der TU Dresden, 2. Platz beim Fotowettbewerb „Go-Out Studying“. Früher Kurzfilme für Dell Mexiko, den Vodafone-Lehrstuhl (TU Dresden), das Kunstfestival Ostrale und T-Systems.

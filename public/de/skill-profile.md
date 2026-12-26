@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Kompetenzprofil
 
-Ich entwickle seit 2004 Software, meistens fürs Web, und denke dabei vor allem an die Leute, die sie benutzen. Neben dem Programmieren kümmere ich mich um UX und Informationsarchitektur, und ich schule Teams.
+Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten. Mein Schwerpunkt ist das Web, dazu kommen UX, Informationsarchitektur, KI-Agenten und Coaching.
 
-Inzwischen gehört auch KI dazu. Ich baue LLM-Funktionen und eigene Agenten in Produkte ein (mit MCP, Agent Skills und AI-SDKs) und zeige Teams, wie sie mit KI arbeiten und ihre Software automatisch testen. Am liebsten bin ich schon dabei, wenn noch überlegt wird, was entstehen soll, und setze es dann selbst mit um.
+Ich integriere LLM-Features und eigene Agenten in Produkte, mit MCP, Agent Skills und AI-SDKs. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 
 ## Profil
 
@@ -24,10 +24,10 @@ Inzwischen gehört auch KI dazu. Ich baue LLM-Funktionen und eigene Agenten in P
 |                    |                                                                                                                       |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------- |
 | **Agentic & KI**   | Eigene Agenten, MCP, Agent Skills, AI-SDKs, Claude Code, Cursor, OpenRouter, SGLang                                   |
-| **Entwicklung** | Web-Produkte von der ersten Skizze bis zum laufenden Betrieb, mit Blick auf die Leute, die sie benutzen |
-| **Architektur** | End-to-End-Typsicherheit, Code, in dem auch Agenten arbeiten können, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
+| **Entwicklung**    | Nutzerzentrierte Web-Produkte von der ersten Skizze bis zur ausgelieferten, beobachtbaren App                         |
+| **Architektur**    | End-to-End-Typsicherheit, agent-first-Codestacks, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
 | **Visualisierung** | Informationsdesign für dynamische, komplexe und geografische Daten, D3, Mapbox, DeckGL, Three.js, WebGL               |
-| **Coaching** | Schulungen, Workshops, Code Reviews, Abstimmung zwischen Entwicklung und Business |
+| **Coaching**       | Schulungen, Workshops, Code Reviews, Stakeholder-Abstimmung zwischen Engineering und Business                         |
 
 ## Aktueller Stack
 
@@ -44,7 +44,7 @@ Inzwischen gehört auch KI dazu. Ich baue LLM-Funktionen und eigene Agenten in P
 
 ### Urahn — seit 2026
 
-Mein eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri. Ich arbeite seit November 2026 daran, seit Dezember gibt es eine öffentliche Beta. Die Daten bleiben auf dem eigenen Rechner, man braucht weder Konto noch Cloud, und zu jeder Angabe gehört ein Beleg. Nach Jahren mit den Stammbäumen anderer Leute wollte ich endlich das Werkzeug haben, das mir dabei immer gefehlt hat.
+Mein eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri. Seit November 2026 in Arbeit, seit Dezember in der öffentlichen Beta. Die Daten bleiben auf dem eigenen Rechner: kein Konto, keine Cloud, zu jeder Angabe ein Beleg. Nach Jahren mit den Stammbäumen anderer endlich das Werkzeug, das ich mir dabei immer gewünscht habe.
 
 _Rolle:_ Idee, Konzeption, UX, Entwicklung, Releases.
 
@@ -54,17 +54,17 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 und 7.0, PWA, Sentry.
 
 ### Fraunhofer Heinrich-Hertz-Institut — seit 2025
 
-Ein Katalog für 5G-Komponenten, der sie über ihren ganzen Lebenszyklus verwaltet. Die Zugriffsrechte sind fein abgestuft, und jede Komponente lässt sich aus verschiedenen Blickwinkeln ansehen.
+Katalog für 5G-Komponenten mit Lebenszyklus-Management, feingranularer Autorisierung und mehreren Sichten auf jede Komponente. 5G-Komponenten haben ihr eigenes Leben, der Katalog begleitet sie dabei.
 
-_Rolle:_ Architektur-Audit, Entwurf des Rewrites und Mitarbeit an der Umsetzung. Dazu Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung mit den Beteiligten.
+_Rolle:_ Architektur-Audit, Entwurf und Umsetzung des Rewrites; Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung.
 
-_Ansatz:_ Durchgängige Typsicherheit, weniger Komplexität, schnelle Iterationen. Der Code ist so angelegt, dass Coding-Agenten ohne großen Aufwand mitarbeiten können.
+_Ansatz:_ Durchgängige Typsicherheit, weniger Komplexität, schnelle Iteration. Die Codebasis ist so angelegt, dass Coding-Agenten ohne großen Aufwand mitarbeiten können.
 
 _Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
 ### Barkhausen Institut — seit 2024
 
-Ein Portal, über das ein Forschungsinstitut seine Dienstreisen verwaltet.
+Dienstreise-Portal eines Forschungsinstituts.
 
 _Rolle:_ Beratung, Schulung, Feature-Entwicklung.
 
@@ -76,7 +76,7 @@ _Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
 
 ### Stammbäume — seit 2020
 
-Stammbäume für vier große deutsche Familien. Es gibt darin Patchwork-Familien, Namen, die geändert und später wieder angenommen wurden, und Verwandte, die in mehreren Zweigen auftauchen. Das muss alles stimmen, und man muss diskret damit umgehen.
+Stammbäume für vier große deutsche Familien, sorgfältig und diskret umgesetzt. Mit allem, was dazugehört: Patchwork-Konstellationen, geänderte und zurückgeforderte Namen, Verwandte in mehr als einem Zweig.
 
 _Rolle:_ Konzeption, Design, Architektur, Entwicklung, Integration, Schulung.
 
@@ -84,7 +84,7 @@ _Stack:_ React, GEDCOM, Figma, Lovable.
 
 ### Estino GmbH — seit 2018
 
-B2B-Dashboards für die Entwicklung von Nutzfahrzeugen, mit Signalvisualisierung, Entity Management und Agenten-Design. Sie zeigen, was im Inneren der Hardware passiert und was man sonst nicht sehen würde.
+B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung, Entity-Management, Agenten-Design. Sie machen sichtbar, was in der Hardware passiert.
 
 _Rolle:_ Konzeption, UX, Schulung, Entwicklung.
 
@@ -94,7 +94,7 @@ _Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind
 
 ### Fioscope — 2024
 
-Prototyp für ein Dashboard, das Live-Bilder aus laufenden Öfen zeigt. Daneben stehen Werte, die aus den Bildern berechnet werden, zum Beispiel wie weit die Schmelze ist.
+Dashboard-Prototyp für Live-Kamera-Streams aus laufenden Öfen, ergänzt um Metriken aus den Bildern, etwa den Schmelzfortschritt. Ein Blick ins Feuer, übersetzt in Zahlen, mit denen die Bedienung arbeiten kann.
 
 _Rolle:_ Konzeption, UX, Prototyp-Entwicklung.
 
@@ -102,13 +102,13 @@ _Rolle:_ Konzeption, UX, Prototyp-Entwicklung.
 
 ### Wildstyle Network, Dresden — 2016–2017, 2023
 
-Beratung und Umsetzung von QA und CI für Webanwendungen aus Microservices. Ich habe Prozesse und Werkzeuge eingeführt, mit denen sich die Softwarequalität messen lässt, Standards festgelegt und automatisierte Deployments eingerichtet, auf die sich die Teams verlassen können.
+QA- und CI-Strategien für Webanwendungen aus Microservices, von der Beratung bis zur Umsetzung. Messbare Softwarequalität, klare Standards und automatisierte Deployments, auf die sich Teams verlassen können.
 
 _Stack:_ Docker, npm, AWS, TypeScript, Drone CI, Jira, Bitbucket, Three.js, WebGL, Next.js.
 
 ### JoDDiD — 2022–2023
 
-Digitale Ausstellung mit dem Titel _„einfach gut gemacht — politische Bildung in Sachsen“_.
+Digitale Ausstellung _„einfach gut gemacht — politische Bildung in Sachsen“_. Politische Bildung, die das Vorbeiscrollen überlebt.
 
 _Rolle:_ Konzeption, UX, Schulung, Entwicklung.
 
@@ -118,7 +118,7 @@ _Stack:_ Svelte, Contentful, GraphQL, Tailwind.
 
 ### Vime / Oxolo — 2022
 
-UX-Beratung für Landing Pages, Testimonials und interaktive Widgets, über Millemedia.
+UX-Beratung für Landing Pages, Testimonials und interaktive Widgets. Über Millemedia.
 
 [oxolo.com](https://oxolo.com) · [millemedia.de](https://millemedia.de)
 
@@ -132,15 +132,15 @@ _Rolle:_ Entwicklung, Schulung, Beratung.
 
 ### Comvel GmbH, München — 2016–2020
 
-Relaunch und Weiterentwicklung des Buchungsportals Weg.de / lastminute.com.
+Relaunch und Weiterentwicklung des Buchungsportals Weg.de / lastminute.com. Der Urlaub sollte schon beim Buchen anfangen.
 
-_Rolle:_ Umsetzung der Kernkomponenten, Schulung von zehn Entwicklern und zwei Designern. Danach gab es weniger Bugs, Bounce- und Churn-Rate gingen zurück, und neue Versionen kamen schneller. Das war auch eine Grundlage für die Übernahme durch lastminute.com.
+_Rolle:_ Umsetzung der Kernkomponenten, Coaching von zehn Entwicklern und zwei Designern. Weniger Bugs, niedrigere Bounce- und Churn-Raten, schnellere Iteration. Eine der Grundlagen für die Übernahme durch lastminute.com.
 
 _Stack:_ Next.js, React, Redux, Webpack, Jest, ES6, CSSNEXT, Node.js.
 
 ### Franz Haniel & Cie. GmbH, Duisburg — 2018, 2020
 
-Eine digitale Familiengeschichte. Sie erzählt 350 Jahre von Familie und Firma.
+350 Jahre Familien- und Firmengeschichte, digital erzählt.
 
 _Rolle:_ UX-Konzept und Pitches, Abstimmung mit dem Aktionärsmanagement, Tooling, Deployment, QA.
 
@@ -148,13 +148,13 @@ _Stack:_ React, Webpack, Figma, CSS-in-JS, Vercel.
 
 ### Schacht One, Essen — 2018
 
-Schulung für Mitarbeiter aus IT und Projektmanagement in moderner Webentwicklung. Es ging um Prototypen und darum, wie man einschätzt, was machbar ist. Die Werkzeuge haben alle selbst ausprobiert.
+Schulung von Mitarbeitenden aus IT und Projektmanagement in moderner Webentwicklung: Prototyping, Machbarkeit, praktische Arbeit mit aktuellen Werkzeugen.
 
 _Themen:_ React, Node.js, UI-Frameworks, Formularhandling, QA.
 
 ### Glashaus Till Garten GmbH, Medingen — 2015–2017
 
-Online-Shop für Gartenkultur, also Zubehör, Möbel und Gartengeräte. Er sollte sich so anfühlen wie der Laden vor Ort, mehr Auswahl bieten und besser gefunden werden.
+Online-Shop für Gartenkultur: Zubehör, Möbel, Gartengeräte. Das Einkaufserlebnis des Ladens ins Netz übertragen, mit größerem Sortiment und mehr Sichtbarkeit.
 
 _Rolle:_ Konzept, technische Umsetzung, Design-Lead, Teamkoordination (5 Personen), Social-Media-Strategie.
 
@@ -164,35 +164,35 @@ _Stack:_ Oxid eSales, Google Ads, HTML5, JavaScript.
 
 ### SAXOPRINT GmbH, Dresden — 2016
 
-Interaktive Druckvorschau für das Druckportal Saxoprint.de. Es gab dort sechshundert sehr unterschiedliche Produkte, von Faltzelten über Bücher und Wickelbroschüren bis zu Verpackungen, und die Vorschau sollte sich bei allen gleich bedienen lassen.
+Interaktive Druckvorschau für das Druckportal Saxoprint.de. Sechshundert sehr unterschiedliche Produkte, vom Faltzelt bis zur Verpackung, und ein Bedienkonzept für alle.
 
 _Stack:_ React, Redux, ES6/7, CSSNEXT, Jest, Enzyme, Webpack, Node.js, Three.js, WebGL.
 
 ### Kti Multimedia GmbH, Hamburg — 2015–2016
 
-Technische Leitung für das Angebot zum Spiele-Portal von Bundesliga.de, mit HTML5-Games-Channel und Kidscorner. Dazu gehörten Free2Play- und Mobile-Games, Social Media, Fußball- und VoD-Inhalte, Go-Live-Tracking und SEO. Auftraggeber war die KTI Multimedia GmbH für DFL / Bundesliga.de.
+Technische Leitung bei der Angebotserstellung für das Spiele-Portal von Bundesliga.de, einschließlich HTML5-Games-Channel und Kidscorner. Integration von Free2Play- und Mobile-Games, Social Media, Fußball- und VoD-Inhalten, Go-Live-Tracking, SEO-Strategien. Auftraggeber: KTI Multimedia GmbH für DFL / Bundesliga.de.
 
 ### HQ Plus GmbH, Berlin — 2015–2016
 
-Wartung der B2B-Software von HQ Plus für die Hotellerie und Portierung von Flash auf HTML5.
+Wartung und Flash-zu-HTML5-Portierung der Hotellerie-B2B-Software von HQ Plus.
 
 _Stack:_ React, Redux, Flash / Flex.
 
 ### Millemedia GmbH, Hamburg — 2015–2016
 
-Mitarbeit an der Umstellung von Werbemitteln auf HTML5, mit einem Animation-Kit und einer Deployment-Pipeline. Außerdem ging es darum, die Anzeigen für die vorgegebenen Größen zu optimieren, die Produktion zu vereinfachen und das Team zu schulen.
+Begleitung der Umstellung von Werbemitteln auf moderne HTML5-Anzeigen: Animation-Kit, Deployment-Pipeline, Optimierung für spezifische Ad-Größenvorgaben, Verschlankung der Produktionsprozesse, Team-Schulungen.
 
 _Stack:_ CSS3, Gulp, Node.js, ES6.
 
 ### Frühere Arbeiten — 2008–2014
 
-- **T-Systems MMS, Dresden — 2009–2012, 2014.** Genealogie-Produkt mit einem großen Stammbaum. Anfangs war es in Flash, später wurde es auf HTML5 portiert, mit PDF-Druck, Jive-Integration, Unterstützung für Mobilgeräte, Sofortsuche und Filtern. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
-- **Exelonix GmbH, Dresden — 2013–2014.** Android-Tablets für Seniorinnen und Senioren, die einfach zu bedienen sind und von Angehörigen aus der Ferne gewartet werden können. Es gab Apps für Gesundheit, Kommunikation, Sicherheit und Unterhaltung. _Java, Android, HTTP._
-- **AVANGA Filmproduktion, Dresden — 2012–2013.** Interaktive HD-Film-App für Messen und den Vertrieb. Bei jeder Eingabe geht der Film nahtlos in eine neue Sequenz über. [avanga.de](https://www.avanga.de)
-- **Sandstein Neue Medien, Dresden — 2011–2013.** Virtuelle Bücher für die Terminals im Militärhistorischen Museum Dresden. Die historischen Bücher sind dreidimensional dargestellt, und man bedient sie mit Gesten. _Adobe AIR, ActionScript, Away3D, GreenSock, Drupal, ORM, SQLite, Hardwarebeschleunigung._ [mhmbw.de](https://mhmbw.de) · [sandstein.de](https://sandstein.de)
-- **Vodafone-Stiftungslehrstuhl, TU Dresden — 2008, 2011.** Projektmanagement, Produktion und Motion Design für Dokumentarvideos über Forschungsprojekte. Die Videos haben dem Lehrstuhl geholfen, EU-Fördergelder zu bekommen.
-- **Groupnet, T-Systems MMS, Dresden — 2010.** Design-Lead bei der Neugestaltung eines Intranets auf SAP Netweaver, vom Konzept über die Abstimmung mit dem Kunden bis zur Übergabe an die Entwicklung. _SAP Netweaver, RFC, CSS._ [telekom-mms.com](https://www.telekom-mms.com)
-- **Makro-semantische Visualisierung, T-Systems MMS, Dresden — 2009.** Eine interaktive Karte des Unternehmens mit über tausend Mitarbeitenden, mehreren hundert Arbeitsgruppen und tausenden Themen. Man sollte darauf erkennen, wo sich eine Zusammenarbeit lohnt. _Flash, ActionScript, Atlassian Confluence._
+- **T-Systems MMS, Dresden — 2009–2012, 2014.** Genealogie-Produkt: großer Stammbaum, ursprünglich in Flash, später HTML5-Portierung mit PDF-Druck, Jive-Integration, Mobile-Unterstützung, Instant-Suche und Filterung. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
+- **Exelonix GmbH, Dresden — 2013–2014.** Android-Tablets für Seniorinnen und Senioren — Einfachheit der Bedienung, Fernwartung durch Angehörige, Apps für Gesundheit, Kommunikation, Sicherheit, Unterhaltung. _Java, Android, HTTP._
+- **AVANGA Filmproduktion, Dresden — 2012–2013.** Interaktive HD-Film-App für Messeauftritte und Vertrieb: jede Interaktion geht nahtlos in eine neue Filmsequenz über. [avanga.de](https://www.avanga.de)
+- **Sandstein Neue Medien, Dresden — 2011–2013.** Virtuelle Bücher für die Museumsterminals des Militärhistorischen Museums Dresden: dreidimensionale Darstellung historischer Bücher, gestenbasierte Interaktion, Hardwarebeschleunigung. _Adobe AIR, ActionScript, Away3D, GreenSock, Drupal, ORM, SQLite._ [mhmbw.de](https://mhmbw.de) · [sandstein.de](https://sandstein.de)
+- **Vodafone-Stiftungslehrstuhl, TU Dresden — 2008, 2011.** Projektmanagement, Produktion und Motion Design für Dokumentationsvideos zu Forschungsprojekten — Material, das dem Lehrstuhl half, EU-Fördergelder einzuwerben.
+- **Groupnet, T-Systems MMS, Dresden — 2010.** Design-Lead bei der Neugestaltung eines SAP-Netweaver-Intranets: Konzept, Kundenabstimmung, Umsetzungsübergabe. _SAP Netweaver, RFC, CSS._ [telekom-mms.com](https://www.telekom-mms.com)
+- **Makro-semantische Visualisierung, T-Systems MMS, Dresden — 2009.** Interaktive Unternehmensvisualisierung von über tausend Mitarbeitenden in mehreren hundert Arbeitsgruppen und tausenden Themen, um Synergien sichtbar zu machen. _Flash, ActionScript, Atlassian Confluence._
 
 ## Ausbildung
 

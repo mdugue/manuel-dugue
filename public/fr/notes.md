@@ -5,50 +5,50 @@ updated: 2026-12-26
 
 # Notes
 
-Voici ce qui n'avait pas sa place dans le CV ni dans le profil de compétences. Les modèles qui écrivent l'autoportrait de la page d'accueil le lisent aussi.
-
-## Ce que je pense
-
-Quand je commence quelque chose, je me demande d'abord qui devra le lire ou s'en servir. La technique vient après. Et si j'ai le choix, je prends la solution qui a le moins de pièces plutôt que la plus astucieuse.
-
-Un code doit être assez bien rangé pour que les nouveaux s'y retrouvent vite. C'est pareil pour les agents de code.
-
-Quand une IA a écrit quelque chose, je le dis. Sur ce site, c'est indiqué à côté de chaque texte généré.
-
-## J'ai changé d'avis
-
-- Pendant longtemps, j'ai voulu écrire chaque détail moi-même. Maintenant, j'écris souvent seulement les règles que les agents doivent suivre.
-- Les tests, pour moi, c'était quelque chose qu'on ajoute à la fin. Je vois ça autrement depuis que je sais à quelle vitesse on peut modifier un logiciel quand ils sont automatisés.
-- Je croyais qu'un bon logiciel convainquait les gens tout seul. Eh bien non. Se mettre d'accord avec tout le monde demande au moins autant de travail que le code.
+Ce qui ne figure ni dans le CV ni dans le profil de compétences. L'autoportrait de la page d'accueil s'en sert aussi.
 
 ## Ma façon de travailler
 
-J'aime parler directement avec les gens qui utilisent le produit ou qui l'ont commandé, sans passer par trois intermédiaires. Et plutôt que de décrire longuement un concept, je préfère montrer vite un prototype.
+- Je préfère parler directement avec les personnes qui utilisent ou commandent le produit, sans intermédiaires.
+- Dans presque chaque projet, je forme aussi. Je veux que l'équipe puisse continuer sans moi après mon départ.
+- Je préfère montrer tôt un prototype plutôt que de décrire longuement un concept.
+- Un bon moment dans un projet, c'est quand les choses s'assemblent : les bases sont posées et le projet prend de la vitesse. Ou quand des individus deviennent une équipe.
 
-Dans presque tous les projets, je fais aussi de la formation, parce que l'équipe doit pouvoir continuer sans moi une fois que je suis parti.
+## Ce que je pense
 
-J'aime particulièrement le moment où les bases sont posées et où, d'un coup, ça avance vite. Ou celui où quelques personnes deviennent peu à peu une équipe.
+- Je pars de la question de savoir qui doit lire ou utiliser quelque chose, pas de la technique.
+- Je préfère une solution avec moins de pièces à une solution astucieuse.
+- Une base de code doit être organisée pour que de nouvelles personnes et des agents de code puissent y contribuer sans longue mise en route.
+- J'indique clairement ce qui est synthétique. Sur ce site, chaque texte généré dit qu'il l'est.
 
-## Origines et influences
+## J'ai changé d'avis
 
-J'ai étudié l'informatique, et l'art et le design en parallèle. À l'époque, j'ai aussi fait des films expérimentaux, et je fais toujours attention à l'image et au montage.
+- Avant, je voulais écrire chaque détail moi-même. Aujourd'hui, j'écris plus souvent les règles selon lesquelles les agents écrivent.
+- Avant, je voyais les tests comme quelque chose qu'on ajoute à la fin. Aujourd'hui, ce sont les tests automatisés qui rendent possibles des changements rapides.
+- Avant, je pensais qu'un bon logiciel convainc tout seul. Aujourd'hui, je sais que se coordonner avec toutes les personnes concernées demande au moins autant de travail que le code.
 
-L'Amérique latine m'a marqué. J'aime la façon dont le pragmatisme et la culture vont ensemble là-bas. C'est aussi là que j'ai compris quelles possibilités on a en Europe.
+## Ce que je cherche à savoir
 
-L'allemand et le français sont tous les deux mes langues maternelles. La typographie et l'architecture m'intéressent aussi après le travail. Je fais du vélo de route, de préférence dans les cols, et du triathlon. J'aime bien mesurer où j'en suis et comprendre comment progresser.
-
-## Ce qui m'occupe l'esprit en ce moment
-
-- Où sont les limites des agents dans les produits ? Et comment les gens ont-ils vraiment envie de s'en servir ?
-- Est-ce qu'on peut faire, avec des données géographiques ouvertes, une maquette de Dresde qui soit belle même si elle ne ressemble pas à une photo ?
-- Où est-ce que je peux rouler en ce moment ? C'est-à-dire quels cols et quelles montées sont praticables dans les Alpes, les monts Métallifères ou à Majorque.
+- Où se situent les limites des agents dans les produits, et comment les utilisateurs veulent vraiment s'en servir.
+- Si l'on peut tirer des données géographiques ouvertes un jumeau numérique de Dresde qui soit beau sans être photoréaliste.
+- Et côté privé, où aller avec le vélo de route, et quand, c'est-à-dire quels cols et montées des Alpes, des monts Métallifères ou de Majorque sont praticables en ce moment.
 
 ## Limites
 
-Pour le back-end de grands systèmes distribués, je ne suis pas la bonne personne. Avec l'IA, j'arrive bien à faire tourner Kubernetes et je comprends ensuite ce qui est écrit, mais je n'ai pas envie d'apprendre toutes les commandes par cœur.
+- Je ne suis pas un spécialiste du back-end pour les grands systèmes distribués.
+- J'accepte à contrecœur les projets où l'on attend de moi seulement d'exécuter, sans réfléchir avec l'équipe.
+- Avec l'IA, je fais fonctionner Kubernetes et je sais ensuite le lire. Connaître toutes les commandes par cœur ne m'intéresse pas.
 
-Les projets où je dois seulement exécuter, sans réfléchir avec les autres, je les accepte à contrecœur.
+## Origines et influences
+
+- En plus de l'informatique, j'ai étudié l'art et le design et réalisé des films expérimentaux. J'en ai gardé l'œil pour l'image et le montage.
+- L'Amérique latine m'a marqué : la façon dont le pragmatisme et la culture s'y entremêlent. Et le fait de mesurer les possibilités qu'offre l'Europe.
+- L'allemand et le français sont tous deux mes langues maternelles.
+- La typographie et l'architecture m'intéressent aussi en dehors du travail.
 
 ## En dehors du travail
 
-Je fais de la photo et j'aime cuisiner, souvent des recettes d'Ottolenghi. J'écoute à peu près toutes les musiques, je joue du violon et je chante parfois dans un groupe.
+- Je fais de la photo.
+- Musique : j'écoute presque tout. Je joue du violon et chante parfois dans un groupe.
+- J'aime cuisiner, souvent d'après Ottolenghi.
+- Vélo de route et triathlon : mesurer, comprendre et améliorer la performance. Et grimper des cols.

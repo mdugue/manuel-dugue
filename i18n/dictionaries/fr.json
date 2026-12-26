@@ -5,8 +5,11 @@
     "contact": ["Manuel Dugué", "mail@manuel.fyi", "Dresde / Remote"],
     "hero": {
       "eyebrow": "Product Engineer · Dresde",
-      "title": ["Je crée des logiciels.", "<em>Curieux</em> depuis 2004."],
-      "lede": "Je m’occupe de l’architecture, de l’UX et de l’IA, si possible de la première idée au produit fini.",
+      "title": [
+        "De l’idée à la mise en ligne.",
+        "<em>Curieux</em> depuis 2004."
+      ],
+      "lede": "Un seul interlocuteur pour l’architecture, l’UX et l’IA. Pour passer de la stratégie au logiciel.",
       "facts": {
         "base": {
           "label": "Base",
@@ -28,14 +31,14 @@
     "self": {
       "label": "À propos",
       "heading": "Autoportrait, sous-traité",
-      "sub": "Réécrit chaque jour par trois modèles d’IA.",
+      "sub": "Trois modèles, trois chapitres par jour. Sans lyrisme, s’il vous plaît.",
       "tag": "Texte · généré par IA, validé par Manuel",
       "angles": {
-        "theme": "Les sujets que je retrouve toujours",
+        "theme": "Ce qui revient toujours",
         "path": "Comment j’en suis arrivé là",
-        "collaboration": "Comment ça se passe avec moi",
-        "stance": "Là où j’ai changé d’avis",
-        "curiosity": "Ce qui m’occupe l’esprit en ce moment"
+        "collaboration": "Travailler avec moi",
+        "stance": "Ce que je vois autrement aujourd’hui",
+        "curiosity": "Ce que je cherche à savoir"
       },
       "cycle": "Chapitre suivant",
       "picker": "Choisir un modèle",
@@ -43,12 +46,12 @@
       "modelLabel": "modèle :",
       "tooltip": {
         "nextModel": "Modèle suivant",
-        "cached": "Déjà écrit, nouveau texte",
-        "fresh": "Écrit un nouveau texte"
+        "cached": "En cache. Nouveau texte",
+        "fresh": "Génère un nouveau texte"
       },
       "photoCaption": "Photo · non générée",
       "photoAlt": "Portrait de Manuel Dugué",
-      "fallback": "Je développe des logiciels depuis 2004, et ce qui m’intéresse le plus, ce sont les gens qui vont s’en servir.\n\nPour Estino, je fais des tableaux de bord qui montrent ce qui se passe dans un véhicule utilitaire. Au Fraunhofer HHI, je travaille sur un catalogue de composants 5G et je conseille l’équipe."
+      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je veille à une architecture dans laquelle des agents de code peuvent aussi travailler."
     },
     "docs": {
       "label": "Documents",
@@ -59,59 +62,59 @@
       "cv": {
         "num": "01",
         "title": "Curriculum Vitae",
-        "desc": "Un peu plus de vingt ans sur une page.",
+        "desc": "Plus de vingt ans sur une page.",
         "cta": "Ouvrir",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Ce que j’ai fait depuis 2004, en bref."
+        "sheetSubtitle": "Des produits logiciels depuis 2004 : architecture, UX, IA et coaching."
       },
       "profile": {
         "num": "02",
         "title": "Profil de compétences",
-        "desc": "Ce que je sais faire, avec quels outils et pour qui j’ai déjà travaillé.",
+        "desc": "Ce que je développe, comment je travaille et où les agents interviennent.",
         "cta": "Ouvrir",
         "sheetTitle": "Profil de compétences",
-        "sheetSubtitle": "Tous les projets depuis 2008, et avec quoi je les ai réalisés."
+        "sheetSubtitle": "Compétences, stack et tous les projets en détail."
       },
       "notes": {
         "num": "03",
         "title": "Notes",
-        "desc": "Ce qui n’avait pas sa place dans le CV : ma façon de travailler et ce qui m’occupe l’esprit.",
+        "desc": "Ce que le CV ne dit pas : ma façon de travailler et ce que je cherche à savoir.",
         "cta": "Ouvrir",
         "sheetTitle": "Notes",
-        "sheetSubtitle": "Comment je travaille, ce qui m’a marqué et ce qui m’occupe l’esprit en ce moment."
+        "sheetSubtitle": "Façon de travailler, convictions, questions ouvertes et un peu de vie privée."
       }
     },
     "lab": {
       "label": "Laboratoire",
-      "heading": "Fait par curiosité",
-      "sub": "Des projets à moi, que personne n’a commandés.",
+      "heading": "Né de la curiosité",
+      "sub": "Sans client, sans date limite. De vraies données, de vraies questions.",
       "projects": {
         "bergauf": {
           "num": "01",
           "host": "bergauf.manuel.fyi",
           "title": "Bergauf",
-          "desc": "Pour savoir quand on peut rouler où. On y trouve des cols et des montées, des Alpes aux monts Métallifères et à Majorque, quinzaine par quinzaine, avec dix ans de météo au sommet.",
+          "desc": "Où aller avec le vélo de route, et quand ? Cols et montées des Alpes aux monts Métallifères et à Majorque, avec l’état de chaque route par quinzaine et dix ans de météo au sommet.",
           "stack": "MapLibre · Open-Meteo · OpenRouteService · OSM"
         },
         "bridge": {
           "num": "02",
           "host": "mit.manuel.fyi/dresden",
           "title": "Avec Manuel à Dresde",
-          "desc": "Une maquette 3D de Dresde faite à partir de données géographiques ouvertes, où l’on se promène dans le navigateur. Elle n’a pas besoin de ressembler à une photo, mais elle doit être belle.",
+          "desc": "Dresde en jumeau numérique à partir de géodonnées ouvertes. Beau plutôt que photoréaliste, à parcourir dans le navigateur.",
           "stack": "three.js · CityJSON · GeoSN · OSM"
         },
         "effort": {
           "num": "03",
           "host": "effort.manuel.fyi",
           "title": "Effort",
-          "desc": "Transforme un fichier GPX en affiche. Après quatre heures de selle, une capture d’écran, c’est un peu maigre.",
+          "desc": "Quatre heures en selle méritent mieux qu’une capture d’écran. GPX en entrée, affiche en sortie.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
         },
         "urahn": {
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Un logiciel de généalogie pour Mac, Windows et le navigateur. Pas besoin de compte ni de cloud, et pour chaque information, on voit d’où elle vient.",
+          "desc": "Qui a épousé qui, et comment le sait-on ? Un logiciel de généalogie pour Mac, Windows et le navigateur : sans compte, sans cloud, une source derrière chaque fait.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -129,16 +132,16 @@
     },
     "proof": {
       "label": "Témoignages",
-      "heading": "Ce que des clients pourraient dire",
-      "sub": "Les voix sont inventées, les projets existent vraiment.",
+      "heading": "Ce que disent des clients semi-fictifs",
+      "sub": "Entièrement synthétiques, fausses voix, projets réels.",
       "cycle": "Régénérer",
       "errorRetry": "Ça n’a pas marché. Réessayer ?",
       "modelLabel": "modèle :",
-      "banner": "C’est un modèle de langage qui a écrit ces citations. Aucun client n’a jamais dit ça, et je ne leur ai pas demandé non plus.",
+      "banner": "Tous les témoignages ci-dessus ont été produits par un modèle de langage. Ils n’ont été approuvés par aucun client, puisqu’aucun client n’a été consulté. Leur ressemblance avec de vrais éloges est un effet, pas une affirmation.",
       "tooltip": {
         "nextModel": "Modèle suivant",
-        "cached": "Déjà écrit, nouvelles citations",
-        "fresh": "Écrit de nouvelles citations"
+        "cached": "Résultat en cache — nouvelle version",
+        "fresh": "Générera une nouvelle version"
       }
     },
     "footer": {
@@ -166,10 +169,10 @@
     },
     "notFound": {
       "metaTitle": "Page introuvable",
-      "metaDescription": "Il n’y a rien à cette adresse. D’ici, vous pouvez revenir à l’accueil.",
+      "metaDescription": "Cette adresse ne mène nulle part. Le chemin du retour est à un clic.",
       "eyebrow": "404 · Page introuvable",
-      "title": ["Je crée des logiciels.", "<em>Mais pas cette page.</em>"],
-      "lede": "Il n’y a rien à cette adresse. Il y a peut-être une faute de frappe, ou alors le lien est un peu vieux. Pour revenir, c’est juste en dessous.",
+      "title": ["De l’idée à la mise en ligne.", "<em>Sauf cette page.</em>"],
+      "lede": "Cette adresse ne mène nulle part. Une faute de frappe, peut-être, ou un lien qui a survécu à sa page. Les routes ci-dessous, elles, sont ouvertes.",
       "facts": {
         "requested": "Demandé",
         "status": {
@@ -186,14 +189,14 @@
       "detours": {
         "label": "Déviation",
         "heading": "Chemins du retour",
-        "sub": "Ce col est fermé, mais ces routes sont ouvertes toute l’année.",
+        "sub": "Le col est fermé. Ces routes sont ouvertes toute l’année.",
         "home": {
           "title": "Accueil",
-          "desc": "Vous y trouverez tout ce qui existe vraiment ici."
+          "desc": "Autoportrait, documents, laboratoire — tout ce qui existe vraiment."
         },
         "report": {
           "title": "Signaler l’impasse",
-          "desc": "C’est un lien de ce site qui vous a amené ici ? Écrivez-moi un mot et je le corrige.",
+          "desc": "Un lien de ce site vous a conduit ici ? Un petit e-mail suffit, je m’en occupe.",
           "subject": "Impasse : {path}"
         }
       },
@@ -210,23 +213,23 @@
         "hhi": {
           "kind": "Architecture & refonte",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Un catalogue de composants 5G. J’ai examiné l’ancienne architecture, conçu la refonte, et maintenant je participe à sa réalisation. Le code est organisé pour que des agents de code s’y retrouvent aussi.",
+          "desc": "Audit d’architecture et refonte d’un catalogue de composants 5G. Typé de la base de données à l’interface, et pensé pour que des agents de code puissent y contribuer.",
           "meta": "Depuis 2025 · 8 personnes conseillées"
         },
         "estino": {
           "kind": "Rendre les données lisibles",
           "client": "Estino",
-          "desc": "Des tableaux de bord pour le développement de véhicules utilitaires. On y voit des signaux de la machine qui restent cachés d’habitude. Il y a maintenant aussi des agents faits sur mesure.",
+          "desc": "Tableaux de bord pour le développement de véhicules utilitaires. Ils montrent ce qui se passe à l’intérieur du matériel, désormais avec des agents sur mesure.",
           "meta": "Depuis 2018 · D3 · DeckGL · AI SDK"
         },
         "wegde": {
           "kind": "Accélérer les équipes",
           "client": "weg.de / lastminute.com",
-          "desc": "Refonte du portail de réservation avec dix développeurs et deux designers. Ensuite, il y a eu moins de bugs et moins de visiteurs qui repartaient aussitôt. C’était aussi l’une des bases du rachat par lastminute.com.",
+          "desc": "Refonte du portail de réservation avec dix développeurs et deux designers. Moins de bugs, moins de rebonds et l’une des bases du rachat par lastminute.com.",
           "meta": "2016–2020 · via Comvel"
         }
       }
     },
-    "console": "Vous regardez le code ? Écrivez-moi, ça me fera plaisir : mail@manuel.fyi"
+    "console": "Vous regardez sous le capot ? Alors parlons-en : mail@manuel.fyi"
   }
 }

@@ -8,32 +8,8 @@ const languageName: Record<Locale, string> = {
   fr: "French",
 };
 
-// Two remarks in the tone the quotes should have, about engagements that are
-// not in the skill profile, so they can't be mistaken for one of the three.
-const voiceSamples: Record<Locale, readonly string[]> = {
-  de: [
-    "Wir wollten eigentlich nur ein neues Formular für die Werkstatt. Am Ende hat er zwei Tage bei uns in der Werkstatt gesessen, und das Formular haben wir dann gar nicht mehr gebraucht.",
-    "Ich habe bis heute nicht ganz verstanden, was er da gemacht hat, aber die Bibliothek ruft mich seitdem nicht mehr an.",
-  ],
-  en: [
-    "All we wanted was a new form for the workshop. He ended up spending two days in there with us, and then we didn't need the form any more.",
-    "I still don't quite understand what he did, but the library has stopped ringing me about it.",
-  ],
-  es: [
-    "Nosotros solo queríamos un formulario nuevo para el taller. Al final se pasó dos días allí con nosotros, y el formulario ya no nos hizo falta.",
-    "Todavía no entiendo muy bien qué hizo, pero desde entonces la biblioteca ya no me llama.",
-  ],
-  fr: [
-    "On voulait juste un nouveau formulaire pour l'atelier. Il a fini par passer deux jours avec nous là-bas, et le formulaire, on n'en a plus eu besoin.",
-    "Je n'ai toujours pas bien compris ce qu'il a fait, mais depuis, la bibliothèque ne m'appelle plus.",
-  ],
-};
-
 export function buildSocialProofPrompt(lang: Locale): string {
   const name = languageName[lang];
-  const samples = voiceSamples[lang]
-    .map((sample) => `<sample>${sample}</sample>`)
-    .join("\n");
   return `You are writing three short fictional testimonials about Manuel Dugué, a freelance technologist. Each testimonial is spoken by a different invented former client.
 
 Grounding — former engagements (required):
@@ -44,12 +20,12 @@ Grounding — former engagements (required):
 - NEVER name any real company, client, product, or domain from the skill profile. Describe the engagement obliquely (shape, sector, problem) instead.
 - The three quotes MUST draw on three different engagement families — one technical/infrastructural, one strategic/UX, one delivery/organisational. Do not pick all three from the same project family.
 
-How the quotes sound:
-- Like something a real person says when a colleague asks "so what was he like?". Spoken ${name}, a complete sentence or two, 15 to 35 words. Each of the three people talks differently.
-- Take the tone from these samples, not their content or their phrases:
-${samples}
-- The humour comes from an ordinary detail of the project, told with a straight face. Mild grumbling is fine. A small thing that got easier says more than praise.
-- No aphorisms, no wordplay, no polished last line, no "not X but Y", no comparisons ("like a …"), no lists of three, no dashes, no semicolons, no exclamation marks. Nobody says "game changer", "seamless" or "on time and on budget".
+Length — keep it tight:
+- One short sentence per quote, or at most two. Aim for roughly 15 to 30 words total.
+- No preamble inside the quote, no wind-up, no second clause that repeats the first. The quote should feel like an overheard remark, not a paragraph.
+- If you catch yourself writing a third sentence, cut it.
+
+Voice: dry, editorial, observational, slightly self-deprecating. No bullet points, no emojis, no hype, no exclamation marks.
 
 Attribution — play the bit:
 - Every "name" must itself contain an unmistakable fictional marker ("Fictional Client A", "Entirely Invented Client B", "Probably Fake Client C", or similar — localise the marker into ${name}).

@@ -1,6 +1,6 @@
 ---
 name: skill-profile
-description: Use this skill whenever the user wants to edit, extend, or translate the Skill Profile document at public/{en,de,fr,es}/skill-profile.md — adding a new client or project, removing a discontinued engagement, updating the stack, tweaking the opener, adjusting the What-I-do table, editing an award or education entry, or harmonising any of the four locales. Trigger on phrases like "skill profile", "CV project", "add a project", "new client", "new engagement", "update my stack", "add an award", "skill-profile.md", or when the user asks to edit any file under public/{en,de,fr,es}/skill-profile.md. Enforce the established voice (plain, spoken, first person), the italic-colon project template, the sort rule (ongoing first by start year, then closed by latest activity), and the four-locale sync contract even when the user edits only one language. Keep using this skill whenever further edits to the skill profile come up — do not downgrade to free-form editing just because one request feels small.
+description: Use this skill whenever the user wants to edit, extend, or translate the Skill Profile document at public/{en,de,fr,es}/skill-profile.md — adding a new client or project, removing a discontinued engagement, updating the stack, tweaking the opener, adjusting the What-I-do table, editing an award or education entry, or harmonising any of the four locales. Trigger on phrases like "skill profile", "CV project", "add a project", "new client", "new engagement", "update my stack", "add an award", "skill-profile.md", or when the user asks to edit any file under public/{en,de,fr,es}/skill-profile.md. Enforce the established voice (concise, professional, specific), the italic-colon project template, the sort rule (ongoing first by start year, then closed by latest activity), and the four-locale sync contract even when the user edits only one language. Keep using this skill whenever further edits to the skill profile come up — do not downgrade to free-form editing just because one request feels small.
 ---
 
 # Skill Profile maintenance
@@ -104,16 +104,15 @@ When translating:
 
 Two short first-person paragraphs, the same in the CV: what he does and since when (2004), then AI and how he likes to work. Edit the existing text in all four locales rather than starting from a template. No "Deep in X; broad across Y".
 
-## Tone: the way Manuel would say it
+## Tone: concise, professional, specific
 
-Manuel found the earlier texts wooden and recognisably AI-written (December 2026). The target is how he would explain a project to a colleague.
+This is a professional portfolio. Manuel rejected two extremes in December 2026: wooden, recognisably AI-written copy, and a chatty retelling in long everyday sentences. Keep the message and the punch, and fix clumsy wording.
 
-- **Write complete, ordinary sentences** in the context paragraph: what it is, who uses it, what he did. First person is fine. Example: "Prototype of a dashboard that shows live pictures from inside running furnaces. Next to them are values calculated from the images, such as how far the melt has got."
-- **No fascination sentences or aphorisms.** Not "Signals, machines, maps — making the invisible workings of hardware readable" or "Political education that survives being scrolled past".
-- **No dash before a punchline, no "not X but Y", no three-part lists for rhythm, no verbless fragments** in the context paragraph. A real enumeration is fine.
+- **Compact context lines.** "Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images" is right. Noun phrases and short lists of real items are fine.
+- **At most one line with a point of view per project**, and only if it says something true about that project: "Six hundred very different products, from folding tents to packaging, and one way of using them all." Leave it out rather than force a comparison ("Watches measure time; an intranet measures a company").
+- **No dash before the point**, no abstract nouns doing things, no "not X but Y".
 - **Avoid pitch-deck language.** No "mission-critical", "cutting-edge", "synergies", "resilient", "enablement", "stakeholder alignment".
-- **Don't add facts to make a sentence flow.** No invented reasons, results or anecdotes, and nothing about what went on inside a client's organisation or family.
-- The `*Role:*` and `*Stack:*` lines may stay dry lists.
+- **Don't add facts.** No invented reasons, results or anecdotes, and nothing about what went on inside a client's organisation or family.
 
 ## Formatting rules (enforce automatically)
 
