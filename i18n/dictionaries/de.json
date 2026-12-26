@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
       "title": ["Von der Idee bis live.", "<em>Neugierig</em> seit 2004."],
-      "lede": "Architektur, UX und KI aus einer Hand. Am liebsten dort, wo aus Strategie Software wird.",
+      "lede": "Architektur, UX und KI aus einer Hand. Damit aus Strategie Software wird.",
       "facts": {
         "base": {
           "label": "Basis",
@@ -43,12 +43,12 @@
       "modelLabel": "Modell:",
       "tooltip": {
         "nextModel": "Nächstes Modell",
-        "cached": "Aus dem Cache — frische Ausgabe",
-        "fresh": "Erzeugt eine frische Ausgabe"
+        "cached": "Aus dem Cache. Neuer Text",
+        "fresh": "Erzeugt einen neuen Text"
       },
       "photoCaption": "Foto · nicht generiert",
       "photoAlt": "Porträt von Manuel Dugué",
-      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI sorge ich für eine Architektur, an der auch Coding-Agenten mitarbeiten können."
+      "fallback": "Seit 2004 entwickle ich digitale Produkte, mit denen Menschen gern arbeiten.\n\nBei Estino bringe ich Signale aus Nutzfahrzeugen in eine lesbare Form. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
     },
     "docs": {
       "label": "Dokumente",
@@ -62,35 +62,35 @@
         "desc": "Über zwanzig Jahre auf einer Seite.",
         "cta": "Öffnen",
         "sheetTitle": "Lebenslauf",
-        "sheetSubtitle": "Produktentwicklung — nutzerzentrierte Architektur, agentische Workflows, Strategie."
+        "sheetSubtitle": "Digitale Produkte seit 2004: Architektur, UX, KI und Coaching."
       },
       "profile": {
         "num": "02",
         "title": "Kompetenzprofil",
-        "desc": "Was ich entwickle, wie ich arbeite und wo die Agenten mitmachen.",
+        "desc": "Was ich entwickle, wie ich arbeite und wo Agenten mitarbeiten.",
         "cta": "Öffnen",
         "sheetTitle": "Kompetenzprofil",
-        "sheetSubtitle": "Kompetenzen, Stack, Projekte und die längere Fassung meiner Arbeit."
+        "sheetSubtitle": "Kompetenzen, Stack und alle Projekte im Detail."
       },
       "notes": {
         "num": "03",
         "title": "Notizen",
-        "desc": "Was nicht im Lebenslauf steht: wie ich denke und was ich gerade wissen will.",
+        "desc": "Was nicht im Lebenslauf steht: wie ich arbeite und was ich gerade wissen will.",
         "cta": "Öffnen",
         "sheetTitle": "Notizen",
-        "sheetSubtitle": "Haltung, Arbeitsweise, Einflüsse und was ich gerade wissen will."
+        "sheetSubtitle": "Arbeitsweise, Haltung, offene Fragen und ein wenig Privates."
       }
     },
     "lab": {
       "label": "Labor",
       "heading": "Gebaut aus Neugier",
-      "sub": "Ohne Auftrag, ohne Deadline. Echte Daten, echte Fragen.",
+      "sub": "Eigene Projekte neben der Kundenarbeit. Ohne Auftrag, ohne Deadline, mit echten Daten.",
       "projects": {
         "bergauf": {
           "num": "01",
           "host": "bergauf.manuel.fyi",
           "title": "Bergauf",
-          "desc": "Wohin mit dem Rennrad, und wann? Pässe und Anstiege von den Alpen über das Erzgebirge bis Mallorca, mit Befahrbarkeit je Halbmonat und zehn Jahren Gipfelwetter.",
+          "desc": "Wohin mit dem Rennrad, und wann? Pässe und Anstiege von den Alpen über das Erzgebirge bis Mallorca, mit Befahrbarkeit für jeden Halbmonat und Gipfelwetter aus zehn Jahren.",
           "stack": "MapLibre · Open-Meteo · OpenRouteService · OSM"
         },
         "bridge": {
@@ -111,7 +111,7 @@
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Wer hat wen geheiratet, und woher weiß man das? Ein Stammbaum-Programm für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einem Beleg zu jeder Angabe.",
+          "desc": "Familiengeschichte festhalten, ohne sie aus der Hand zu geben. Eine App für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einer Quelle zu jeder Angabe.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -203,26 +203,26 @@
       "label": "Arbeit",
       "heading": "Wobei ich helfe",
       "sub": "Drei Beispiele aus zwanzig Jahren.",
-      "alsoLabel": "Außerdem für",
+      "alsoLabel": "Frühere Auftraggeber",
       "also": "Barkhausen Institut, JoDDiD, Baselworld, Haniel, Saxoprint, T‑Systems MMS",
       "allLink": "Alle Projekte",
       "cases": {
         "hhi": {
           "kind": "Architektur & Neubau",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Architektur-Audit und Neubau eines Katalogs für 5G-Komponenten. Typsicher von der Datenbank bis zur Oberfläche und so angelegt, dass Coding-Agenten mitarbeiten können.",
+          "desc": "Architektur-Audit und Neubau eines Katalogs, der 5G-Komponenten über ihren ganzen Lebenszyklus verwaltet. Durchgängig typsicher und so angelegt, dass Coding-Agenten mitarbeiten können.",
           "meta": "Seit 2025 · 8 Personen beraten"
         },
         "estino": {
-          "kind": "Daten lesbar machen",
+          "kind": "Lesbare Daten",
           "client": "Estino",
-          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen: Signale, Maschinen, Karten. Das unsichtbare Innere von Hardware wird lesbar, inzwischen mit eigenen Agenten.",
-          "meta": "Seit 2018 · D3 · DeckGL · AI SDK"
+          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie zeigen, was in der Hardware passiert. Erste eigene Agenten gibt es als interne Vorschau.",
+          "meta": "Seit 2018 · D3 · DeckGL"
         },
         "wegde": {
-          "kind": "Teams schneller machen",
+          "kind": "Schnellere Teams",
           "client": "weg.de / lastminute.com",
-          "desc": "Relaunch des Buchungsportals mit zehn Entwicklern und zwei Designern. Weniger Bugs, weniger Absprünge und ein Teil der Grundlage für die Übernahme.",
+          "desc": "Relaunch des Buchungsportals mit zehn Entwicklern und zwei Designern. Weniger Bugs, weniger Absprünge und eine der Grundlagen für die Übernahme durch lastminute.com.",
           "meta": "2016–2020 · über Comvel"
         }
       }

@@ -1,24 +1,24 @@
 ---
 published: 2021-04-20
-updated: 2026-12-05
+updated: 2026-12-26
 ---
 
 # Curriculum Vitae
 
 ## Profile
 
-Product engineer focused on user-facing software products since 2004. Deep in web tech; broad across UX, information architecture, agentic AI engineering and coaching.
+Since 2004 I've been developing digital products, always starting from the people who work with them: from the first sketch through UX, information architecture and technical architecture to the shipped app.
 
-Weaving LLM features and custom agents into product teams via MCP, Agent Skills and the AI SDKs. Coaching teams on resilient end-to-end tech stacks, automated quality assurance and AI-native workflows. At home where conceptual strategy meets hands-on orchestration.
+I integrate LLM features and custom agents into products. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
 
 ## Selected engagements
 
-- **Estino GmbH, since 2018.** B2B automotive engineering dashboards, signal visualisation, agent design. Agile startup rhythm: direct customer contact, listening, prioritising, abstracting, shipping features.
-- **weg.de (now lastminute.com group), 2016–2020.** Relaunch of the booking portal, core components, team enablement for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration, part of the groundwork for the acquisition by lastminute.com.
-- **Barkhausen Institut, since 2024.** Resilient architecture and automated quality for an internal research-institute portal.
-- **Family trees, since 2020.** Family-tree platform for four large German dynasties. Careful, discreet treatment of human and social complexity.
-- **Urahn, since 2026.** My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app; in the works since November 2026, in public beta since December. Offline, no account, no cloud; reads and writes GEDCOM 5.5.1 and 7.0. [urahn.app](https://urahn.app/en/)
-- **Fraunhofer Heinrich-Hertz-Institut, since 2025.** Agent-first 5G component catalogue with lifecycle management and fine-grained authorisation. Advising three developers, three designers and two product-side leads on architecture, delivery and stakeholder alignment.
+- **Fraunhofer Heinrich-Hertz-Institut, since 2025.** Catalogue for 5G components with lifecycle management and fine-grained authorisation, designed for coding agents to work on. Advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
+- **Family trees, since 2020.** Family-tree platform for four large German families, handled with care and discretion.
+- **Urahn, my own product, since 2026.** Recording a family's history without handing it over to anyone: an app for macOS, Windows and the browser that grew out of making family trees for clients. No account, no cloud, a source for every fact. In public beta since December 2026. [urahn.app](https://urahn.app/en/)
+- **Estino GmbH, since 2018.** B2B dashboards for commercial-vehicle development: signal visualisation and entity management. First agents in internal preview. Short cycles and direct customer contact.
+- **Barkhausen Institut, 2024–2026.** Robust architecture and automated quality assurance for a research institute's internal portal.
+- **weg.de (now lastminute.com group), 2016–2020.** Relaunch of the booking portal, core components, coaching for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration. Part of the groundwork for the acquisition by lastminute.com.
 
 ## Education
 

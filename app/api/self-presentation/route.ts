@@ -6,7 +6,6 @@ import {
 } from "ai";
 import type { ModelMessage } from "ai";
 
-import { readMarkdownSource } from "@/app/components/markdown-source";
 import {
   aiModelSettings,
   aiModelsThatReviseDraft,
@@ -116,20 +115,10 @@ export async function POST(req: Request) {
     });
   }
 
-  const [cv, skills, notes] = await Promise.all([
-    readMarkdownSource("curriculum-vitae", locale),
-    readMarkdownSource("skill-profile", locale),
-    readMarkdownSource("notes", locale),
-  ]);
-
-  const instructions = buildSelfPresentationInstructions(locale, angle, focus);
+  const instructions = buildSelfPresentationInstructions(locale);
   const messages: ModelMessage[] = [
     {
-      content: buildSelfPresentationPrompt(locale, angle, {
-        cv: cv.body,
-        notes: notes.body,
-        skills: skills.body,
-      }),
+      content: buildSelfPresentationPrompt(locale, angle, focus),
       role: "user",
     },
   ];

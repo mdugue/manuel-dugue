@@ -1,6 +1,6 @@
 ---
 name: skill-profile
-description: Use this skill whenever the user wants to edit, extend, or translate the Skill Profile document at public/{en,de,fr,es}/skill-profile.md — adding a new client or project, removing a discontinued engagement, updating the stack, tweaking the opener, adjusting the What-I-do table, editing an award or education entry, or harmonising any of the four locales. Trigger on phrases like "skill profile", "CV project", "add a project", "new client", "new engagement", "update my stack", "add an award", "skill-profile.md", or when the user asks to edit any file under public/{en,de,fr,es}/skill-profile.md. Enforce the established voice (fascinated, short, dry), the italic-colon project template, the sort rule (ongoing first by start year, then closed by latest activity), and the four-locale sync contract even when the user edits only one language. Keep using this skill whenever further edits to the skill profile come up — do not downgrade to free-form editing just because one request feels small.
+description: Use this skill whenever the user wants to edit, extend, or translate the Skill Profile document at public/{en,de,fr,es}/skill-profile.md — adding a new client or project, removing a discontinued engagement, updating the stack, tweaking the opener, adjusting the What-I-do table, editing an award or education entry, or harmonising any of the four locales. Trigger on phrases like "skill profile", "CV project", "add a project", "new client", "new engagement", "update my stack", "add an award", "skill-profile.md", or when the user asks to edit any file under public/{en,de,fr,es}/skill-profile.md. Enforce the established voice (concise, professional, specific), the italic-colon project template, the sort rule (ongoing first by start year, then closed by latest activity), and the four-locale sync contract even when the user edits only one language. Keep using this skill whenever further edits to the skill profile come up — do not downgrade to free-form editing just because one request feels small.
 ---
 
 # Skill Profile maintenance
@@ -23,7 +23,7 @@ Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `a
 ## Document structure (canonical order)
 
 1. `# Skill Profile` (or locale-equivalent H1)
-2. **Opener** — 1–2 short sentences directly under the H1, no heading. Leads with "Product engineer" / "Ingénieur produit" / "Ingeniero de producto" / "Product Engineer" (German). Names the year "since 2004" and the T-shape.
+2. **Opener** — two short first-person paragraphs directly under the H1, no heading. Names the year "since 2004".
 3. **Profile table** — Title, Born, Nationality, Languages, Personal interests.
 4. **What I do table** — 5 rows, agentic first: Agentic & AI / Build / Architect / Visualise / Coach (localised).
 5. **Stack today table** — 6 rows, agentic first: Agentic & AI / Languages / Frameworks / Runtime & data / Practices / Tools.
@@ -36,10 +36,11 @@ Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `a
 **Ongoing first, then closed by latest activity.**
 
 - Ongoing engagements (marked "since YYYY" / "seit YYYY" / "depuis YYYY" / "desde YYYY") come first, ordered by **start year descending** — newer starts on top.
+- Exception: a product of his own (Urahn) follows the client work it grew out of (Family trees), so the reader already knows the background.
 - Closed engagements come next, ordered by the **most recent year of activity descending**.
 - Within the same year, preserve the existing relative order unless there's a reason to change.
 
-When adding a project, walk the list and decide exactly where it slots before editing. If adding a 2024 closed project, it goes after the last ongoing entry (currently Estino, since 2018) and before the most recent closed entry (Wildstyle Network — last 2023).
+When adding a project, walk the list and decide exactly where it slots before editing. If adding a 2024 closed project, it goes after the last ongoing entry (currently Estino, since 2018) and after Barkhausen Institut (closed mid-2026).
 
 ## Project entry template
 
@@ -48,7 +49,7 @@ Use this exact shape. Every row below the context paragraph is **optional** — 
 ```markdown
 ### {Client or product name}{, City if not obvious} — {years}
 
-{One-line context: what it is, who it's for, the problem.} {Optional single fascination sentence — quiet enthusiasm, not a pitch.}
+{One-line context: what it is, who it's for, the problem.} {What Manuel did or what is particular about it, if there is something to say.}
 
 *Role:* {dry verb/noun list: concept, UX, architecture audit, training, …}
 
@@ -94,33 +95,28 @@ Locale headings:
 
 When translating:
 
-- **Translate fascination sentences, don't transliterate.** Each locale gets a version that sounds native.
+- **Rewrite, don't transliterate.** Each locale gets a version that sounds native.
 - **Keep tech names in English** (Next.js, Drizzle ORM, PostgreSQL, Playwright, Vercel AI SDK, Claude Code, Cursor, MCP, Agent Skills, SGLang, OpenRouter).
 - **"Agentic & AI" is partially translated**: `Agentic & KI` (DE), `Agentic & IA` (FR), `Agentic & IA` (ES). We kept "Agentic" in English because no established German/French/Spanish term exists yet.
 - **"since 2008"** becomes `seit 2008` / `depuis 2008` / `desde 2008`.
 - **Cities with exonyms**: Munich is OK, but the company's registered address wins for proper nouns. We use `Duisburg` in all four locales (not `Duisbourg`), `Dresden` / `Dresde`, `München` / `Munich` / `Múnich`, `Hamburg` / `Hambourg` / `Hamburgo` by locale.
 
-## Opener templates
+## Opener
 
-Drop-in starting points; tune rather than rewrite when small updates are needed.
+Two short first-person paragraphs, the same in the CV: what he does and since when (2004), then LLM features and agents, coaching and how he likes to work. Name no platform or product here: the web is his medium, not his subject. Edit the existing text in all four locales rather than starting from a template. No "Deep in X; broad across Y".
 
-- EN: `Product engineer building user-facing, agent-friendly web products since 2008. Deep in React, Next.js and TypeScript; broad across UX, information design, architecture, AI engineering and training.`
-- DE: `Product Engineer — baut seit 2008 nutzerzentrierte, agent-freundliche Web-Produkte. Tief in React, Next.js und TypeScript; breit aufgestellt in UX, Informationsdesign, Architektur, AI Engineering und Schulung.`
-- FR: `Ingénieur produit — je construis depuis 2008 des produits web orientés utilisateur, pensés pour cohabiter avec des agents. Ancré en React, Next.js et TypeScript ; à l'aise en UX, design d'information, architecture, AI engineering et formation.`
-- ES: `Ingeniero de producto — construyo desde 2008 productos web orientados al usuario y pensados para convivir con agentes. Profundo en React, Next.js y TypeScript; amplio en UX, diseño de información, arquitectura, AI engineering y formación.`
+## Tone
 
-## Tone: fascinated, short, dry
+The goal: a possible client who has never heard of the project understands in one read what it was for and what Manuel contributed. Concise, professional, specific.
 
-- **At most one fascination sentence per project.** Skip it when forced. Examples of the right texture:
-  - "5G components have a life of their own; the catalogue follows them through it."
-  - "Signals, machines, maps — making the invisible workings of hardware readable."
-  - "Watches measure time; an intranet measures a company — both rely on tiny gears meshing."
-  - "Political education that survives being scrolled past."
-  - "A window into the fire — translated into numbers the operator can read."
-- **Avoid pitch-deck language.** No "mission-critical", "cutting-edge", "enterprise-grade", "synergies".
-- **Avoid hedges.** No "Goal:", "Topic:", "Responsibilities:" as sentence starters — the bold labels already carry that weight.
-- **Prefer verbs over nouns** in the `*Role:*` line: "Architecture audit, rewrite design, hands-on implementation." beats "Responsible for the architecture audit and the rewrite design."
-- **One idea per sentence.** If a project needs three sentences to explain, reconsider which one is the story.
+- **Context first.** What it is and for whom, then the details. Tools go in the `*Stack:*` line.
+- **Honest status.** Closed work gets a closed range of years, betas and previews are called that. Agents at Estino are an internal preview (December 2026).
+- **His own words, precisely.** "entwickeln", "entwerfen", "zeigen" rather than "machen", and the actual thing (a portal, a dashboard) rather than "software". No pitch-deck language.
+- **Facts only.** No invented reasons or results, and nothing about what went on inside a client's organisation or family.
+
+"Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images" is right.
+
+The self-portrait on the home page is a different kind of text with its own goal, see `i18n/self-presentation-prompt.ts`. Its briefs repeat facts from the documents (dates, clients, status), so update them when those change.
 
 ## Formatting rules (enforce automatically)
 
@@ -152,7 +148,7 @@ Drop-in starting points; tune rather than rewrite when small updates are needed.
 **Add a new project:**
 1. Determine year(s) and whether ongoing or closed.
 2. Find the insertion point per the sort rule.
-3. Draft the entry in EN first using the template; add an optional fascination sentence only if it lands naturally.
+3. Draft the entry in EN first using the template.
 4. Translate to DE, FR, ES — match the voice of each locale, keep tech names English.
 5. Apply the same insertion across all four files.
 
@@ -166,6 +162,6 @@ Drop-in starting points; tune rather than rewrite when small updates are needed.
 3. Mirror additions/removals in all four locales.
 
 **Tune the opener:**
-1. Keep it 1–2 sentences.
-2. Keep the anchor year "since 2008" / "seit 2008" / "depuis 2008" / "desde 2008".
-3. Keep the T-shape phrasing: deep-in-X; broad-across-Y.
+1. Keep the two short first-person paragraphs and the anchor year 2004.
+2. Make the same change in the CV's profile section if the user agrees, since both share the text.
+3. Mirror it in all four locales.
