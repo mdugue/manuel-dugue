@@ -133,7 +133,7 @@ Say what he used to think and what he thinks now, and where that shows in his wo
     focus
   ) => `The question: what does Manuel work on, and what keeps coming back in it?
 The subject of this text, from <skill-profile>: ${pick(themeFocus, focus)}
-Start with the kind of task that connects the work, then show it with one engagement: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
+Open with what his software makes possible for the people who use it, as something he likes doing or is good at. Then show it with one engagement: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
 };
 
 // The section around the text and the chapter title shown above it, as the
@@ -164,6 +164,12 @@ Visitors have already read <page-header> and <work-section>, so don't retell eit
 
 What this text is about
 ${angleBriefs[angle](focus)}
+
+The first sentence
+It is the first thing a possible client reads about Manuel in his own words, so it has to say something about him that is worth knowing: what he does, for whom, or what he cares about in his work. It is concrete, stands on its own and makes the reader want to go on.
+- Say the thing itself. Don't announce it, don't comment on the title, and don't use a colon to lead up to it.
+- The title may speak of things that recur. Don't turn that into "my task is often the same" or "again and again": it makes his work sound monotonous.
+- Don't open with a gap, a doubt or a weakness. If the subject is an open question or a changed opinion, open with the work or the interest it comes from.
 
 How to write it
 - 35 to 65 words, in one or two paragraphs. Every sentence says something specific. Cut whatever could stand on anyone's portfolio.
@@ -239,6 +245,7 @@ Now write the text under the title "${title}" in ${languageName[lang]}, about ${
 export function buildSelfPresentationReview(lang: Locale): string {
   return `Check your text the way a critical editor would:
 - Would a reader who knows nothing about Manuel understand why each client, project, tool or hobby comes up? Is old work introduced as old, and tied to today? If not, add a short clause.
+- Does the first sentence say something concrete and appealing about Manuel, without announcing anything or making his work sound monotonous? If not, write a new one.
 - Is his work the subject, and is anything private at most one short remark, introduced as such?
 - Would any sentence fit on anyone's portfolio? Make it specific or cut it.
 - Is anything chatty, clumsy, a slogan, a clever closing line, "not X but Y" or a list of three? Rewrite it.
