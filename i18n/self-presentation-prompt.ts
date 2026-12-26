@@ -103,7 +103,7 @@ const stanceFocus = [
 // Always a question from his work first. Private interests may only follow it,
 // and as such.
 const curiosityFocus = [
-  "Where the limits of agents in products lie, and how people actually want to use them. He integrates LLM features and custom agents into products (<skill-profile>), and in his own coding he now more often writes the rules that coding agents work by (<notes>). At Estino, agents are only being trialled internally as a preview: leave that out, or call it exactly that.",
+  "Where the limits of agents in products lie, and how people actually want to use them. He integrates LLM features and custom agents into products (<skill-profile>), and in his own coding he now more often writes the rules that coding agents work by (<notes>). At Estino there are first agents, so far only as an internal preview: you may mention them, but only in those terms, and never as something customers use.",
   "What can be made out of open geodata. Visualising complex and geographic data is one of his professional skills. He tries things out in projects of his own: a digital model of Dresden that is meant to look beautiful without being photorealistic, and Bergauf, which shows which passes are rideable and when. He rides a road bike himself; that belongs in one short remark at most.",
   "How people can record something as personal as their family's history without handing it over to a platform. He knows the subject from making family trees for clients since 2020. Urahn, a product of his own in public beta, is his attempt at an answer: the data stays on the user's computer, without an account, and every fact has a source.",
 ];

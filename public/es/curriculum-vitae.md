@@ -16,7 +16,7 @@ Integro funciones LLM y agentes a medida en productos. Asesoro a equipos en arqu
 - **Fraunhofer Heinrich-Hertz-Institut, desde 2025.** Catálogo de componentes 5G con gestión del ciclo de vida y autorización detallada, preparado para que colaboren agentes de código. Asesoramiento a tres desarrolladores, tres diseñadores y dos responsables de producto: arquitectura, entrega y coordinación.
 - **Árboles genealógicos, desde 2020.** Plataforma genealógica para cuatro grandes familias alemanas, realizada con cuidado y discreción.
 - **Urahn, producto propio, desde 2026.** Conservar la historia de una familia sin dejarla en manos de terceros: una aplicación para macOS, Windows y el navegador, nacida del trabajo con árboles genealógicos para clientes. Sin cuenta, sin nube, con una fuente para cada dato. En beta pública desde diciembre de 2026. [urahn.app](https://urahn.app/en/)
-- **Estino GmbH, desde 2018.** Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Ciclos cortos y contacto directo con los clientes.
+- **Estino GmbH, desde 2018.** Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Primeros agentes en versión preliminar interna. Ciclos cortos y contacto directo con los clientes.
 - **Barkhausen Institut, 2024–2026.** Arquitectura robusta y control de calidad automatizado para el portal interno de un instituto de investigación.
 - **weg.de (ahora grupo lastminute.com), 2016–2020.** Relanzamiento del portal de reservas, componentes centrales, coaching de diez desarrolladores y dos diseñadores. Menos errores, menos rebote y churn, iteraciones más rápidas. Parte de la base para la compra por lastminute.com.
 

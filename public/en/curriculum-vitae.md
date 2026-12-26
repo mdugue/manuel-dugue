@@ -16,7 +16,7 @@ I integrate LLM features and custom agents into products. I coach teams on robus
 - **Fraunhofer Heinrich-Hertz-Institut, since 2025.** Catalogue for 5G components with lifecycle management and fine-grained authorisation, designed for coding agents to work on. Advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
 - **Family trees, since 2020.** Family-tree platform for four large German families, handled with care and discretion.
 - **Urahn, my own product, since 2026.** Recording a family's history without handing it over to anyone: an app for macOS, Windows and the browser that grew out of making family trees for clients. No account, no cloud, a source for every fact. In public beta since December 2026. [urahn.app](https://urahn.app/en/)
-- **Estino GmbH, since 2018.** B2B dashboards for commercial-vehicle development: signal visualisation and entity management. Short cycles and direct customer contact.
+- **Estino GmbH, since 2018.** B2B dashboards for commercial-vehicle development: signal visualisation and entity management. First agents in internal preview. Short cycles and direct customer contact.
 - **Barkhausen Institut, 2024–2026.** Robust architecture and automated quality assurance for a research institute's internal portal.
 - **weg.de (now lastminute.com group), 2016–2020.** Relaunch of the booking portal, core components, coaching for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration. Part of the groundwork for the acquisition by lastminute.com.
 

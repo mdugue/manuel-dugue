@@ -72,7 +72,7 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 y 7.0, PWA, Sentry.
 
 ### Estino GmbH — desde 2018
 
-Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Muestran lo que ocurre dentro del hardware. Los agentes de IA están por ahora en pruebas internas, como versión preliminar.
+Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Muestran lo que ocurre dentro del hardware. Los primeros agentes propios están, por ahora, en versión preliminar interna.
 
 _Rol:_ Conceptualización, UX, formación, desarrollo.
 

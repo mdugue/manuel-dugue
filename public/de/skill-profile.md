@@ -72,7 +72,7 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 und 7.0, PWA, Sentry.
 
 ### Estino GmbH — seit 2018
 
-B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung und Entity-Management. Sie machen sichtbar, was in der Hardware passiert. KI-Agenten sind bisher nur intern als Vorschau in Erprobung.
+B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung und Entity-Management. Sie machen sichtbar, was in der Hardware passiert. Erste eigene Agenten gibt es bisher als interne Vorschau.
 
 _Rolle:_ Konzeption, UX, Schulung, Entwicklung.
 

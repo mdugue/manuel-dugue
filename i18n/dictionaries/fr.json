@@ -219,7 +219,7 @@
         "estino": {
           "kind": "Rendre les données lisibles",
           "client": "Estino",
-          "desc": "Tableaux de bord pour le développement de véhicules utilitaires. Ils montrent ce qui se passe à l’intérieur du matériel. Développés par cycles courts, en contact direct avec les clients.",
+          "desc": "Tableaux de bord pour le développement de véhicules utilitaires. Ils montrent ce qui se passe à l’intérieur du matériel. De premiers agents sur mesure existent en préversion interne.",
           "meta": "Depuis 2018 · D3 · DeckGL"
         },
         "wegde": {

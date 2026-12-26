@@ -216,7 +216,7 @@
         "estino": {
           "kind": "Daten lesbar machen",
           "client": "Estino",
-          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert. Entwickelt in kurzen Zyklen, im direkten Kontakt mit den Kunden.",
+          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert. Erste eigene Agenten gibt es als interne Vorschau.",
           "meta": "Seit 2018 · D3 · DeckGL"
         },
         "wegde": {

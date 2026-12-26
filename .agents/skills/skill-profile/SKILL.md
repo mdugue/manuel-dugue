@@ -125,7 +125,7 @@ Readers don't know the clients, projects or tools. Every name needs its context 
 | Old work | As an early example of something he still does ("even then, the task was …"), and say that the technology is of its time. |
 | His own products | The need first, then where the idea came from (client work), then the platform. Not "my family-tree program". |
 | Technology | The task first, tools in the `*Stack:*` line. The web is a means, so don't lead with it. AI and agents are part of his expertise and stay prominent. |
-| Trials and previews | Say so ("so far only trialled internally"). Agents at Estino are in this state as of December 2026. |
+| Trials and previews | Mention them, and say what state they are in ("first agents, in internal preview"). Agents at Estino are in this state as of December 2026. |
 | Private interests | In their own section or after a bridge such as "outside work". |
 
 The self-portrait prompt (`i18n/self-presentation-prompt.ts`) follows the same rules.

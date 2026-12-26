@@ -216,7 +216,7 @@
         "estino": {
           "kind": "Making data readable",
           "client": "Estino",
-          "desc": "Dashboards for commercial-vehicle development. They show what is happening inside the hardware. Developed in short cycles, in direct contact with customers.",
+          "desc": "Dashboards for commercial-vehicle development. They show what is happening inside the hardware. First custom agents are in internal preview.",
           "meta": "Since 2018 · D3 · DeckGL"
         },
         "wegde": {

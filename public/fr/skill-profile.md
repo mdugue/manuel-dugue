@@ -72,7 +72,7 @@ _Stack :_ Tauri, React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
 
 ### Estino GmbH — depuis 2018
 
-Tableaux de bord B2B pour le développement de véhicules utilitaires : visualisation de signaux et gestion d'entités. Ils montrent ce qui se passe à l'intérieur du matériel. Des agents IA sont testés, pour l'instant uniquement en interne, en préversion.
+Tableaux de bord B2B pour le développement de véhicules utilitaires : visualisation de signaux et gestion d'entités. Ils montrent ce qui se passe à l'intérieur du matériel. De premiers agents sur mesure existent, pour l'instant en préversion interne.
 
 _Rôle :_ Conception, UX, formation, développement.
 

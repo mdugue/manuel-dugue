@@ -72,7 +72,7 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
 
 ### Estino GmbH — since 2018
 
-B2B dashboards for commercial-vehicle development: signal visualisation and entity management. They show what is happening inside the hardware. AI agents are so far only being trialled internally, as a preview.
+B2B dashboards for commercial-vehicle development: signal visualisation and entity management. They show what is happening inside the hardware. First custom agents are so far in internal preview.
 
 _Role:_ Concept, UX, training, development.
 

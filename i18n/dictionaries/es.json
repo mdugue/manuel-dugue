@@ -216,7 +216,7 @@
         "estino": {
           "kind": "Hacer legibles los datos",
           "client": "Estino",
-          "desc": "Cuadros de mando para el desarrollo de vehículos industriales. Muestran lo que ocurre dentro del hardware. Desarrollados en ciclos cortos, en contacto directo con los clientes.",
+          "desc": "Cuadros de mando para el desarrollo de vehículos industriales. Muestran lo que ocurre dentro del hardware. Los primeros agentes propios están en versión preliminar interna.",
           "meta": "Desde 2018 · D3 · DeckGL"
         },
         "wegde": {
