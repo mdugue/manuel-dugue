@@ -12,7 +12,7 @@ export const socialProofSchema = z.object({
         q: z
           .string()
           .describe(
-            "One short sentence, at most two. Roughly 15 to 30 words total. Dry, editorial, slightly self-deprecating. No bullet points, no emojis, no corporate hype."
+            "What the person says about working with Manuel, in one or two complete spoken sentences, 15 to 35 words. Everyday language, dry humour, no slogan and no punchline."
           ),
         role: z
           .string()

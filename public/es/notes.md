@@ -1,54 +1,54 @@
 ---
 published: 2026-10-06
-updated: 2026-10-06
+updated: 2026-12-26
 ---
 
 # Notas
 
-Lo que no está en el currículum ni en el perfil de habilidades. El autorretrato de la página de inicio también se nutre de aquí.
+Aquí está lo que no cabía en el currículum ni en el perfil de habilidades. Los modelos que escriben el autorretrato de la página de inicio también leen esto.
 
 ## Lo que pienso
 
-- Empiezo por quién tiene que leer o usar algo, no por la tecnología.
-- Prefiero menos piezas a piezas ingeniosas.
-- Una base de código debería estar organizada de modo que personas nuevas y agentes de programación puedan colaborar sin una larga puesta al día.
-- Marco con claridad el contenido sintético. En esta web, cada texto generado dice que lo es.
+Cuando empiezo algo nuevo, primero pregunto quién va a tener que leerlo o usarlo. La tecnología viene después. Y si puedo elegir, me quedo con la solución que tiene menos piezas antes que con la más ingeniosa.
+
+El código tiene que estar lo bastante ordenado para que la gente nueva se ubique rápido. Con los agentes de código pasa lo mismo.
+
+Si algo lo ha escrito una IA, lo digo. En esta web está indicado en todos los textos generados.
 
 ## He cambiado de opinión
 
-- Antes quería escribir cada detalle yo mismo. Ahora escribo más a menudo las reglas con las que escriben los agentes.
-- Antes veía los tests como algo que se añade al final. Ahora son los tests automatizados los que hacen posible cambiar rápido.
-- Antes pensaba que el buen software convence por sí solo. Ahora sé que ponerse de acuerdo con todas las personas implicadas cuesta al menos tanto trabajo como el código.
+- Durante mucho tiempo quise escribir cada detalle yo mismo. Ahora muchas veces escribo solo las reglas que tienen que seguir los agentes.
+- Los tests eran para mí algo que se añade al final. Lo veo de otra manera desde que sé lo rápido que se puede cambiar algo cuando están automatizados.
+- Antes creía que el buen software convencía a la gente por sí solo. Pues no. Ponerse de acuerdo con todos da al menos tanto trabajo como el código.
 
 ## Cómo trabajo
 
-- Prefiero hablar directamente con quienes usan o encargan el producto, sin intermediarios.
-- En casi todos los proyectos también formo al equipo. Quiero que pueda seguir sin mí cuando me vaya.
-- Prefiero enseñar pronto un prototipo a describir un concepto durante mucho tiempo.
-- Un buen momento en un proyecto es cuando las cosas encajan: las bases están puestas y el proyecto coge velocidad. O cuando un grupo de personas se convierte en un equipo.
+Me gusta hablar directamente con la gente que usa el producto o que lo ha encargado, sin pasar por tres intermediarios. Y en lugar de describir un concepto durante mucho tiempo, prefiero enseñar pronto un prototipo.
+
+En casi todos los proyectos también doy formación, porque el equipo tiene que poder seguir sin mí cuando me vaya.
+
+Me gusta sobre todo el momento en que las bases ya están y de pronto todo empieza a avanzar rápido. O cuando unas cuantas personas se van convirtiendo en un equipo.
 
 ## Origen e influencias
 
-- Además de informática, estudié arte y diseño e hice cine experimental. La mirada para la imagen y el montaje se me ha quedado.
-- Latinoamérica me marcó: cómo allí se entrelazan el pragmatismo y la cultura. Y darme cuenta de las oportunidades que hay en Europa.
-- El alemán y el francés son mis dos lenguas maternas.
-- La tipografía y la arquitectura también me interesan fuera del trabajo.
-- Ciclismo de carretera y triatlón: medir, entender y mejorar el rendimiento. Subir puertos.
+Estudié informática y, en paralelo, arte y diseño. En esa época también hice cine experimental, y todavía me fijo en la imagen y el montaje.
 
-## Lo que quiero averiguar
+Latinoamérica me marcó. Me gusta lo bien que se llevan allí el pragmatismo y la cultura. Allí también me di cuenta de las oportunidades que tenemos en Europa.
 
-- Dónde están los límites de los agentes en los productos y cómo quieren usarlos de verdad las personas.
-- Si con datos geográficos abiertos se puede hacer un gemelo digital de Dresde que sea bonito sin ser fotorrealista.
-- Adónde llevar la bici de carretera, y cuándo: qué puertos y subidas de los Alpes, los Montes Metálicos o Mallorca se pueden subir ahora mismo.
+El alemán y el francés son mis dos lenguas maternas. La tipografía y la arquitectura me interesan también después del trabajo. Además monto en bici de carretera, a poder ser subiendo puertos, y hago triatlón. Me gusta medir cómo voy y entender cómo mejorar.
+
+## A qué le doy vueltas ahora
+
+- ¿Dónde están los límites de los agentes en los productos? ¿Y cómo quiere usarlos la gente en realidad?
+- ¿Se puede hacer con datos geográficos abiertos un modelo de Dresde que sea bonito aunque no parezca una foto?
+- ¿Adónde puedo ir ahora con la bici de carretera? Es decir, qué puertos y subidas de los Alpes, los Montes Metálicos o Mallorca están bien en este momento.
 
 ## Límites
 
-- No soy especialista en back-end para grandes sistemas distribuidos.
-- Acepto a disgusto proyectos en los que solo se espera que ejecute, sin pensar con el equipo.
-- Con IA consigo que Kubernetes funcione y luego sé leerlo. Saberme todos los comandos de memoria no me interesa.
+Para el back-end de grandes sistemas distribuidos no soy la persona adecuada. Con IA consigo que Kubernetes funcione y luego entiendo lo que pone, pero no quiero aprenderme todos los comandos de memoria.
+
+Los proyectos en los que solo tengo que ejecutar, sin pensar con los demás, los acepto a disgusto.
 
 ## Fuera del trabajo
 
-- Hago fotografía.
-- Música: escucho casi de todo. Toco el violín y a veces canto en un grupo.
-- Me gusta cocinar, a menudo recetas de Ottolenghi.
+Hago fotos y me gusta cocinar, a menudo recetas de Ottolenghi. Escucho casi todo tipo de música, toco el violín y a veces canto en un grupo.

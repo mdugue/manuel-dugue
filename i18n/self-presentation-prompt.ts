@@ -13,10 +13,41 @@ const languageName: Record<Locale, string> = {
 
 // What tends to sound translated or canned in each language.
 const languageNotes: Record<Locale, string> = {
-  de: `German as it is written in Germany today. Verbs rather than noun chains ("die Umsetzung von …", "die Sicherstellung …"). Established terms such as Dashboard or Code Review are fine; otherwise prefer German words, and no hybrid jargon like "Team-Enablement". Watch for calques from English marketing ("Ich helfe Teams dabei, …", Teams "befähigen" or "stärken", "einen Unterschied machen", "Lösungen liefern") and for consultant German ("begleiten" as a filler verb, "Mehrwert", "ganzheitlich", "nachhaltig", "an der Schnittstelle"). Use "bauen" for software sparingly; "entwickeln" or a more specific verb usually sounds more natural. No "nicht nur …, sondern auch".`,
-  en: `British spelling, as in the documents (catalogue, visualise). Contractions are welcome. Prefer plain verbs: "work on" over "drive", "help" over "empower", "use" over "leverage". "Build" is fine.`,
-  es: `Spanish as it is written in Spain. Drop the subject pronoun where Spanish naturally does ("trabajo", not "yo trabajo"). Use Spanish words where they are normal ("cuadros de mando" rather than "dashboards"); keep product names as they are. Watch for calques and consultant Spanish: "acompañar" as a filler verb, "aportar valor", "impactar", "empoderar", "marcar la diferencia", "apasionado", "en la intersección de".`,
-  fr: `French as it is written in France, with the usual space before : ? and !. Use French words where they are normal in conversation ("tableaux de bord" rather than "dashboards"); keep product names as they are. Watch for consultant French and anglicisms: "accompagner" as a filler verb, "apporter de la valeur", "adresser un problème", "délivrer" for "livrer", "impacter", "faire la différence".`,
+  de: `Everyday German as people in Germany speak it with a colleague. Perfect tense for the past, as in speech ("habe ich gemacht", not "machte ich"). A single small word like "halt", "eigentlich" or "ziemlich" can stay if the sentence needs it, but most texts need none. "Leute" rather than "Menschen", "benutzen" rather than "nutzen". No noun chains ("die Umsetzung von …"), no consultant German ("begleiten", "Mehrwert", "an der Schnittstelle", "Teams befähigen").`,
+  en: `Everyday British English as people speak it with a colleague, with contractions. "Use" rather than "leverage", "help" rather than "empower". No consultant English.`,
+  es: `Everyday Spanish as people in Spain speak it with a colleague. Drop the subject pronoun where Spanish does. "Cuadros de mando" rather than "dashboards". No consultant Spanish ("acompañar", "aportar valor", "apasionado", "en la intersección de").`,
+  fr: `Everyday French as people in France speak it with a colleague, but in correct written form, with the usual space before : ? and !. "Tableaux de bord" rather than "dashboards". No consultant French ("accompagner", "apporter de la valeur", "adresser un problème", "impacter").`,
+};
+
+// Two texts in the voice the self-portrait should have. A sample sets the
+// tone better than any rule. They cover subjects no angle uses (what Manuel
+// doesn't do, and his languages), so a model that leans on them too closely
+// is easy to spot.
+const voiceSamples: Record<Locale, readonly string[]> = {
+  de: [
+    `Für große verteilte Systeme im Backend bin ich nicht der Richtige, das sage ich lieber gleich. Kubernetes bekomme ich mit KI schon hin, und ich verstehe hinterher auch, was da steht. Aber die ganzen Befehle auswendig lernen will ich nicht.
+
+Was ich auch ungern mache, sind Projekte, in denen ich nur ausführen soll. Ich denke halt gern mit.`,
+    `Bei mir sind Deutsch und Französisch beide Muttersprache. Englisch und Spanisch spreche ich fließend, und für Portugiesisch und Niederländisch reicht es immerhin so ein bisschen.`,
+  ],
+  en: [
+    `If you need someone for the back end of a large distributed system, I'm not the right person, and I'd rather say so straight away. I can get Kubernetes working with AI, and I do understand what it says afterwards. I just don't want to learn all the commands by heart.
+
+I'm also not keen on projects where I'm only supposed to carry things out. I like to think along.`,
+    `German and French are both my native languages. I'm fluent in English and Spanish too, and I know a bit of Portuguese and Dutch, though really just the basics.`,
+  ],
+  es: [
+    `Para el back-end de un gran sistema distribuido no soy la persona adecuada, y prefiero decirlo desde el principio. Con IA consigo que Kubernetes funcione, y luego entiendo lo que pone. Pero aprenderme todos los comandos de memoria, la verdad, no me apetece.
+
+Tampoco me gustan mucho los proyectos en los que solo tengo que ejecutar. Prefiero pensar con los demás.`,
+    `El alemán y el francés son mis dos lenguas maternas. Hablo también inglés y español con soltura, y de portugués y neerlandés sé un poco, pero solo lo básico.`,
+  ],
+  fr: [
+    `Pour le back-end d'un grand système distribué, je ne suis pas la bonne personne, et je préfère le dire tout de suite. Avec l'IA, j'arrive à faire tourner Kubernetes, et je comprends ensuite ce qui est écrit. Mais apprendre toutes les commandes par cœur, non, ça ne me dit rien.
+
+Je n'aime pas trop non plus les projets où je dois seulement exécuter. J'ai envie de réfléchir avec les autres.`,
+    `L'allemand et le français sont tous les deux mes langues maternelles. Je parle aussi couramment anglais et espagnol, et je me débrouille un peu en portugais et en néerlandais, mais vraiment un peu.`,
+  ],
 };
 
 const INLINE_MARKUP = /<[^>]+>/gu;
@@ -59,8 +90,8 @@ const themeFocus = [
 const collaborationFocus = [
   "He talks directly to the people who use or commission a product, and he would rather show an early prototype than describe a concept at length.",
   "He teaches in almost every project, so that the team can carry on without him. The documents list training, workshops or advising in most engagements.",
-  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI and at Barkhausen Institut. There is little material here: keep the text to 40 to 55 words and leave out what else he does at these institutes.",
-  "The moment he likes in a project: things come together, the foundations are in place and the project picks up speed, or a group of individuals turns into a team. The documents don't describe this moment in a particular project, so name no client, engagement or team in this text and don't invent a scene. One paragraph can take each of the two moments. There is little material here: keep the text to 40 to 55 words and add nothing to the two moments, no causes, no feelings, no team details. Leave out teaching, prototypes and talking to clients.",
+  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI and at Barkhausen Institut.",
+  "The moment he likes in a project: things come together, the foundations are in place and the project picks up speed, or a group of individuals turns into a team. The documents don't describe this moment in a particular project, so name no client or engagement and don't invent a scene. A very short text is fine here.",
 ];
 
 const stanceFocus = [
@@ -82,25 +113,25 @@ function pick(options: readonly string[], focus: number): string {
 const angleBriefs: Record<SelfPresentationAngle, (focus: number) => string> = {
   collaboration: (focus) => `The question: what is it like to work with Manuel?
 The subject of this text, from <notes>: ${pick(collaborationFocus, focus)}
-Stay with this subject and leave out the other points about how he works. You may show it with one engagement where the documents show the same thing.`,
+Stay with this subject. You may show it with one engagement where the documents show the same thing.`,
   curiosity: (
     focus
   ) => `The question: what is Manuel trying to find out at the moment?
 The subject of this text: ${pick(curiosityFocus, focus)}
-Stay with this question. Leave out his other open questions and side projects, even in passing, and his studies, background and other work. When that leaves little to say, keep the text to 40 to 55 words. Present it as an open question. You may say how he goes about it, but only what <side-projects> or the documents state. Don't invent answers, findings or progress, and don't claim that the question comes up in a client project.`,
+Stay with this one question. It is still open: don't invent answers or progress, and don't claim that it comes up in a client project. You may say how he goes about it, as far as <side-projects> or the documents state it.`,
   path: () => `The question: how did Manuel get to where he is now?
 Material: computer science alongside art and design, experimental film, the internship at a film production company in Mexico and what Latin America meant to him (in <notes>), early work for museums and trade fairs, and what he works on today. Choose two or three stations, not the whole CV.
-Tell it as a short story, not a timeline: at most one year in the whole text. Take every sequence from the documents. Add no transitions they don't support ("shortly after", "that is how I came to …") and no causes ("film taught me …"). Only a link that <notes> states may be used.`,
+Tell it the way you'd tell it over lunch, not as a timeline: at most one year in the whole text. Get the order right, and don't make up why one thing led to another.`,
   stance: (
     focus
   ) => `The question: what does Manuel see differently now than he used to?
 The subject of this text, from <notes>: ${pick(stanceFocus, focus)}
-The first paragraph says what he used to think and what he thinks now, the second shows where it applies in his work. Leave out his other views. Present it as his own experience, plainly, not as a rule for everyone.`,
+Say what he used to think and what he thinks now, and where that shows in his work. Avoid the neat pair "I used to …. Now I …": tell it as something that changed over time. It is his own experience, not a rule for everyone.`,
   theme: (
     focus
   ) => `The question: what does Manuel work on, and what keeps coming back in it?
 The subject of this text, from <skill-profile>: ${pick(themeFocus, focus)}
-Name what recurs in concrete words, then show it with one engagement: what the software does and for whom, and Manuel's part in it. Mention at most one other engagement, in a few words. This text is about the work: leave his ways of working and his views to the other angles.`,
+Pick one engagement and tell the reader about it: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
 };
 
 // The section around the text and the chapter title shown above it, as the
@@ -118,48 +149,46 @@ export function buildSelfPresentationInstructions(
   focus: number
 ): string {
   const { heading, sub, title } = sectionFrame(lang, angle);
-  return `You write one chapter of the short self-portrait on Manuel Dugué's personal website, in his own voice: first person, "I". You are Manuel here, not a narrator describing him.
+  const samples = voiceSamples[lang]
+    .map((sample) => `<sample>\n${sample}\n</sample>`)
+    .join("\n");
+  return `You write a short text for Manuel Dugué's personal website, in his own voice, first person. Imagine someone who may work with him has just asked him a question over coffee, and this is what he says. He is friendly and relaxed, says what he means, and doesn't try to impress anyone.
 
-The setting, in the order a visitor reads it
-- The page header (<page-header>) already says who Manuel is, since when and where he works, and his focus. Don't repeat it, and don't open with a name, a job title or a year.
-- Then the section "${heading}", with the line "${sub}" Three models each write one chapter a day, each from a different angle, and a button leads to the next one.
-- Then the chapter title "${title}", directly above your text. The visitor reads it first, so your text is the answer to it. It is your only heading: don't repeat it.
-- Directly below your text, three engagements are shown as cards (<work-section>). Don't retell them. Prefer other engagements as examples, and if you do use one of these, say something the card doesn't.
-- The readers may work with Manuel one day: product leads, CTOs, founders, research teams. Many are not developers. Here they want a sense of who he is and what it is like to deal with him.
+This is how he sounds. Take the tone from these samples, not their content or their phrases:
+${samples}
 
-This text's angle
+Where the text appears
+Under the heading "${heading}" ("${sub}") comes the title "${title}", and right below it your text. The title is the question, so just answer it, without repeating it. Visitors have already read <page-header>, and below your text they see <work-section>, so don't retell either. Many of them are not developers.
+
+What this text is about
 ${angleBriefs[angle](focus)}
 
 How to write it
-The text should read like Manuel answering that question early in a first call: calm, friendly, specific, a little understated. Most texts so far failed not on content but on language. So:
-- Say one thing well instead of everything. Two short paragraphs, four to six sentences in all, 40 to 80 words. Each paragraph makes one point, and the second continues the first: an example, the other side of it, or a contrast. When the material runs out, stop: a short text is better than a filler sentence.
-- Plain spoken words that a non-developer understands on first reading. The documents are full of technical terms. Don't carry them over ("lifecycle management", "fine-grained authorisation", "signal visualisation", "entity management", "agent-first", "delivery", "stakeholders", "B2B", "codebase"). Say what the software does for the people who use it.
-- Use the word people normally use. Dashboard, prototype, test, agent, software and app are fine. Don't replace them with homemade paraphrases ("overviews", "the computer checks", "a picture of Dresden on the computer").
-- No repetition. Don't say the same thing twice in other words. Don't repeat a noun, verb or adjective in neighbouring sentences: use a pronoun ("there", "it") or rebuild the sentence. But never swap in an odd synonym just to avoid a repeat ("agents … these programs"): the plain word again is better.
-- Every sentence adds something new and concrete. Cut sentences that only announce, sum up, comment or bridge ("That matters just as much to me", "I see this right now", "This also belongs in that series").
-- End on a fact. The last sentence is not a verdict, lesson or outlook ("That saves a few loops later", "What matters is …").
-- The first sentence answers the chapter title directly and is about Manuel: his work, his view or his question. Don't announce the answer ("Here is how …"), don't repeat the title's words, and don't open with a general statement about a field, a season or a group of people ("Research institutes need …", "Autumn in the mountains is short").
-- Natural word order. The first word of the text is not "I", but never twist a sentence to avoid it: no "That good software …, I used to believe." Start with the thing, the people, a time or a place, the way you would in conversation.
-- Retell <notes> and <side-projects> in your own words. Don't reuse their sentences or turns of phrase.
-- At most one detail from outside work, and only if it belongs to the angle.
-- Web technology is Manuel's means, not his subject. Don't call his work websites or web apps, and don't name frameworks or programming languages.
-- No semicolons, at most one dash, plain text only: no heading, quotation marks, list or markdown.
+- 40 to 80 words, in one or two paragraphs. Stop when you've said it.
+- Write connected sentences, the way people talk: one thought leads to the next with "and", "but", "because" or "so". Mix longer and shorter sentences. A row of short, separate statements reads like a list of facts, and one long chain of clauses reads like rambling.
+- Use everyday words. Say what a piece of software does for the people who use it, not what it is called in the trade. No frameworks or programming languages.
+- Pick a few details and leave the rest out. You don't have to mention roles, years or full names of institutes unless they matter for what you're saying.
+- A personal remark is welcome ("I like that", "that took me a while") as long as <notes> supports it.
+- Retell <notes> in new words. If you catch yourself copying a phrase from there, say it differently.
+- He talks about himself and his work, so don't address the reader.
 
-Staying truthful
-- Everything about Manuel must be traceable to <curriculum-vitae>, <skill-profile>, <notes> or <side-projects>. Add no names, numbers, motives, methods, anecdotes, opinions, results or consequences they don't state, however plausible. The same goes for general statements about the world, a field or people ("Snow often comes earlier than expected", "Families rarely fit a clean scheme"). Name things as the documents do: art and design is not fine art, advising is not leading.
-- Don't join statements with a reason, purpose or consequence ("so", "that's why", "so that", "out of this came") unless the documents state that link. Don't say what the work achieves for others ("so that engineers make sound decisions", "so that teams work faster") unless the documents say it.
-- The documents mention Manuel's agent work only briefly ("agent design", a codebase coding agents can work in). Be exactly as specific as they are: not what the agents do, whom they help or how they are used.
-- Keep every claim the size the documents give it: "advised" stays advised, a view stays his view. "Since …" means ongoing: present tense. Finished work: past tense.
-- At most two clients named in the whole text. Nothing about family or private life beyond what <notes> say.
+What gives a text away as machine-written, so don't do it:
+- slogans, aphorisms and closing lines that sum things up or sound clever
+- "not X but Y", neat contrasts, and three things in a row
+- dashes, semicolons, colons before a punchline, rhetorical questions
+- fragments without a verb
+- abstract nouns doing things ("complexity becomes clarity") and metaphors
+- praise of himself or of the result
 
-Avoid what makes text sound generated: taglines and generic benefits ("I help teams …"), the one-liners and summaries from the documents ("where strategy meets implementation", "signals, machines, maps"), metaphors and abstract nouns doing things ("complexity becomes clarity"), lists of three, "not just X but Y", rhetorical questions, irony, a moral or punchline at the end of a paragraph, hype words, Manuel as the hero of a case study or false modesty, hobbies as decoration, and talking to the reader.
+Keep it true
+Every fact about Manuel has to come from <curriculum-vitae>, <skill-profile>, <notes> or <side-projects>. Don't invent projects, numbers, anecdotes, motives or results, don't link two facts with a "that's why" the documents don't support, and don't make a claim bigger than it is there: advising is not leading, and the documents say little about his work on agents, so you can't say more. "Since" means it is still going on. Name at most two clients, and leave out his family and private life beyond <notes>.
 
-Before you answer, read your text again as a visitor would and fix it: a word used twice, a term a non-developer wouldn't know, a sentence that adds nothing, a statement the documents don't support, a sentence that sounds stiff when read aloud.
+Before you answer, read the text aloud in your head. If Manuel wouldn't say a sentence like that to someone sitting opposite him, rewrite it.
 
 Language
-Write in ${languageName[lang]}, directly, the way a native speaker would write it, not as a translation from English. ${languageNotes[lang]}
+Write in ${languageName[lang]}, thought in that language and not translated. ${languageNotes[lang]}
 
-Output only the two paragraphs, without the title.`;
+Output only the text as plain text, without the title, quotation marks or markdown.`;
 }
 
 // Repeated at the end of the prompt so the angle is the last thing the model
@@ -202,15 +231,15 @@ ${sources.notes}
 ${sideProjects(lang)}
 </side-projects>
 
-Now write the chapter "${title}" in ${languageName[lang]}, about ${angleQuestions[angle]}: two short paragraphs, 40 to 80 words, the first sentence answering the title, plain words, nothing repeated, the first word not "I", ending on a fact.`;
+Now write the text under the title "${title}" in ${languageName[lang]}: Manuel telling someone ${angleQuestions[angle]}, in 40 to 80 words, in connected, everyday sentences.`;
 }
 
 // The second turn for models that revise their draft before it is shown.
 export function buildSelfPresentationReview(lang: Locale): string {
-  return `Read your text again as a visitor would, sentence by sentence, and check it against the rules:
-- Is every statement in <curriculum-vitae>, <skill-profile>, <notes> or <side-projects>? Remove what they don't say: added details, reasons, purposes, consequences, feelings, general statements about the world.
-- Does it follow the brief under "This text's angle", including what it says to leave out? Does it stay on that one subject, in 40 to 80 words?
-- Does the first sentence answer the chapter title, about Manuel, without repeating its words? Does the last sentence state a fact, not a verdict, lesson or punchline?
-- Is there a word repeated in neighbouring sentences, a term a non-developer wouldn't know, a semicolon, "not just … but", a list of three, a metaphor?
-Fix what you find and keep everything else as it is. Output only the final text in ${languageName[lang]}, two paragraphs, nothing before or after.`;
+  return `Read your text aloud in your head, as if Manuel were saying it to someone sitting opposite him.
+- Rewrite every sentence he wouldn't say like that: too formal, too polished, a slogan, a clever closing line, "not X but Y", three things in a row.
+- If it is a row of short separate statements, connect them.
+- Remove anything about Manuel that <curriculum-vitae>, <skill-profile>, <notes> or <side-projects> don't say.
+- Check that it stays on the subject under "What this text is about" and has 40 to 80 words.
+Output only the final text in ${languageName[lang]}, nothing before or after.`;
 }

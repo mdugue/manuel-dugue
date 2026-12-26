@@ -1,54 +1,54 @@
 ---
 published: 2026-10-06
-updated: 2026-10-06
+updated: 2026-12-26
 ---
 
 # Notes
 
-What isn't in the CV or the skill profile. The self-portrait on the home page draws on this too.
+This is what didn't fit in the CV or the skill profile. The models that write the self-portrait on the home page read it too.
 
 ## Where I stand
 
-- I start with who has to read or use something, not with the technology.
-- I prefer fewer parts to clever ones.
-- A codebase should be laid out so that new people and coding agents can join in without a long induction.
-- I label synthetic content clearly. Every generated text on this site says that it was generated.
+When I start something new, I first ask who will have to read it or use it. The technology comes after that. And given the choice, I'll take the solution with fewer parts over the clever one.
+
+Code should be tidy enough that new people can get into it quickly. The same goes for coding agents.
+
+If an AI wrote something, I say so. Every generated text on this site is labelled.
 
 ## Changed my mind
 
-- I used to want to write every detail myself. Now I more often write the rules that agents write by.
-- I used to see tests as something you add at the end. Now automated tests are what make fast change possible in the first place.
-- I used to think good software would win people over on its own. Now I know that getting everyone involved on the same page is at least as much work as the code.
+- For a long time I wanted to write every detail myself. These days I often just write the rules the agents have to stick to.
+- Tests used to be something I'd add at the end. I see that differently now that I know how quickly you can change things when they're automated.
+- I once thought good software would win people over on its own. It doesn't. Getting everyone on the same page is at least as much work as the code.
 
 ## How I work
 
-- I'd rather talk directly to the people who use or commission the product than go through intermediaries.
-- I teach in almost every project. I want the team to carry on without me once I'm gone.
-- I'd rather show an early prototype than spend a long time describing a concept.
-- A good moment in a project is when things come together: the foundations are in place and the project picks up speed. Or when a group of individuals turns into a team.
+I like talking directly to the people who use the product or asked for it, not through three other people. And I'd rather show an early prototype than spend ages describing a concept.
+
+I do some teaching in almost every project, because the team should be able to carry on without me once I'm gone.
+
+I especially like the point in a project where the groundwork is done and things suddenly start moving. Or when a few individuals slowly turn into a team.
 
 ## Background and influences
 
-- Alongside computer science I studied art and design and made experimental films. The eye for images and editing has stayed with me.
-- Latin America shaped me: the way pragmatism and culture are woven together there. And realising what opportunities there are in Europe.
-- German and French are both my native languages.
-- Typography and architecture interest me outside work as well.
-- Road cycling and triathlon: measuring, understanding and improving performance. Climbing passes.
+I studied computer science, with art and design on the side. I also made experimental films back then, and I still pay attention to images and editing.
 
-## What I want to find out
+Latin America shaped me. I like how well pragmatism and culture go together there. It's also where I noticed what opportunities we have in Europe.
 
-- Where the limits of agents in products lie, and how people actually want to use them.
-- Whether open geodata can make a digital twin of Dresden that is beautiful without being photorealistic.
-- Where to take the road bike, and when: which passes and climbs in the Alps, the Ore Mountains or on Mallorca are rideable right now.
+German and French are both my native languages. Typography and architecture interest me after work too. I also ride a road bike, preferably up mountain passes, and do triathlon. I like to measure how I'm doing and work out how to get better.
+
+## What I'm trying to figure out
+
+- Where do agents in products reach their limits? And how do people actually want to use them?
+- Can you make a model of Dresden from open geodata that's beautiful even though it doesn't look like a photo?
+- Where can I take the road bike right now? As in, which passes and climbs in the Alps, the Ore Mountains or on Mallorca are in good shape at the moment.
 
 ## Limits
 
-- I'm not a back-end specialist for large distributed systems.
-- I'm reluctant to take on projects where I'm only meant to execute and not to think along.
-- With AI I get Kubernetes working and can read it afterwards. Knowing all the commands by heart doesn't interest me.
+I'm not the right person for the back end of large distributed systems. I can get Kubernetes working with AI, and then I understand what it says, but I don't want to learn all the commands by heart.
+
+I'm reluctant to take on projects where I'm only supposed to carry things out and not think along.
 
 ## Outside work
 
-- I take photographs.
-- Music: I listen to almost everything. I play the violin and sometimes sing in a band.
-- I like cooking, often from Ottolenghi.
+I take photographs and like to cook, often something by Ottolenghi. I listen to pretty much any music, play the violin and sometimes sing in a band.

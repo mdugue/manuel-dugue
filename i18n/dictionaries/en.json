@@ -5,8 +5,8 @@
     "contact": ["Manuel Dugué", "mail@manuel.fyi", "Dresden / Remote"],
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
-      "title": ["From first idea to live.", "<em>Curious</em> since 2004."],
-      "lede": "Architecture, UX and AI from one pair of hands. Happiest where strategy turns into software.",
+      "title": ["I build software.", "<em>Curious</em> since 2004."],
+      "lede": "I do the architecture, the UX and the AI myself, ideally from the first idea to the finished product.",
       "facts": {
         "base": {
           "label": "Base",
@@ -28,14 +28,14 @@
     "self": {
       "label": "About",
       "heading": "Self-portrait, outsourced",
-      "sub": "Three models, three chapters a day. Nothing lyrical, please.",
+      "sub": "Rewritten every day by three AI models.",
       "tag": "Text · AI-generated, approved by Manuel",
       "angles": {
-        "theme": "What keeps coming back",
+        "theme": "What I keep coming back to",
         "path": "How I got here",
         "collaboration": "What it's like to work with me",
-        "stance": "What I see differently now",
-        "curiosity": "What I want to find out"
+        "stance": "What I've changed my mind about",
+        "curiosity": "What I'm trying to figure out"
       },
       "cycle": "Next chapter",
       "picker": "Choose a model",
@@ -43,75 +43,75 @@
       "modelLabel": "model:",
       "tooltip": {
         "nextModel": "Next model",
-        "cached": "Cached result — fresh output",
-        "fresh": "Will generate a fresh output"
+        "cached": "Already written, new text",
+        "fresh": "Writes a new text"
       },
       "photoCaption": "Photo · not generated",
       "photoAlt": "Portrait of Manuel Dugué",
-      "fallback": "I have been developing software people enjoy working with since 2004.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I shape an architecture that coding agents can work in too."
+      "fallback": "I've been developing software since 2004, and the part that interests me most is the people who end up using it.\n\nFor Estino I make dashboards that show what's going on inside a commercial vehicle. At Fraunhofer HHI I work on a catalogue for 5G components and advise the team."
     },
     "docs": {
       "label": "Documents",
-      "heading": "The official bit",
+      "heading": "The official version",
       "sub": "For those who want the details.",
       "kicker": "Document",
       "updatedLabel": "Updated",
       "cv": {
         "num": "01",
         "title": "Curriculum Vitae",
-        "desc": "Twenty-plus years on one page.",
+        "desc": "Twenty-odd years on one page.",
         "cta": "Open",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Product engineering — user-facing architecture, agentic workflows, strategy."
+        "sheetSubtitle": "What I've done since 2004, in short."
       },
       "profile": {
         "num": "02",
         "title": "Skill Profile",
-        "desc": "What I develop, how I work and where the agents come in.",
+        "desc": "What I can do, what I work with and who I've worked for.",
         "cta": "Open",
         "sheetTitle": "Skill Profile",
-        "sheetSubtitle": "Capabilities, stack, projects, and the longer version of what I do."
+        "sheetSubtitle": "Every project since 2008, and what I used to make it."
       },
       "notes": {
         "num": "03",
         "title": "Notes",
-        "desc": "What the CV leaves out: how I think and what I want to find out.",
+        "desc": "What didn't fit in the CV: how I work and what's on my mind.",
         "cta": "Open",
         "sheetTitle": "Notes",
-        "sheetSubtitle": "Where I stand, how I work, influences, and what I want to find out."
+        "sheetSubtitle": "How I work, what shaped me and what I'm trying to figure out."
       }
     },
     "lab": {
       "label": "Lab",
       "heading": "Built out of curiosity",
-      "sub": "No client, no deadline. Real data, real questions.",
+      "sub": "Projects of my own that nobody asked for.",
       "projects": {
         "bergauf": {
           "num": "01",
           "host": "bergauf.manuel.fyi",
           "title": "Bergauf",
-          "desc": "Where to take the road bike, and when? Passes and climbs from the Alps to the Ore Mountains and Mallorca, with rideability by half-month and ten years of summit weather.",
+          "desc": "Tells you when you can ride where. It covers passes and climbs from the Alps to the Ore Mountains and Mallorca, for every half-month, with ten years of summit weather.",
           "stack": "MapLibre · Open-Meteo · OpenRouteService · OSM"
         },
         "bridge": {
           "num": "02",
           "host": "mit.manuel.fyi/dresden",
           "title": "With Manuel in Dresden",
-          "desc": "Dresden as a digital twin from open geodata. Beautiful rather than photorealistic, walkable in the browser.",
+          "desc": "A 3D model of Dresden made from open geodata that you can walk through in the browser. It doesn't have to look like a photo, but it should look good.",
           "stack": "three.js · CityJSON · GeoSN · OSM"
         },
         "effort": {
           "num": "03",
           "host": "effort.manuel.fyi",
           "title": "Effort",
-          "desc": "Four hours in the saddle deserve more than a screenshot. GPX in, poster out.",
+          "desc": "Turns a GPX file into a poster. After four hours in the saddle, a screenshot seemed a bit thin.",
           "stack": "Next.js · snapdom · Strava · GPX/FIT"
         },
         "urahn": {
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Who married whom, and how do we know? A family-tree program for Mac, Windows and the browser: no account, no cloud, a source behind every fact.",
+          "desc": "A family-tree program for Mac, Windows and the browser. It needs no account and no cloud, and every fact comes with a note of where it's from.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -129,16 +129,16 @@
     },
     "proof": {
       "label": "Social proof",
-      "heading": "What semi-fictional clients say",
-      "sub": "Entirely synthetic, fake voices, real projects.",
+      "heading": "What clients might say",
+      "sub": "The voices are made up, the projects are real.",
       "cycle": "Regenerate",
       "errorRetry": "That didn't work. Try again?",
       "modelLabel": "model:",
-      "banner": "All testimonials above were produced by a language model. They have not been approved by any client, because no client was consulted. Their resemblance to real praise is a feature, not a claim.",
+      "banner": "A language model wrote these quotes. No client ever said any of this, and I didn't ask them either.",
       "tooltip": {
         "nextModel": "Next model",
-        "cached": "Cached result — fresh output",
-        "fresh": "Will generate a fresh output"
+        "cached": "Already written, new quotes",
+        "fresh": "Writes new quotes"
       }
     },
     "footer": {
@@ -166,10 +166,10 @@
     },
     "notFound": {
       "metaTitle": "Page not found",
-      "metaDescription": "This address leads nowhere. The way back is one click away.",
+      "metaDescription": "There's nothing at this address. You can get back to the home page from here.",
       "eyebrow": "404 · Page not found",
-      "title": ["From first idea to live.", "<em>Just not this page.</em>"],
-      "lede": "This address leads nowhere. Perhaps a typo, perhaps a link that outlived its page. Either way, the roads below are open.",
+      "title": ["I build software.", "<em>Just not this page.</em>"],
+      "lede": "There's nothing at this address. Maybe there's a typo in it, or the link is an old one. You'll find the way back below.",
       "facts": {
         "requested": "Requested",
         "status": {
@@ -186,14 +186,14 @@
       "detours": {
         "label": "Detour",
         "heading": "Ways back",
-        "sub": "The pass is closed. These roads are open all year.",
+        "sub": "This pass is closed, but these roads are open all year.",
         "home": {
           "title": "Home page",
-          "desc": "Self-portrait, documents, lab — everything that does exist."
+          "desc": "Everything that does exist here."
         },
         "report": {
           "title": "Report the dead end",
-          "desc": "Did a link on this site bring you here? A short email is enough, and I'll fix it.",
+          "desc": "Did a link on this site bring you here? Drop me a line and I'll fix it.",
           "subject": "Dead end: {path}"
         }
       },
@@ -210,23 +210,23 @@
         "hhi": {
           "kind": "Architecture & rebuild",
           "client": "Fraunhofer Heinrich Hertz Institute",
-          "desc": "Architecture audit and rebuild of a catalogue for 5G components. Type-safe from database to interface, and set up so coding agents can contribute.",
+          "desc": "A catalogue for 5G components. I reviewed the old architecture, designed the rebuild and am now helping to build it. The code is laid out so that coding agents can find their way around too.",
           "meta": "Since 2025 · advised 8 people"
         },
         "estino": {
           "kind": "Making data readable",
           "client": "Estino",
-          "desc": "Dashboards for commercial-vehicle development: signals, machines, maps. The invisible inside of hardware becomes readable, now with custom agents.",
+          "desc": "Dashboards for people developing commercial vehicles. They show signals from inside the machine that you'd otherwise never see. These days there are custom agents in there as well.",
           "meta": "Since 2018 · D3 · DeckGL · AI SDK"
         },
         "wegde": {
           "kind": "Making teams faster",
           "client": "weg.de / lastminute.com",
-          "desc": "Relaunch of the booking portal with ten developers and two designers. Fewer bugs, lower bounce rates and part of the groundwork for the acquisition.",
+          "desc": "Relaunch of the booking portal with ten developers and two designers. Afterwards there were fewer bugs and fewer visitors dropped out. It was also part of the groundwork for the takeover by lastminute.com.",
           "meta": "2016–2020 · via Comvel"
         }
       }
     },
-    "console": "Looking under the hood? Then we should talk: mail@manuel.fyi"
+    "console": "Having a look at the code? Feel free to write to me: mail@manuel.fyi"
   }
 }
