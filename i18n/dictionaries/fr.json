@@ -9,7 +9,7 @@
         "De l’idée à la mise en ligne.",
         "<em>Curieux</em> depuis 2004."
       ],
-      "lede": "Un seul interlocuteur pour l’architecture, l’UX et l’IA. Pour passer de la stratégie au logiciel.",
+      "lede": "Un seul interlocuteur pour la conception, l’UX et l’architecture. Pour passer de la stratégie au logiciel.",
       "facts": {
         "base": {
           "label": "Base",
@@ -51,7 +51,7 @@
       },
       "photoCaption": "Photo · non générée",
       "photoAlt": "Portrait de Manuel Dugué",
-      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je veille à une architecture dans laquelle des agents de code peuvent aussi travailler."
+      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je refonds un catalogue de composants 5G et je conseille l’équipe."
     },
     "docs": {
       "label": "Documents",
@@ -65,12 +65,12 @@
         "desc": "Plus de vingt ans sur une page.",
         "cta": "Ouvrir",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Des produits logiciels depuis 2004 : architecture, UX, IA et coaching."
+        "sheetSubtitle": "Des produits logiciels depuis 2004 : conception, UX, architecture et coaching."
       },
       "profile": {
         "num": "02",
         "title": "Profil de compétences",
-        "desc": "Ce que je développe, comment je travaille et où les agents interviennent.",
+        "desc": "Ce que je développe, comment je travaille et avec quoi.",
         "cta": "Ouvrir",
         "sheetTitle": "Profil de compétences",
         "sheetSubtitle": "Compétences, stack et tous les projets en détail."
@@ -78,7 +78,7 @@
       "notes": {
         "num": "03",
         "title": "Notes",
-        "desc": "Ce que le CV ne dit pas : ma façon de travailler et ce que je cherche à savoir.",
+        "desc": "Ce que le CV ne dit pas : ma façon de travailler et ce que je cherche à savoir.",
         "cta": "Ouvrir",
         "sheetTitle": "Notes",
         "sheetSubtitle": "Façon de travailler, convictions, questions ouvertes et un peu de vie privée."
@@ -87,13 +87,13 @@
     "lab": {
       "label": "Laboratoire",
       "heading": "Né de la curiosité",
-      "sub": "Sans client, sans date limite. De vraies données, de vraies questions.",
+      "sub": "Mes propres projets, à côté du travail pour les clients. Sans commande, sans date limite, avec de vraies données.",
       "projects": {
         "bergauf": {
           "num": "01",
           "host": "bergauf.manuel.fyi",
           "title": "Bergauf",
-          "desc": "Où aller avec le vélo de route, et quand ? Cols et montées des Alpes aux monts Métallifères et à Majorque, avec l’état de chaque route par quinzaine et dix ans de météo au sommet.",
+          "desc": "Où aller avec le vélo de route, et quand ? Cols et montées des Alpes aux monts Métallifères et à Majorque, avec l’état de chaque route par quinzaine et dix ans de météo au sommet.",
           "stack": "MapLibre · Open-Meteo · OpenRouteService · OSM"
         },
         "bridge": {
@@ -114,11 +114,11 @@
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Qui a épousé qui, et comment le sait-on ? Un logiciel de généalogie pour Mac, Windows et le navigateur : sans compte, sans cloud, une source derrière chaque fait.",
+          "desc": "Conserver l’histoire d’une famille sans la confier à une plateforme. Une application pour Mac, Windows et le navigateur : sans compte, sans cloud, avec une source pour chaque information.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
-      "liveTemplate": "Ouverts aujourd’hui : {open} sur {total}"
+      "liveTemplate": "Ouverts aujourd’hui : {open} sur {total}"
     },
     "legal": {
       "imprint": {
@@ -206,21 +206,21 @@
       "label": "Travail",
       "heading": "Là où j’aide",
       "sub": "Trois exemples sur vingt ans.",
-      "alsoLabel": "Aussi pour",
+      "alsoLabel": "Anciens clients",
       "also": "Barkhausen Institut, JoDDiD, Baselworld, Haniel, Saxoprint, T‑Systems MMS",
       "allLink": "Tous les projets",
       "cases": {
         "hhi": {
           "kind": "Architecture & refonte",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Audit d’architecture et refonte d’un catalogue de composants 5G. Typé de la base de données à l’interface, et pensé pour que des agents de code puissent y contribuer.",
+          "desc": "Audit d’architecture et refonte d’un catalogue qui gère les composants 5G sur tout leur cycle de vie. Moins de complexité, typé de bout en bout, rapide à modifier.",
           "meta": "Depuis 2025 · 8 personnes conseillées"
         },
         "estino": {
           "kind": "Rendre les données lisibles",
           "client": "Estino",
-          "desc": "Tableaux de bord pour le développement de véhicules utilitaires. Ils montrent ce qui se passe à l’intérieur du matériel, désormais avec des agents sur mesure.",
-          "meta": "Depuis 2018 · D3 · DeckGL · AI SDK"
+          "desc": "Tableaux de bord pour le développement de véhicules utilitaires. Ils montrent ce qui se passe à l’intérieur du matériel. Développés par cycles courts, en contact direct avec les clients.",
+          "meta": "Depuis 2018 · D3 · DeckGL"
         },
         "wegde": {
           "kind": "Accélérer les équipes",
@@ -230,6 +230,6 @@
         }
       }
     },
-    "console": "Vous regardez sous le capot ? Alors parlons-en : mail@manuel.fyi"
+    "console": "Vous regardez sous le capot ? Alors parlons-en : mail@manuel.fyi"
   }
 }

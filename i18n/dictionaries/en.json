@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
       "title": ["From first idea to live.", "<em>Curious</em> since 2004."],
-      "lede": "One person for architecture, UX and AI. Turning strategy into software.",
+      "lede": "Concept, UX and architecture from one person. Turning strategy into software.",
       "facts": {
         "base": {
           "label": "Base",
@@ -48,7 +48,7 @@
       },
       "photoCaption": "Photo · not generated",
       "photoAlt": "Portrait of Manuel Dugué",
-      "fallback": "Since 2004 I've been developing software that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I look after an architecture that coding agents can work in too."
+      "fallback": "Since 2004 I've been developing software that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I'm rebuilding a catalogue for 5G components and advising the team."
     },
     "docs": {
       "label": "Documents",
@@ -62,12 +62,12 @@
         "desc": "Twenty-plus years on one page.",
         "cta": "Open",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Software products since 2004: architecture, UX, AI and coaching."
+        "sheetSubtitle": "Software products since 2004: concept, UX, architecture and coaching."
       },
       "profile": {
         "num": "02",
         "title": "Skill Profile",
-        "desc": "What I develop, how I work and where the agents come in.",
+        "desc": "What I develop, how I work and what I work with.",
         "cta": "Open",
         "sheetTitle": "Skill Profile",
         "sheetSubtitle": "Skills, stack and every project in detail."
@@ -84,7 +84,7 @@
     "lab": {
       "label": "Lab",
       "heading": "Built out of curiosity",
-      "sub": "No client, no deadline. Real data, real questions.",
+      "sub": "My own projects, alongside client work. No brief, no deadline, real data.",
       "projects": {
         "bergauf": {
           "num": "01",
@@ -111,7 +111,7 @@
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Who married whom, and how do we know? A family-tree program for Mac, Windows and the browser: no account, no cloud, a source behind every fact.",
+          "desc": "Recording a family's history without handing it over to anyone. An app for Mac, Windows and the browser: no account, no cloud, a source for every fact.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -203,21 +203,21 @@
       "label": "Work",
       "heading": "Where I help",
       "sub": "Three examples from twenty years.",
-      "alsoLabel": "Also for",
+      "alsoLabel": "Past clients",
       "also": "Barkhausen Institut, JoDDiD, Baselworld, Haniel, Saxoprint, T‑Systems MMS",
       "allLink": "All projects",
       "cases": {
         "hhi": {
           "kind": "Architecture & rebuild",
           "client": "Fraunhofer Heinrich Hertz Institute",
-          "desc": "Architecture audit and rebuild of a catalogue for 5G components. Type-safe from database to interface, and set up so coding agents can contribute.",
+          "desc": "Architecture audit and rebuild of a catalogue that manages 5G components across their whole life cycle. Less complexity, type-safe throughout, quick to change.",
           "meta": "Since 2025 · advised 8 people"
         },
         "estino": {
           "kind": "Making data readable",
           "client": "Estino",
-          "desc": "Dashboards for commercial-vehicle development. They show what is happening inside the hardware, now with custom agents.",
-          "meta": "Since 2018 · D3 · DeckGL · AI SDK"
+          "desc": "Dashboards for commercial-vehicle development. They show what is happening inside the hardware. Developed in short cycles, in direct contact with customers.",
+          "meta": "Since 2018 · D3 · DeckGL"
         },
         "wegde": {
           "kind": "Making teams faster",

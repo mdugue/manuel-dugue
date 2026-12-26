@@ -23,7 +23,7 @@ Was nicht in Lebenslauf und Kompetenzprofil steht. Auch das Selbstporträt auf d
 
 ## Meinung geändert
 
-- Früher wollte ich jedes Detail selbst schreiben. Heute schreibe ich öfter die Regeln, nach denen Agenten schreiben.
+- Früher wollte ich jedes Detail selbst schreiben. Heute schreibe ich öfter die Regeln, nach denen Coding-Agenten arbeiten.
 - Früher hielt ich Tests für etwas, das man am Ende nachzieht. Heute machen automatisierte Tests schnelles Ändern überhaupt erst möglich.
 - Früher dachte ich, gute Software überzeugt von selbst. Heute weiß ich, dass die Abstimmung mit allen Beteiligten mindestens so viel Arbeit ist wie der Code.
 

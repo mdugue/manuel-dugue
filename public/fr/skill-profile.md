@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Profil de compétences
 
-Depuis 2004, je développe des produits logiciels en partant toujours des personnes qui travaillent avec. Je suis spécialisé dans le web, avec l'UX, l'architecture de l'information, les agents IA et le coaching.
+Depuis 2004, je développe des produits logiciels en partant toujours des personnes qui travaillent avec. Ma spécialité est le web : conception, UX, architecture et réalisation, de la première esquisse à l'application livrée.
 
-J'intègre des fonctions LLM et des agents sur mesure dans des produits, avec MCP, Agent Skills et les AI SDKs. Je coache des équipes sur les architectures robustes, l'assurance qualité automatisée et le développement assisté par IA. Ce que je préfère, c'est le moment où un concept devient un produit.
+Je coache des équipes sur les architectures robustes et l'assurance qualité automatisée. La technique découle du besoin. L'IA est un outil parmi d'autres, dans le développement comme dans le produit. Ce que je préfère, c'est le moment où un concept devient un produit.
 
 ## Profil
 
@@ -21,36 +21,26 @@ J'intègre des fonctions LLM et des agents sur mesure dans des produits, avec MC
 
 ## Ce que je fais
 
-|                   |                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **Agentic & IA**  | Agents sur mesure, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                           |
-| **Développement** | Produits web orientés utilisateur, de la première esquisse à un logiciel livré et observable                     |
-| **Architecture**  | Typesafety de bout en bout, codebases agent-first, tests e2e, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM  |
-| **Visualisation** | Design d'information pour données dynamiques, complexes et géographiques, D3, Mapbox GL, DeckGL, Three.js, WebGL |
-| **Coaching**      | Formations, ateliers, revues de code, alignement entre ingénierie et métier                                      |
+|                      |                                                                                                                         |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Développement**    | Produits web orientés utilisateur, de la première esquisse à un logiciel livré et observable                            |
+| **Architecture**     | Typesafety de bout en bout, tests e2e, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM                                |
+| **Visualisation**    | Design d'information pour données dynamiques, complexes et géographiques, D3, Mapbox GL, DeckGL, Three.js, WebGL        |
+| **Coaching**         | Formations, ateliers, revues de code, alignement entre ingénierie et métier                                             |
+| **L'IA comme outil** | Dans le développement et, là où elle aide les utilisateurs, dans le produit : fonctions LLM, agents, coaching d'équipes |
 
 ## Stack actuelle
 
 |                       |                                                                                          |
 | --------------------- | ---------------------------------------------------------------------------------------- |
-| **Agentic & IA**      | AI SDKs, OpenRouter, Claude Code, Cursor, Agent Skills, MCP, agents sur mesure, SGLang   |
 | **Langages**          | TypeScript, HTML, CSS, SQL, SVG, WebGL / GLSL                                            |
 | **Frameworks**        | Next.js, React, Tailwind, shadcn/ui, Playwright, XState, D3, Mapbox GL, DeckGL, Three.js |
 | **Runtime & données** | Bun, Node.js, PostgreSQL, Drizzle ORM, GraphQL, bases de données vectorielles            |
 | **Pratiques**         | UX, performance, accessibilité, SEO, eCommerce                                           |
 | **Outils**            | VS Code, Cursor, Git, Docker, Figma                                                      |
+| **Outils d'IA**       | Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang                      |
 
 ## Projets
-
-### Urahn — depuis 2026
-
-Mon propre logiciel de généalogie pour macOS, Windows et le navigateur, en application de bureau Tauri. En chantier depuis novembre 2026, en bêta publique depuis décembre. Les données restent sur l'ordinateur de l'utilisateur : pas de compte, pas de cloud, une source derrière chaque fait. Après des années passées sur les arbres des autres, enfin l'outil que j'aurais toujours voulu avoir.
-
-_Rôle :_ Idée, conception, UX, développement, publication des versions.
-
-_Stack :_ Tauri, React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
-
-[urahn.app](https://urahn.app/en/)
 
 ### Fraunhofer Heinrich-Hertz-Institut — depuis 2025
 
@@ -58,11 +48,39 @@ Catalogue de composants 5G avec gestion du cycle de vie, autorisations fines et 
 
 _Rôle :_ Audit d'architecture, conception et réalisation de la refonte ; conseil auprès de trois développeurs, trois designers et deux responsables côté produit sur l'architecture, la livraison et la coordination.
 
-_Approche :_ Typage de bout en bout, moins de complexité, itérations rapides. La base de code est organisée pour que des agents de code puissent y contribuer sans gros effort.
+_Approche :_ Typage de bout en bout, moins de complexité, itérations rapides. La base de code est organisée pour que de nouvelles personnes et des agents de code s'y retrouvent vite.
 
 _Stack :_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
-### Barkhausen Institut — depuis 2024
+### Arbres généalogiques — depuis 2020
+
+Arbres généalogiques de quatre grandes familles allemandes, réalisés avec soin et discrétion. Avec tout ce que cela comporte : familles recomposées, noms modifiés ou repris, parents présents dans plusieurs branches.
+
+_Rôle :_ Conception, design, architecture, développement, intégration, formation.
+
+_Stack :_ React, GEDCOM, Figma, Lovable.
+
+### Urahn, mon propre produit — depuis 2026
+
+Conserver l'histoire d'une famille sans la confier à une plateforme. Née de mon travail sur les arbres généalogiques pour des clients, l'application fonctionne sur macOS, Windows et dans le navigateur, et toutes les données restent sur l'ordinateur de l'utilisateur. Sans compte, sans cloud, avec une source pour chaque information. En chantier depuis novembre 2026, en bêta publique depuis décembre.
+
+_Rôle :_ Idée, conception, UX, développement, publication des versions.
+
+_Stack :_ Tauri, React, SQLite, GEDCOM 5.5.1 et 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app/en/)
+
+### Estino GmbH — depuis 2018
+
+Tableaux de bord B2B pour le développement de véhicules utilitaires : visualisation de signaux et gestion d'entités. Ils montrent ce qui se passe à l'intérieur du matériel. Des agents IA sont testés, pour l'instant uniquement en interne, en préversion.
+
+_Rôle :_ Conception, UX, formation, développement.
+
+_Stack :_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind, shadcn/ui, Vercel AI SDK, SGLang, bases de données vectorielles.
+
+[estino.de](https://estino.de)
+
+### Barkhausen Institut — 2024–2025
 
 Portail de déplacements professionnels d'un institut de recherche.
 
@@ -73,24 +91,6 @@ _Approche :_ Architecture robuste, assurance qualité automatisée, moins de co
 _Stack :_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
 
 [barkhauseninstitut.org](https://www.barkhauseninstitut.org)
-
-### Arbres généalogiques — depuis 2020
-
-Arbres généalogiques de quatre grandes familles allemandes, réalisés avec soin et discrétion. Avec tout ce que cela comporte : familles recomposées, noms modifiés ou repris, parents présents dans plusieurs branches.
-
-_Rôle :_ Conception, design, architecture, développement, intégration, formation.
-
-_Stack :_ React, GEDCOM, Figma, Lovable.
-
-### Estino GmbH — depuis 2018
-
-Tableaux de bord B2B pour le développement de véhicules utilitaires : visualisation de signaux, gestion d'entités, conception d'agents. Ils montrent ce qui se passe à l'intérieur du matériel.
-
-_Rôle :_ Conception, UX, formation, développement.
-
-_Stack :_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind, shadcn/ui, Vercel AI SDK, SGLang, bases de données vectorielles.
-
-[estino.de](https://estino.de)
 
 ### Fioscope — 2024
 
@@ -185,6 +185,8 @@ Accompagnement de la conversion de supports publicitaires en annonces HTML5 mode
 _Stack :_ CSS3, Gulp, Node.js, ES6.
 
 ### Travaux antérieurs — 2008–2014
+
+Il s'agissait déjà de rendre des contenus complexes compréhensibles et faciles à utiliser : histoires de famille, livres anciens, organisations entières. Les techniques sont celles de l'époque, de Flash aux débuts du HTML5.
 
 - **T-Systems MMS, Dresde — 2009–2012, 2014.** Produit de généalogie : arbre familial à grande échelle, initialement en Flash, ensuite porté en HTML5 avec impression PDF, intégration Jive, support mobile, recherche et filtrage instantanés. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
 - **Exelonix GmbH, Dresde — 2013–2014.** Tablettes Android pour seniors — simplicité d'utilisation, maintenance à distance par les proches, applications santé, communication, sécurité, divertissement. _Java, Android, HTTP._

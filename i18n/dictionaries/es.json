@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresde",
       "title": ["De la idea al lanzamiento.", "<em>Curioso</em> desde 2004."],
-      "lede": "Una sola persona para arquitectura, UX e IA. De la estrategia al software.",
+      "lede": "Una sola persona para concepto, UX y arquitectura. De la estrategia al software.",
       "facts": {
         "base": {
           "label": "Base",
@@ -48,7 +48,7 @@
       },
       "photoCaption": "Foto · no generada",
       "photoAlt": "Retrato de Manuel Dugué",
-      "fallback": "Desde 2004 desarrollo software con el que da gusto trabajar.\n\nEn Estino hago legibles las señales de vehículos industriales. En el Fraunhofer HHI me ocupo de una arquitectura en la que también pueden trabajar agentes de código."
+      "fallback": "Desde 2004 desarrollo software con el que da gusto trabajar.\n\nEn Estino hago legibles las señales de vehículos industriales. En el Fraunhofer HHI rehago un catálogo de componentes 5G y asesoro al equipo."
     },
     "docs": {
       "label": "Documentos",
@@ -62,12 +62,12 @@
         "desc": "Más de veinte años en una página.",
         "cta": "Abrir",
         "sheetTitle": "Currículum vítae",
-        "sheetSubtitle": "Productos de software desde 2004: arquitectura, UX, IA y coaching."
+        "sheetSubtitle": "Productos de software desde 2004: concepto, UX, arquitectura y coaching."
       },
       "profile": {
         "num": "02",
         "title": "Perfil de habilidades",
-        "desc": "Qué desarrollo, cómo trabajo y dónde entran los agentes.",
+        "desc": "Qué desarrollo, cómo trabajo y con qué.",
         "cta": "Abrir",
         "sheetTitle": "Perfil de habilidades",
         "sheetSubtitle": "Competencias, stack y todos los proyectos en detalle."
@@ -84,7 +84,7 @@
     "lab": {
       "label": "Laboratorio",
       "heading": "Hecho por curiosidad",
-      "sub": "Sin cliente, sin plazo. Datos reales, preguntas reales.",
+      "sub": "Proyectos propios, junto al trabajo para clientes. Sin encargo, sin plazo, con datos reales.",
       "projects": {
         "bergauf": {
           "num": "01",
@@ -111,7 +111,7 @@
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "¿Quién se casó con quién, y cómo lo sabemos? Un programa de genealogía para Mac, Windows y el navegador: sin cuenta, sin nube, una fuente detrás de cada dato.",
+          "desc": "Conservar la historia de una familia sin dejarla en manos de terceros. Una aplicación para Mac, Windows y el navegador: sin cuenta, sin nube, con una fuente para cada dato.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -203,21 +203,21 @@
       "label": "Trabajo",
       "heading": "En qué ayudo",
       "sub": "Tres ejemplos de veinte años.",
-      "alsoLabel": "También para",
+      "alsoLabel": "Clientes anteriores",
       "also": "Barkhausen Institut, JoDDiD, Baselworld, Haniel, Saxoprint, T‑Systems MMS",
       "allLink": "Todos los proyectos",
       "cases": {
         "hhi": {
           "kind": "Arquitectura y rediseño",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Auditoría de arquitectura y nueva versión de un catálogo de componentes 5G. Tipado de la base de datos a la interfaz y preparado para que colaboren agentes de código.",
+          "desc": "Auditoría de arquitectura y nueva versión de un catálogo que gestiona componentes 5G durante todo su ciclo de vida. Menos complejidad, tipado de extremo a extremo, rápido de modificar.",
           "meta": "Desde 2025 · 8 personas asesoradas"
         },
         "estino": {
           "kind": "Hacer legibles los datos",
           "client": "Estino",
-          "desc": "Cuadros de mando para el desarrollo de vehículos industriales. Muestran lo que ocurre dentro del hardware, ahora con agentes propios.",
-          "meta": "Desde 2018 · D3 · DeckGL · AI SDK"
+          "desc": "Cuadros de mando para el desarrollo de vehículos industriales. Muestran lo que ocurre dentro del hardware. Desarrollados en ciclos cortos, en contacto directo con los clientes.",
+          "meta": "Desde 2018 · D3 · DeckGL"
         },
         "wegde": {
           "kind": "Acelerar equipos",

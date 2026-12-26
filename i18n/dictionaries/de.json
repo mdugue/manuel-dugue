@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
       "title": ["Von der Idee bis live.", "<em>Neugierig</em> seit 2004."],
-      "lede": "Architektur, UX und KI aus einer Hand. Damit aus Strategie Software wird.",
+      "lede": "Konzept, UX und Architektur aus einer Hand. Damit aus Strategie Software wird.",
       "facts": {
         "base": {
           "label": "Basis",
@@ -48,7 +48,7 @@
       },
       "photoCaption": "Foto · nicht generiert",
       "photoAlt": "Porträt von Manuel Dugué",
-      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
+      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI baue ich einen Katalog für 5G-Komponenten neu und berate das Team."
     },
     "docs": {
       "label": "Dokumente",
@@ -62,12 +62,12 @@
         "desc": "Über zwanzig Jahre auf einer Seite.",
         "cta": "Öffnen",
         "sheetTitle": "Lebenslauf",
-        "sheetSubtitle": "Software-Produkte seit 2004: Architektur, UX, KI und Coaching."
+        "sheetSubtitle": "Software-Produkte seit 2004: Konzept, UX, Architektur und Coaching."
       },
       "profile": {
         "num": "02",
         "title": "Kompetenzprofil",
-        "desc": "Was ich entwickle, wie ich arbeite und wo Agenten mitarbeiten.",
+        "desc": "Was ich entwickle, wie ich arbeite und womit.",
         "cta": "Öffnen",
         "sheetTitle": "Kompetenzprofil",
         "sheetSubtitle": "Kompetenzen, Stack und alle Projekte im Detail."
@@ -84,7 +84,7 @@
     "lab": {
       "label": "Labor",
       "heading": "Gebaut aus Neugier",
-      "sub": "Ohne Auftrag, ohne Deadline. Echte Daten, echte Fragen.",
+      "sub": "Eigene Projekte neben der Kundenarbeit. Ohne Auftrag, ohne Deadline, mit echten Daten.",
       "projects": {
         "bergauf": {
           "num": "01",
@@ -111,7 +111,7 @@
           "num": "04",
           "host": "urahn.app",
           "title": "Urahn",
-          "desc": "Wer hat wen geheiratet, und woher weiß man das? Ein Stammbaum-Programm für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einem Beleg zu jeder Angabe.",
+          "desc": "Familiengeschichte festhalten, ohne sie aus der Hand zu geben. Eine App für Mac, Windows und den Browser: ohne Konto, ohne Cloud, mit einer Quelle zu jeder Angabe.",
           "stack": "Tauri · React · SQLite · GEDCOM"
         }
       },
@@ -203,21 +203,21 @@
       "label": "Arbeit",
       "heading": "Wobei ich helfe",
       "sub": "Drei Beispiele aus zwanzig Jahren.",
-      "alsoLabel": "Außerdem für",
+      "alsoLabel": "Frühere Auftraggeber",
       "also": "Barkhausen Institut, JoDDiD, Baselworld, Haniel, Saxoprint, T‑Systems MMS",
       "allLink": "Alle Projekte",
       "cases": {
         "hhi": {
           "kind": "Architektur & Neubau",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Architektur-Audit und Neubau eines Katalogs für 5G-Komponenten. Typsicher von der Datenbank bis zur Oberfläche und so angelegt, dass Coding-Agenten mitarbeiten können.",
+          "desc": "Architektur-Audit und Neubau eines Katalogs, der 5G-Komponenten über ihren ganzen Lebenszyklus verwaltet. Weniger Komplexität, durchgängig typsicher, schnell zu ändern.",
           "meta": "Seit 2025 · 8 Personen beraten"
         },
         "estino": {
           "kind": "Daten lesbar machen",
           "client": "Estino",
-          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert, inzwischen mit eigenen Agenten.",
-          "meta": "Seit 2018 · D3 · DeckGL · AI SDK"
+          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert. Entwickelt in kurzen Zyklen, im direkten Kontakt mit den Kunden.",
+          "meta": "Seit 2018 · D3 · DeckGL"
         },
         "wegde": {
           "kind": "Teams schneller machen",

@@ -7,18 +7,18 @@ updated: 2026-12-26
 
 ## Profile
 
-Since 2004 I've been developing software products, always starting from the people who work with them. My focus is the web, along with UX, information architecture, AI agents and coaching.
+Since 2004 I've been developing software products, always starting from the people who work with them. My focus is the web: concept, UX, architecture and implementation, from the first sketch to the shipped app.
 
-I integrate LLM features and custom agents into products, using MCP, Agent Skills and the AI SDKs. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
+I coach teams on robust architecture and automated quality assurance. The technology follows from the task. AI is one tool among several, in development as well as in the product. I'm happiest where a concept becomes a product.
 
 ## Selected engagements
 
-- **Estino GmbH, since 2018.** B2B dashboards for commercial-vehicle development: signal visualisation, entity management, agent design. Short cycles and direct customer contact.
-- **weg.de (now lastminute.com group), 2016–2020.** Relaunch of the booking portal, core components, coaching for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration. Part of the groundwork for the acquisition by lastminute.com.
-- **Barkhausen Institut, since 2024.** Robust architecture and automated quality assurance for a research institute's internal portal.
+- **Fraunhofer Heinrich-Hertz-Institut, since 2025.** Catalogue for 5G components with lifecycle management and fine-grained authorisation. Architecture audit, design and implementation of the new version. Advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
 - **Family trees, since 2020.** Family-tree platform for four large German families, handled with care and discretion.
-- **Urahn, since 2026.** My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app; in the works since November 2026, in public beta since December. Offline, no account, no cloud; reads and writes GEDCOM 5.5.1 and 7.0. [urahn.app](https://urahn.app/en/)
-- **Fraunhofer Heinrich-Hertz-Institut, since 2025.** Catalogue for 5G components with lifecycle management and fine-grained authorisation, designed for coding agents to work on. Advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
+- **Urahn, my own product, since 2026.** Recording a family's history without handing it over to anyone: an app for macOS, Windows and the browser that grew out of making family trees for clients. No account, no cloud, a source for every fact. In public beta since December 2026. [urahn.app](https://urahn.app/en/)
+- **Estino GmbH, since 2018.** B2B dashboards for commercial-vehicle development: signal visualisation and entity management. Short cycles and direct customer contact.
+- **Barkhausen Institut, 2024–2025.** Robust architecture and automated quality assurance for a research institute's internal portal.
+- **weg.de (now lastminute.com group), 2016–2020.** Relaunch of the booking portal, core components, coaching for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration. Part of the groundwork for the acquisition by lastminute.com.
 
 ## Education
 
@@ -29,11 +29,11 @@ I integrate LLM features and custom agents into products, using MCP, Agent Skill
 
 ## Skills
 
-- **Agentic & AI.** Custom agents, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang.
-- **Architecture.** End-to-end type safety, agent-first codebases, e2e testing, CI/CD. TypeScript, Next.js, React, Tailwind, Drizzle ORM.
+- **Architecture.** End-to-end type safety, e2e testing, CI/CD. TypeScript, Next.js, React, Tailwind, Drizzle ORM.
 - **Visualisation.** Information design for dynamic, complex and geographic data. D3, Mapbox GL, DeckGL, Three.js, WebGL.
 - **Runtime & data.** Bun, Node.js, PostgreSQL, GraphQL, vector databases.
 - **Coaching.** Workshops, code reviews, stakeholder alignment across engineering and business.
+- **AI as a tool.** In development and, where it helps users, in the product: Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang.
 
 ## Languages
 

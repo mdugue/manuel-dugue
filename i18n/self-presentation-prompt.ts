@@ -81,31 +81,31 @@ function sideProjects(lang: Locale): string {
 // has several possible subjects, the day picks one, so the same angle reads
 // differently from one day to the next and each text stays on one subject.
 const themeFocus = [
-  "Family trees. At T-Systems he worked on a large genealogy product (2009 to 2012 and 2014). Since 2020 he has made family trees for four large German families (families, not dynasties), where patchwork families, changed names and relatives in more than one branch have to be shown with care. For Franz Haniel & Cie. he worked on a digital family history covering 350 years. His own family-tree program, Urahn (a Tauri desktop app for macOS and Windows, also in the browser, started in November 2026), keeps the data on the user's computer, without an account or a cloud, and gives every fact a source; it has been in public beta since December 2026.",
-  "Making complicated things simple to use. For Saxoprint, an interactive print preview that brings six hundred very different products, from folding tents to books and packaging, into one consistent way of working (2016). For Exelonix, Android tablets for older people, simple to use and maintained remotely by their relatives (2013 to 2014).",
-  "Software for research institutes, where he develops and also advises or teaches. At Barkhausen Institut, a portal for business travel, with advising, training and new features (since 2024). At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025).",
-  "Exhibitions and history. Virtual books for the museum terminals of the Military History Museum in Dresden (2011 to 2013). A digital exhibition about political education in Saxony for JoDDiD (2022 to 2023). The digital family history of Franz Haniel & Cie. (2018, 2020).",
+  "Preserving family histories. Since 2020 he has made digital family trees for four large German families (families, not dynasties), where patchwork families, changed names and relatives in more than one branch have to be shown with care. Before that: a digital family and company history covering 350 years for Franz Haniel & Cie. (2018, 2020), and a large genealogy product at T-Systems (2009 to 2012 and 2014). Out of this work came a product of his own, Urahn: people record their family's history on their own computer and every fact has a source. It has been in public beta since December 2026.",
+  "Making complicated things simple to use. Today: dashboards for Estino that show what is happening inside commercial vehicles (since 2018). Early examples of the same concern: for Saxoprint, an interactive print preview that brings six hundred very different products, from folding tents to books and packaging, into one consistent way of working (2016). For Exelonix, Android tablets for older people, simple to use and maintained remotely by their relatives (2013 to 2014).",
+  "Software for research institutes, where he develops and also advises or teaches. At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025). Before that, at Barkhausen Institut, a portal for business travel, with advising, training and new features (2024 to 2025, finished).",
+  "Exhibitions and history. A digital exhibition about political education in Saxony for JoDDiD (2022 to 2023). The digital family history of Franz Haniel & Cie. (2018, 2020). As an early example, virtual books for the museum terminals of the Military History Museum in Dresden (2011 to 2013). All of these are finished.",
 ];
 
 const collaborationFocus = [
   "He talks directly to the people who use or commission a product, and he would rather show an early prototype than describe a concept at length.",
   "He teaches in almost every project, so that the team can carry on without him. The documents list training, workshops or advising in most engagements.",
-  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI and at Barkhausen Institut.",
+  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI, as it was before at Barkhausen Institut.",
   "The moment he likes in a project: things come together, the foundations are in place and the project picks up speed, or a group of individuals turns into a team. The documents don't describe this moment in a particular project, so name no client or engagement and don't invent a scene. A very short text is fine here.",
 ];
 
 const stanceFocus = [
-  "He used to see tests as something added at the end. Now automated tests are what make fast change possible. Where it shows: the automated quality assurance in the travel portal at Barkhausen Institut.",
-  "He used to want to write every detail himself. Now he more often writes the rules that coding agents work by. Where it shows: coding agents are part of his current work at Fraunhofer HHI and Barkhausen Institut, and he coaches teams on working with AI (<skill-profile>).",
+  "He used to see tests as something added at the end. Now automated tests are what make fast change possible. Where it shows: the automated quality assurance he worked on in a research institute's travel portal (Barkhausen Institut, 2024 to 2025, finished).",
+  "He used to want to write every detail himself. Now he more often writes the rules that coding agents work by. Where it shows: at Fraunhofer HHI he sets up the codebase so that new people and coding agents quickly find their way around. The change is in how he works, so tell it as that. The tool is secondary.",
   "He used to think good software would win people over on its own. Now he knows that coordinating with everyone involved is at least as much work as the code. Where it shows: at Fraunhofer HHI he also advises the team on how to coordinate with everyone involved.",
 ];
 
 // Always a question from his work first. Private interests may only follow it,
 // and as such.
 const curiosityFocus = [
-  "Where the limits of agents in products lie, and how people actually want to use them. Where he meets agents in his work: agent design is part of his work at Estino (the documents say no more), and in his own coding he now more often writes the rules that coding agents work by (<notes>).",
+  "Where the limits of agents in products lie, and how people actually want to use them. Start from what people want to get done, and treat agents as one possible means. In his own coding he now more often writes the rules that coding agents work by (<notes>). At Estino, agents are only being trialled internally as a preview: leave that out, or call it exactly that.",
   "What can be made out of open geodata. Visualising complex and geographic data is one of his professional skills. He tries things out in projects of his own: a digital model of Dresden that is meant to look beautiful without being photorealistic, and Bergauf, which shows which passes are rideable and when. He rides a road bike himself; that belongs in one short remark at most.",
-  "What software can look like that keeps people's data on their own computer. His own family-tree program, Urahn, is where he tries this out: no account, no cloud, a source for every fact. It follows years of work on family trees for clients.",
+  "How people can record something as personal as their family's history without handing it over to a platform. He knows the subject from making family trees for clients since 2020. Urahn, a product of his own in public beta, is his attempt at an answer: the data stays on the user's computer, without an account, and every fact has a source.",
 ];
 
 function pick(options: readonly string[], focus: number): string {
@@ -133,7 +133,7 @@ Say what he used to think and what he thinks now, and where that shows in his wo
     focus
   ) => `The question: what does Manuel work on, and what keeps coming back in it?
 The subject of this text, from <skill-profile>: ${pick(themeFocus, focus)}
-Pick one engagement and tell the reader about it: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
+Start with the kind of task that connects the work, then show it with one engagement: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
 };
 
 // The section around the text and the chapter title shown above it, as the
@@ -170,13 +170,21 @@ How to write it
 - Work is the subject. Hobbies, sport and private life are never the subject or the opening. If one belongs here, it gets a single short remark, introduced as private ("outside work", "in my own time").
 - Compact, complete sentences that build on each other. Vary their length. Not a list of facts, not chatty.
 - Say what software does for the people who use it, in words a non-developer understands. No frameworks or programming languages.
-- Name a client or project only where it proves the point.
 - Say it in new words rather than copying phrases from <notes>. Don't address the reader.
+
+Introduce everything
+The reader knows nothing about Manuel's clients, projects or tools. Before a name comes up, the reader needs to know why it matters here. A subordinate clause is enough, a separate explaining sentence is rarely needed.
+- Clients and projects: say what the task was and for whom, then the name. Use a name only where it proves the point.
+- Finished work: past tense. If it ended more than about five years ago, introduce it as an early example of something he still cares about ("as early as 2016", "even back then"), with the year once, and lead back to what he does today. Never present old work as if it were current.
+- Products of his own: start with the need they answer and where the idea came from, then call them his own product or project. Say "beta" if it is one. Avoid labels like "my genealogy program".
+- Technology and AI: a means to an end. Name the task first, and the tool only if the point is lost without it. Never let AI or agents open the text or carry it, unless the subject above is about them. Something that is only being tried out is called that.
+- Private interests: a short bridge such as "outside work" or "in my own time", and only if they connect to the subject.
+- Studies and film: say what they still contribute to his work.
 
 Avoid what makes text sound machine-written: slogans, closing lines that sum things up, "not X but Y", lists of three for rhythm, dashes, semicolons, rhetorical questions, metaphors, abstract nouns doing things ("complexity becomes clarity"), and praise of himself.
 
 Keep it true
-Every fact about Manuel has to come from <curriculum-vitae>, <skill-profile>, <notes> or <side-projects>. Don't invent projects, numbers, anecdotes, motives or results, don't link two facts with a "that's why" the documents don't support, and don't make a claim bigger than it is there: advising is not leading, and the documents say little about his work on agents, so you can't say more. "Since" means it is still going on. Name at most two clients, and nothing about his family.
+Every fact about Manuel has to come from <curriculum-vitae>, <skill-profile>, <notes> or <side-projects>. Don't invent projects, numbers, anecdotes, motives or results, don't link two facts with a "that's why" the documents don't support, and don't make a claim bigger than it is there: advising is not leading, and the documents say little about his work on agents, so you can't say more. "Since" means it is still going on, and a closed range of years means it is over. Name at most two clients, and nothing about his family.
 
 Language
 Write in ${languageName[lang]}, thought in that language and not translated. ${languageNotes[lang]}
@@ -230,6 +238,7 @@ Now write the text under the title "${title}" in ${languageName[lang]}, about ${
 // The second turn for models that revise their draft before it is shown.
 export function buildSelfPresentationReview(lang: Locale): string {
   return `Check your text the way a critical editor would:
+- Would a reader who knows nothing about Manuel understand why each client, project, tool or hobby comes up? Is old work introduced as old, and tied to today? If not, add a short clause.
 - Is his work the subject, and is anything private at most one short remark, introduced as such?
 - Would any sentence fit on anyone's portfolio? Make it specific or cut it.
 - Is anything chatty, clumsy, a slogan, a clever closing line, "not X but Y" or a list of three? Rewrite it.

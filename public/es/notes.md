@@ -23,7 +23,7 @@ Lo que no está en el currículum ni en el perfil de habilidades. El autorretrat
 
 ## He cambiado de opinión
 
-- Antes quería escribir cada detalle yo mismo. Ahora escribo más a menudo las reglas con las que escriben los agentes.
+- Antes quería escribir cada detalle yo mismo. Ahora escribo más a menudo las reglas con las que trabajan los agentes de programación.
 - Antes veía los tests como algo que se añade al final. Ahora son los tests automatizados los que hacen posible cambiar rápido.
 - Antes pensaba que el buen software convence por sí solo. Ahora sé que ponerse de acuerdo con todas las personas implicadas cuesta al menos tanto trabajo como el código.
 

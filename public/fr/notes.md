@@ -23,7 +23,7 @@ Ce qui ne figure ni dans le CV ni dans le profil de compétences. L'autoportrait
 
 ## J'ai changé d'avis
 
-- Avant, je voulais écrire chaque détail moi-même. Aujourd'hui, j'écris plus souvent les règles selon lesquelles les agents écrivent.
+- Avant, je voulais écrire chaque détail moi-même. Aujourd'hui, j'écris plus souvent les règles que suivent les agents de code.
 - Avant, je voyais les tests comme quelque chose qu'on ajoute à la fin. Aujourd'hui, ce sont les tests automatisés qui rendent possibles des changements rapides.
 - Avant, je pensais qu'un bon logiciel convainc tout seul. Aujourd'hui, je sais que se coordonner avec toutes les personnes concernées demande au moins autant de travail que le code.
 

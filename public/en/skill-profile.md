@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Skill Profile
 
-Since 2004 I've been developing software products, always starting from the people who work with them. My focus is the web, along with UX, information architecture, AI agents and coaching.
+Since 2004 I've been developing software products, always starting from the people who work with them. My focus is the web: concept, UX, architecture and implementation, from the first sketch to the shipped app.
 
-I integrate LLM features and custom agents into products, using MCP, Agent Skills and the AI SDKs. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
+I coach teams on robust architecture and automated quality assurance. The technology follows from the task. AI is one tool among several, in development as well as in the product. I'm happiest where a concept becomes a product.
 
 ## Profile
 
@@ -21,36 +21,26 @@ I integrate LLM features and custom agents into products, using MCP, Agent Skill
 
 ## What I do
 
-|                  |                                                                                                               |
-| ---------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Agentic & AI** | Custom agents, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                            |
-| **Build**        | User-facing web products end-to-end — from first sketch to shipped, observable software                       |
-| **Architect**    | End-to-end type safety, agent-first codebases, e2e testing, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
-| **Visualise**    | Information design for dynamic, complex and geographic data, D3, Mapbox GL, DeckGL, Three.js, WebGL           |
-| **Coach**        | Training, workshops, code reviews, stakeholder alignment across engineering and business                      |
+|                  |                                                                                                     |
+| ---------------- | --------------------------------------------------------------------------------------------------- |
+| **Build**        | User-facing web products end-to-end — from first sketch to shipped, observable software             |
+| **Architect**    | End-to-end type safety, e2e testing, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM              |
+| **Visualise**    | Information design for dynamic, complex and geographic data, D3, Mapbox GL, DeckGL, Three.js, WebGL |
+| **Coach**        | Training, workshops, code reviews, stakeholder alignment across engineering and business            |
+| **AI as a tool** | In development and, where it helps users, in the product: LLM features, agents, coaching teams      |
 
 ## Stack today
 
 |                    |                                                                                          |
 | ------------------ | ---------------------------------------------------------------------------------------- |
-| **Agentic & AI**   | AI SDKs, OpenRouter, Claude Code, Cursor, Agent Skills, MCP, custom agents, SGLang       |
 | **Languages**      | TypeScript, HTML, CSS, SQL, SVG, WebGL / GLSL                                            |
 | **Frameworks**     | Next.js, React, Tailwind, shadcn/ui, Playwright, XState, D3, Mapbox GL, DeckGL, Three.js |
 | **Runtime & data** | Bun, Node.js, PostgreSQL, Drizzle ORM, GraphQL, vector databases                         |
 | **Practices**      | UX, performance, accessibility, SEO, eCommerce                                           |
 | **Tools**          | VS Code, Cursor, Git, Docker, Figma                                                      |
+| **AI tools**       | Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang                      |
 
 ## Projects
-
-### Urahn — since 2026
-
-My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app. In the works since November 2026, in public beta since December. The data stays on the user's own computer: no account, no cloud, a source behind every fact. After years spent on other people's family trees, finally the tool I always wanted for the job.
-
-_Role:_ Idea, concept, UX, development, releases.
-
-_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
-
-[urahn.app](https://urahn.app/en/)
 
 ### Fraunhofer Heinrich-Hertz-Institut — since 2025
 
@@ -58,11 +48,39 @@ Catalogue for 5G components with lifecycle management, fine-grained authorisatio
 
 _Role:_ Architecture audit, design and implementation of the rewrite; advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
 
-_Approach:_ End-to-end type safety, less complexity, fast iteration. The codebase is laid out so that coding agents can contribute with little effort.
+_Approach:_ End-to-end type safety, less complexity, fast iteration. The codebase is laid out so that new people and coding agents quickly find their way around.
 
 _Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
-### Barkhausen Institut — since 2024
+### Family trees — since 2020
+
+Family trees for four large German families, handled with care and discretion. With everything that comes with them: patchwork constellations, changed and reclaimed names, relatives in more than one branch.
+
+_Role:_ Concept, design, architecture, development, integration, training.
+
+_Stack:_ React, GEDCOM, Figma, Lovable.
+
+### Urahn, my own product — since 2026
+
+Recording a family's history without handing it over to anyone. It grew out of making family trees for clients: an app for macOS, Windows and the browser that keeps all data on the user's own computer. No account, no cloud, a source for every fact. In the works since November 2026, in public beta since December.
+
+_Role:_ Idea, concept, UX, development, releases.
+
+_Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
+
+[urahn.app](https://urahn.app/en/)
+
+### Estino GmbH — since 2018
+
+B2B dashboards for commercial-vehicle development: signal visualisation and entity management. They show what is happening inside the hardware. AI agents are so far only being trialled internally, as a preview.
+
+_Role:_ Concept, UX, training, development.
+
+_Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind, shadcn/ui, Vercel AI SDK, SGLang, vector databases.
+
+[estino.de](https://estino.de)
+
+### Barkhausen Institut — 2024–2025
 
 Business-travel portal for a research institute.
 
@@ -73,24 +91,6 @@ _Approach:_ Robust architecture, automated quality assurance, less complexity.
 _Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
 
 [barkhauseninstitut.org](https://www.barkhauseninstitut.org)
-
-### Family trees — since 2020
-
-Family trees for four large German families, handled with care and discretion. With everything that comes with them: patchwork constellations, changed and reclaimed names, relatives in more than one branch.
-
-_Role:_ Concept, design, architecture, development, integration, training.
-
-_Stack:_ React, GEDCOM, Figma, Lovable.
-
-### Estino GmbH — since 2018
-
-B2B dashboards for commercial-vehicle development: signal visualisation, entity management, agent design. They show what is happening inside the hardware.
-
-_Role:_ Concept, UX, training, development.
-
-_Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind, shadcn/ui, Vercel AI SDK, SGLang, vector databases.
-
-[estino.de](https://estino.de)
 
 ### Fioscope — 2024
 
@@ -185,6 +185,8 @@ Supporting the transition of advertising assets into modern HTML5 ads: animation
 _Stack:_ CSS3, Gulp, Node.js, ES6.
 
 ### Earlier work — 2008–2014
+
+Even then, the task was to make complex content understandable and usable: family histories, historical books, whole organisations. The technology is of its time, from Flash to early HTML5.
 
 - **T-Systems MMS, Dresden — 2009–2012, 2014.** Genealogy product: large-scale family tree, originally Flash, later ported to HTML5 with PDF print, Jive integration, mobile support, instant search and filtering. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
 - **Exelonix GmbH, Dresden — 2013–2014.** Android tablets for seniors — ease of use, remote maintenance by relatives, apps for health, communication, safety, entertainment. _Java, Android, HTTP._

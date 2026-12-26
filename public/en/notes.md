@@ -23,7 +23,7 @@ What isn't in the CV or the skill profile. The self-portrait on the home page dr
 
 ## Changed my mind
 
-- I used to want to write every detail myself. Now I more often write the rules that agents write by.
+- I used to want to write every detail myself. Now I more often write the rules that coding agents work by.
 - I used to see tests as something you add at the end. Now automated tests are what make fast change possible in the first place.
 - I used to think good software would win people over on its own. Now I know that getting everyone involved on the same page is at least as much work as the code.
 

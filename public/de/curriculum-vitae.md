@@ -7,18 +7,18 @@ updated: 2026-12-26
 
 ## Profil
 
-Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten. Mein Schwerpunkt ist das Web, dazu kommen UX, Informationsarchitektur, KI-Agenten und Coaching.
+Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten. Mein Schwerpunkt ist das Web: Konzept, UX, Architektur und Umsetzung, von der ersten Skizze bis zur ausgelieferten App.
 
-Ich integriere LLM-Features und eigene Agenten in Produkte, mit MCP, Agent Skills und AI-SDKs. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
+Teams coache ich zu robusten Architekturen und automatisierter Qualitätssicherung. Die Technik richtet sich nach der Aufgabe. KI ist dabei ein Werkzeug unter mehreren, in der Entwicklung wie im Produkt. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 
 ## Ausgewählte Engagements
 
-- **Estino GmbH, seit 2018.** B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung, Entity Management, Agenten-Design. Kurze Zyklen und direkter Kundenkontakt.
-- **weg.de (jetzt lastminute.com-Gruppe), 2016–2020.** Relaunch des Buchungsportals, Umsetzung der Kernkomponenten, Coaching von zehn Entwicklern und zwei Designern. Weniger Bugs, niedrigere Bounce- und Churn-Raten, schnellere Iteration. Eine der Grundlagen für die Übernahme durch lastminute.com.
-- **Barkhausen Institut, seit 2024.** Robuste Architektur und automatisierte Qualitätssicherung für das interne Portal eines Forschungsinstituts.
+- **Fraunhofer Heinrich-Hertz-Institut, seit 2025.** Katalog für 5G-Komponenten mit Lifecycle-Management und feingranularer Autorisierung. Architektur-Audit, Entwurf und Umsetzung der neuen Version. Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung.
 - **Stammbäume, seit 2020.** Stammbaum-Plattform für vier große deutsche Familien, sorgfältig und diskret umgesetzt.
-- **Urahn, seit 2026.** Eigenes Stammbaum-Programm für macOS, Windows und den Browser, als Desktop-App mit Tauri; seit November 2026 in Arbeit, seit Dezember in der öffentlichen Beta. Offline, ohne Konto und ohne Cloud; liest und schreibt GEDCOM 5.5.1 und 7.0. [urahn.app](https://urahn.app)
-- **Fraunhofer Heinrich-Hertz-Institut, seit 2025.** Katalog für 5G-Komponenten mit Lifecycle-Management und feingranularer Autorisierung, ausgelegt auf die Mitarbeit von Coding-Agenten. Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung.
+- **Urahn, eigenes Produkt, seit 2026.** Familiengeschichte festhalten, ohne sie aus der Hand zu geben: eine App für macOS, Windows und den Browser, entstanden aus der Arbeit an Stammbäumen für Kunden. Ohne Konto, ohne Cloud, mit einer Quelle zu jeder Angabe. Seit Dezember 2026 in der öffentlichen Beta. [urahn.app](https://urahn.app)
+- **Estino GmbH, seit 2018.** B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung und Entity Management. Kurze Zyklen und direkter Kundenkontakt.
+- **Barkhausen Institut, 2024–2025.** Robuste Architektur und automatisierte Qualitätssicherung für das interne Portal eines Forschungsinstituts.
+- **weg.de (jetzt lastminute.com-Gruppe), 2016–2020.** Relaunch des Buchungsportals, Umsetzung der Kernkomponenten, Coaching von zehn Entwicklern und zwei Designern. Weniger Bugs, niedrigere Bounce- und Churn-Raten, schnellere Iteration. Eine der Grundlagen für die Übernahme durch lastminute.com.
 
 ## Ausbildung
 
@@ -29,11 +29,11 @@ Ich integriere LLM-Features und eigene Agenten in Produkte, mit MCP, Agent Skill
 
 ## Fähigkeiten
 
-- **Agentic & KI.** Custom Agents, MCP, Agent Skills, AI-SDKs, Claude Code, Cursor, OpenRouter, SGLang.
-- **Architektur.** End-to-End-Typsicherheit, Agent-first-Codestacks, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM.
+- **Architektur.** End-to-End-Typsicherheit, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM.
 - **Visualisierung.** Informationsdesign für dynamische, komplexe und geografische Daten, D3, Mapbox, DeckGL, Three.js, WebGL.
 - **Runtime & Daten.** Bun, Node.js, PostgreSQL, GraphQL, Vektordatenbanken.
 - **Coaching.** Workshops, Code Reviews, Stakeholder-Abstimmung zwischen Engineering und Business.
+- **KI als Werkzeug.** In der Entwicklung und, wo es den Nutzern hilft, im Produkt: Claude Code, Cursor, Agent Skills, MCP, AI-SDKs, OpenRouter, SGLang.
 
 ## Sprachen
 
