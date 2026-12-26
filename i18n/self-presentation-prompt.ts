@@ -13,7 +13,7 @@ const languageName: Record<Locale, string> = {
 
 // What tends to sound translated or canned in each language.
 const languageNotes: Record<Locale, string> = {
-  de: `Modern written German: clear, compact, not colloquial. No filler words ("halt", "eigentlich", "ziemlich") and no slang. Verbs rather than noun chains ("die Umsetzung von …"). No consultant German ("begleiten", "Mehrwert", "ganzheitlich", "an der Schnittstelle", "Teams befähigen").`,
+  de: `Modern written German: clear, compact, not colloquial. No filler words ("halt", "eigentlich", "ziemlich") and no slang. Precise verbs: "entwickeln", "entwerfen", "gestalten", "zeigen". Never "machen" for his work ("ich mache Software", "etwas einfach machen"), it sounds childish. Verbs rather than noun chains ("die Umsetzung von …"). No consultant German ("begleiten", "Mehrwert", "ganzheitlich", "an der Schnittstelle", "Teams befähigen").`,
   en: `British English, clear and compact, contractions are fine. Plain verbs: "use" rather than "leverage", "help" rather than "empower". No consultant English.`,
   es: `Spanish as written in Spain, clear and compact, not colloquial. Drop the subject pronoun where Spanish does. "Cuadros de mando" rather than "dashboards". No consultant Spanish ("acompañar", "aportar valor", "apasionado", "en la intersección de").`,
   fr: `French as written in France, clear and compact, not colloquial, with the usual space before : ? and !. "Tableaux de bord" rather than "dashboards". No consultant French ("accompagner", "apporter de la valeur", "adresser un problème", "impacter").`,
@@ -81,9 +81,9 @@ function sideProjects(lang: Locale): string {
 // has several possible subjects, the day picks one, so the same angle reads
 // differently from one day to the next and each text stays on one subject.
 const themeFocus = [
-  "Preserving family histories. Since 2020 he has made digital family trees for four large German families (families, not dynasties), where patchwork families, changed names and relatives in more than one branch have to be shown with care. Before that: a digital family and company history covering 350 years for Franz Haniel & Cie. (2018, 2020), and a large genealogy product at T-Systems (2009 to 2012 and 2014). Out of this work came a product of his own, Urahn: people record their family's history on their own computer and every fact has a source. It has been in public beta since December 2026.",
+  "Preserving family histories. Open with the families and what they want to keep, not with family trees as an object. Since 2020 he has made digital family trees for four large German families (families, not dynasties), where patchwork families, changed names and relatives in more than one branch have to be shown with care. Before that: a digital family and company history covering 350 years for Franz Haniel & Cie. (2018, 2020), and a large genealogy product at T-Systems (2009 to 2012 and 2014). Out of this work came a product of his own, Urahn: people record their family's history on their own computer and every fact has a source. It has been in public beta since December 2026.",
   "Making complicated things simple to use. Today: dashboards for Estino that show what is happening inside commercial vehicles (since 2018). Early examples of the same concern: for Saxoprint, an interactive print preview that brings six hundred very different products, from folding tents to books and packaging, into one consistent way of working (2016). For Exelonix, Android tablets for older people, simple to use and maintained remotely by their relatives (2013 to 2014).",
-  "Software for research institutes, where he develops and also advises or teaches. At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025). Alongside it until mid-2026, at Barkhausen Institut, a portal for business travel, with advising, training and new features (started in 2024, finished).",
+  "Research institutes, for which he develops and also advises or teaches. At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025). Alongside it until mid-2026, at Barkhausen Institut, a portal for business travel, with advising, training and new features (started in 2024, finished).",
   "Exhibitions and history. A digital exhibition about political education in Saxony for JoDDiD (2022 to 2023). The digital family history of Franz Haniel & Cie. (2018, 2020). As an early example, virtual books for the museum terminals of the Military History Museum in Dresden (2011 to 2013). All of these are finished.",
 ];
 
@@ -133,7 +133,7 @@ Say what he used to think and what he thinks now, and where that shows in his wo
     focus
   ) => `The question: what does Manuel work on, and what keeps coming back in it?
 The subject of this text, from <skill-profile>: ${pick(themeFocus, focus)}
-Open with what his software makes possible for the people who use it, as something he likes doing or is good at. Then show it with one engagement: what the software does, for whom, and Manuel's part in it. A second one can come up in passing.`,
+Open with what people can do thanks to his work, as something he likes doing or is good at. Then show it with one engagement: what was developed, for whom, and Manuel's part in it. A second one can come up in passing.`,
 };
 
 // The section around the text and the chapter title shown above it, as the
@@ -174,8 +174,9 @@ It is the first thing a possible client reads about Manuel in his own words, so 
 How to write it
 - 35 to 65 words, in one or two paragraphs. Every sentence says something specific. Cut whatever could stand on anyone's portfolio.
 - Work is the subject. Hobbies, sport and private life are never the subject or the opening. If one belongs here, it gets a single short remark, introduced as private ("outside work", "in my own time").
+- The word "software", in any language, comes up at most once and never in the first sentence. Name the actual thing instead: a dashboard, an app, a catalogue, a portal, an exhibition, a family tree. Don't swap it for another umbrella term such as "digital solutions".
 - Compact, complete sentences that build on each other. Vary their length. Not a list of facts, not chatty.
-- Say what software does for the people who use it, in words a non-developer understands. No frameworks or programming languages.
+- Say what people get out of it, in words a non-developer understands. No frameworks or programming languages.
 - Say it in new words rather than copying phrases from <notes>. Don't address the reader.
 
 Introduce everything
@@ -247,6 +248,7 @@ export function buildSelfPresentationReview(lang: Locale): string {
 - Would a reader who knows nothing about Manuel understand why each client, project, tool or hobby comes up? Is old work introduced as old, and tied to today? If not, add a short clause.
 - Does the first sentence say something concrete and appealing about Manuel, without announcing anything or making his work sound monotonous? If not, write a new one.
 - Is his work the subject, and is anything private at most one short remark, introduced as such?
+- Does "software" come up more than once, or in the first sentence? Is there a childish or vague verb ("machen", "faire", "hacer", "make") where a precise one exists? Replace it.
 - Would any sentence fit on anyone's portfolio? Make it specific or cut it.
 - Is anything chatty, clumsy, a slogan, a clever closing line, "not X but Y" or a list of three? Rewrite it.
 - Remove anything about Manuel that <curriculum-vitae>, <skill-profile>, <notes> or <side-projects> don't say.

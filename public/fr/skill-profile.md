@@ -5,7 +5,7 @@ updated: 2026-12-26
 
 # Profil de compétences
 
-Depuis 2004, je développe des produits logiciels en partant toujours des personnes qui travaillent avec : de la première esquisse à l'application livrée, en passant par l'UX, l'architecture de l'information et l'architecture logicielle.
+Depuis 2004, je développe des produits numériques en partant toujours des personnes qui travaillent avec : de la première esquisse à l'application livrée, en passant par l'UX, l'architecture de l'information et l'architecture technique.
 
 J'intègre des fonctions LLM et des agents sur mesure dans des produits. Je coache des équipes sur les architectures robustes, l'assurance qualité automatisée et le développement assisté par IA. Ce que je préfère, c'est le moment où un concept devient un produit.
 

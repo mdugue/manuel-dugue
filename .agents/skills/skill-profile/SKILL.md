@@ -113,6 +113,7 @@ This is a professional portfolio. Manuel rejected two extremes in December 2026:
 - **At most one line with a point of view per project**, and only if it says something true about that project: "Six hundred very different products, from folding tents to packaging, and one way of using them all." Leave it out rather than force a comparison ("Watches measure time; an intranet measures a company").
 - **No dash before the point**, no abstract nouns doing things, no "not X but Y".
 - **Avoid pitch-deck language.** No "mission-critical", "cutting-edge", "synergies", "resilient", "enablement", "stakeholder alignment".
+- **Precise words.** In German, no "machen" for his work (Manuel: it sounds like children's language), use "entwickeln", "entwerfen", "zeigen". Use "software" sparingly and name the actual thing: a dashboard, a portal, an app.
 - **Don't add facts.** No invented reasons, results or anecdotes, and nothing about what went on inside a client's organisation or family.
 
 ## Introducing things

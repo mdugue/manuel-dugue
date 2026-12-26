@@ -5,7 +5,7 @@ updated: 2026-12-26
 
 # Kompetenzprofil
 
-Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten: von der ersten Skizze über UX, Informationsarchitektur und Software-Architektur bis zur ausgelieferten App.
+Seit 2004 entwickle ich digitale Produkte, immer von den Menschen her gedacht, die damit arbeiten: von der ersten Skizze über UX, Informationsarchitektur und technische Architektur bis zur ausgelieferten App.
 
 Ich integriere LLM-Features und eigene Agenten in Produkte. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 
@@ -19,7 +19,7 @@ Ich integriere LLM-Features und eigene Agenten in Produkte. Teams coache ich zu 
 | **Sprachkenntnisse**       | Deutsch (Muttersprache), Französisch (Muttersprache), Englisch (fließend), Spanisch (fließend), Portugiesisch (Grundkenntnisse), Niederländisch (Grundkenntnisse) |
 | **Persönliche Interessen** | Sport, Musik, Fotografie, Typografie, Architektur, Kochen                                                                                                         |
 
-## Was ich mache
+## Leistungen
 
 |                    |                                                                                                                       |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------- |
@@ -72,7 +72,7 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 und 7.0, PWA, Sentry.
 
 ### Estino GmbH — seit 2018
 
-B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung und Entity-Management. Sie machen sichtbar, was in der Hardware passiert. Erste eigene Agenten gibt es bisher als interne Vorschau.
+B2B-Dashboards für die Entwicklung von Nutzfahrzeugen: Signalvisualisierung und Entity-Management. Sie zeigen, was in der Hardware passiert. Erste eigene Agenten gibt es bisher als interne Vorschau.
 
 _Rolle:_ Konzeption, UX, Schulung, Entwicklung.
 
@@ -186,7 +186,7 @@ _Stack:_ CSS3, Gulp, Node.js, ES6.
 
 ### Frühere Arbeiten — 2008–2014
 
-Schon damals ging es darum, komplexe Inhalte verständlich und bedienbar zu machen: Familiengeschichten, historische Bücher, ganze Organisationen. Die Technik stammt aus ihrer Zeit, von Flash bis zum frühen HTML5.
+Schon damals ging es um komplexe Inhalte, die verständlich und bedienbar sein mussten: Familiengeschichten, historische Bücher, ganze Organisationen. Die Technik stammt aus ihrer Zeit, von Flash bis zum frühen HTML5.
 
 - **T-Systems MMS, Dresden — 2009–2012, 2014.** Genealogie-Produkt: großer Stammbaum, ursprünglich in Flash, später HTML5-Portierung mit PDF-Druck, Jive-Integration, Mobile-Unterstützung, Instant-Suche und Filterung. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
 - **Exelonix GmbH, Dresden — 2013–2014.** Android-Tablets für Seniorinnen und Senioren — Einfachheit der Bedienung, Fernwartung durch Angehörige, Apps für Gesundheit, Kommunikation, Sicherheit, Unterhaltung. _Java, Android, HTTP._

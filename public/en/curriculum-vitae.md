@@ -7,7 +7,7 @@ updated: 2026-12-26
 
 ## Profile
 
-Since 2004 I've been developing software products, always starting from the people who work with them: from the first sketch through UX, information architecture and software architecture to the shipped app.
+Since 2004 I've been developing digital products, always starting from the people who work with them: from the first sketch through UX, information architecture and technical architecture to the shipped app.
 
 I integrate LLM features and custom agents into products. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
 

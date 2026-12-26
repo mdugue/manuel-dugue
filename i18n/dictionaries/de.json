@@ -48,7 +48,7 @@
       },
       "photoCaption": "Foto · nicht generiert",
       "photoAlt": "Porträt von Manuel Dugué",
-      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
+      "fallback": "Seit 2004 entwickle ich digitale Produkte, mit denen Menschen gern arbeiten.\n\nBei Estino bringe ich Signale aus Nutzfahrzeugen in eine lesbare Form. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
     },
     "docs": {
       "label": "Dokumente",
@@ -62,7 +62,7 @@
         "desc": "Über zwanzig Jahre auf einer Seite.",
         "cta": "Öffnen",
         "sheetTitle": "Lebenslauf",
-        "sheetSubtitle": "Software-Produkte seit 2004: Architektur, UX, KI und Coaching."
+        "sheetSubtitle": "Digitale Produkte seit 2004: Architektur, UX, KI und Coaching."
       },
       "profile": {
         "num": "02",
@@ -214,13 +214,13 @@
           "meta": "Seit 2025 · 8 Personen beraten"
         },
         "estino": {
-          "kind": "Daten lesbar machen",
+          "kind": "Lesbare Daten",
           "client": "Estino",
-          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie machen sichtbar, was in der Hardware passiert. Erste eigene Agenten gibt es als interne Vorschau.",
+          "desc": "Dashboards für die Entwicklung von Nutzfahrzeugen. Sie zeigen, was in der Hardware passiert. Erste eigene Agenten gibt es als interne Vorschau.",
           "meta": "Seit 2018 · D3 · DeckGL"
         },
         "wegde": {
-          "kind": "Teams schneller machen",
+          "kind": "Schnellere Teams",
           "client": "weg.de / lastminute.com",
           "desc": "Relaunch des Buchungsportals mit zehn Entwicklern und zwei Designern. Weniger Bugs, weniger Absprünge und eine der Grundlagen für die Übernahme durch lastminute.com.",
           "meta": "2016–2020 · über Comvel"

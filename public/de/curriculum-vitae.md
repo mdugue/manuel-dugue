@@ -7,7 +7,7 @@ updated: 2026-12-26
 
 ## Profil
 
-Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten: von der ersten Skizze über UX, Informationsarchitektur und Software-Architektur bis zur ausgelieferten App.
+Seit 2004 entwickle ich digitale Produkte, immer von den Menschen her gedacht, die damit arbeiten: von der ersten Skizze über UX, Informationsarchitektur und technische Architektur bis zur ausgelieferten App.
 
 Ich integriere LLM-Features und eigene Agenten in Produkte. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 

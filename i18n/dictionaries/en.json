@@ -48,7 +48,7 @@
       },
       "photoCaption": "Photo · not generated",
       "photoAlt": "Portrait of Manuel Dugué",
-      "fallback": "Since 2004 I've been developing software that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I look after an architecture that coding agents can work in too."
+      "fallback": "Since 2004 I've been developing digital products that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I look after an architecture that coding agents can work in too."
     },
     "docs": {
       "label": "Documents",
@@ -62,7 +62,7 @@
         "desc": "Twenty-plus years on one page.",
         "cta": "Open",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Software products since 2004: architecture, UX, AI and coaching."
+        "sheetSubtitle": "Digital products since 2004: architecture, UX, AI and coaching."
       },
       "profile": {
         "num": "02",

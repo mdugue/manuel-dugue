@@ -7,7 +7,7 @@ updated: 2026-12-26
 
 ## Perfil
 
-Desde 2004 desarrollo productos de software, siempre a partir de las personas que trabajan con ellos: del primer boceto a la aplicación entregada, pasando por la UX, la arquitectura de la información y la arquitectura de software.
+Desde 2004 desarrollo productos digitales, siempre a partir de las personas que trabajan con ellos: del primer boceto a la aplicación entregada, pasando por la UX, la arquitectura de la información y la arquitectura técnica.
 
 Integro funciones LLM y agentes a medida en productos. Asesoro a equipos en arquitecturas robustas, control de calidad automatizado y desarrollo asistido por IA. Donde más disfruto es cuando un concepto se convierte en producto.
 

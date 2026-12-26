@@ -48,7 +48,7 @@
       },
       "photoCaption": "Foto · no generada",
       "photoAlt": "Retrato de Manuel Dugué",
-      "fallback": "Desde 2004 desarrollo software con el que da gusto trabajar.\n\nEn Estino hago legibles las señales de vehículos industriales. En el Fraunhofer HHI me ocupo de una arquitectura en la que también pueden trabajar agentes de código."
+      "fallback": "Desde 2004 desarrollo productos digitales con los que da gusto trabajar.\n\nEn Estino hago legibles las señales de vehículos industriales. En el Fraunhofer HHI me ocupo de una arquitectura en la que también pueden trabajar agentes de código."
     },
     "docs": {
       "label": "Documentos",
@@ -62,7 +62,7 @@
         "desc": "Más de veinte años en una página.",
         "cta": "Abrir",
         "sheetTitle": "Currículum vítae",
-        "sheetSubtitle": "Productos de software desde 2004: arquitectura, UX, IA y coaching."
+        "sheetSubtitle": "Productos digitales desde 2004: arquitectura, UX, IA y coaching."
       },
       "profile": {
         "num": "02",
