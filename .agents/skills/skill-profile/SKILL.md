@@ -105,31 +105,18 @@ When translating:
 
 Two short first-person paragraphs, the same in the CV: what he does and since when (2004), then LLM features and agents, coaching and how he likes to work. Name no platform or product here: the web is his medium, not his subject. Edit the existing text in all four locales rather than starting from a template. No "Deep in X; broad across Y".
 
-## Tone: concise, professional, specific
+## Tone
 
-This is a professional portfolio. Manuel rejected two extremes in December 2026: wooden, recognisably AI-written copy, and a chatty retelling in long everyday sentences. Keep the message and the punch, and fix clumsy wording.
+The goal: a possible client who has never heard of the project understands in one read what it was for and what Manuel contributed. Concise, professional, specific.
 
-- **Compact context lines.** "Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images" is right. Noun phrases and short lists of real items are fine.
-- **At most one line with a point of view per project**, and only if it says something true about that project: "Six hundred very different products, from folding tents to packaging, and one way of using them all." Leave it out rather than force a comparison ("Watches measure time; an intranet measures a company").
-- **No dash before the point**, no abstract nouns doing things, no "not X but Y".
-- **Avoid pitch-deck language.** No "mission-critical", "cutting-edge", "synergies", "resilient", "enablement", "stakeholder alignment".
-- **Precise words.** In German, no "machen" for his work (Manuel: it sounds like children's language), use "entwickeln", "entwerfen", "zeigen". Use "software" sparingly and name the actual thing: a dashboard, a portal, an app.
-- **Don't add facts.** No invented reasons, results or anecdotes, and nothing about what went on inside a client's organisation or family.
+- **Context first.** What it is and for whom, then the details. Tools go in the `*Stack:*` line.
+- **Honest status.** Closed work gets a closed range of years, betas and previews are called that. Agents at Estino are an internal preview (December 2026).
+- **His own words, precisely.** "entwickeln", "entwerfen", "zeigen" rather than "machen", and the actual thing (a portal, a dashboard) rather than "software". No pitch-deck language.
+- **Facts only.** No invented reasons or results, and nothing about what went on inside a client's organisation or family.
 
-## Introducing things
+"Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images" is right.
 
-Readers don't know the clients, projects or tools. Every name needs its context first, in a clause rather than a paragraph.
-
-| Subject | How to introduce it |
-| --- | --- |
-| Finished work | A closed range of years, past tense where there is a verb. Never "since". |
-| Old work | As an early example of something he still does ("even then, the task was …"), and say that the technology is of its time. |
-| His own products | The need first, then where the idea came from (client work), then the platform. Not "my family-tree program". |
-| Technology | The task first, tools in the `*Stack:*` line. The web is a means, so don't lead with it. AI and agents are part of his expertise and stay prominent. |
-| Trials and previews | Mention them, and say what state they are in ("first agents, in internal preview"). Agents at Estino are in this state as of December 2026. |
-| Private interests | In their own section or after a bridge such as "outside work". |
-
-The self-portrait prompt (`i18n/self-presentation-prompt.ts`) follows the same rules.
+The self-portrait on the home page is a different kind of text with its own goal, see `i18n/self-presentation-prompt.ts`. Its briefs repeat facts from the documents (dates, clients, status), so update them when those change.
 
 ## Formatting rules (enforce automatically)
 
