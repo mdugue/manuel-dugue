@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Profil de compétences
 
-Depuis 2004, je développe des produits logiciels en partant toujours des personnes qui travaillent avec. Ma spécialité est le web : conception, UX, architecture et réalisation, de la première esquisse à l'application livrée.
+Depuis 2004, je développe des produits logiciels en partant toujours des personnes qui travaillent avec : de la première esquisse à l'application livrée, en passant par l'UX, l'architecture de l'information et l'architecture logicielle.
 
-Je coache des équipes sur les architectures robustes et l'assurance qualité automatisée. La technique découle du besoin. L'IA est un outil parmi d'autres, dans le développement comme dans le produit. Ce que je préfère, c'est le moment où un concept devient un produit.
+J'intègre des fonctions LLM et des agents sur mesure dans des produits. Je coache des équipes sur les architectures robustes, l'assurance qualité automatisée et le développement assisté par IA. Ce que je préfère, c'est le moment où un concept devient un produit.
 
 ## Profil
 
@@ -21,24 +21,24 @@ Je coache des équipes sur les architectures robustes et l'assurance qualité au
 
 ## Ce que je fais
 
-|                      |                                                                                                                         |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Développement**    | Produits web orientés utilisateur, de la première esquisse à un logiciel livré et observable                            |
-| **Architecture**     | Typesafety de bout en bout, tests e2e, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM                                |
-| **Visualisation**    | Design d'information pour données dynamiques, complexes et géographiques, D3, Mapbox GL, DeckGL, Three.js, WebGL        |
-| **Coaching**         | Formations, ateliers, revues de code, alignement entre ingénierie et métier                                             |
-| **L'IA comme outil** | Dans le développement et, là où elle aide les utilisateurs, dans le produit : fonctions LLM, agents, coaching d'équipes |
+|                   |                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------- |
+| **Agentic & IA**  | Agents sur mesure, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                           |
+| **Développement** | Produits orientés utilisateur, de la première esquisse à un logiciel livré et observable                         |
+| **Architecture**  | Typesafety de bout en bout, codebases agent-first, tests e2e, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM  |
+| **Visualisation** | Design d'information pour données dynamiques, complexes et géographiques, D3, Mapbox GL, DeckGL, Three.js, WebGL |
+| **Coaching**      | Formations, ateliers, revues de code, alignement entre ingénierie et métier                                      |
 
 ## Stack actuelle
 
 |                       |                                                                                          |
 | --------------------- | ---------------------------------------------------------------------------------------- |
+| **Agentic & IA**      | AI SDKs, OpenRouter, Claude Code, Cursor, Agent Skills, MCP, agents sur mesure, SGLang   |
 | **Langages**          | TypeScript, HTML, CSS, SQL, SVG, WebGL / GLSL                                            |
 | **Frameworks**        | Next.js, React, Tailwind, shadcn/ui, Playwright, XState, D3, Mapbox GL, DeckGL, Three.js |
 | **Runtime & données** | Bun, Node.js, PostgreSQL, Drizzle ORM, GraphQL, bases de données vectorielles            |
 | **Pratiques**         | UX, performance, accessibilité, SEO, eCommerce                                           |
 | **Outils**            | VS Code, Cursor, Git, Docker, Figma                                                      |
-| **Outils d'IA**       | Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang                      |
 
 ## Projets
 
@@ -48,7 +48,7 @@ Catalogue de composants 5G avec gestion du cycle de vie, autorisations fines et 
 
 _Rôle :_ Audit d'architecture, conception et réalisation de la refonte ; conseil auprès de trois développeurs, trois designers et deux responsables côté produit sur l'architecture, la livraison et la coordination.
 
-_Approche :_ Typage de bout en bout, moins de complexité, itérations rapides. La base de code est organisée pour que de nouvelles personnes et des agents de code s'y retrouvent vite.
+_Approche :_ Typage de bout en bout, moins de complexité, itérations rapides. La base de code est organisée pour que des agents de code puissent y contribuer sans gros effort.
 
 _Stack :_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
@@ -80,7 +80,7 @@ _Stack :_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwi
 
 [estino.de](https://estino.de)
 
-### Barkhausen Institut — 2024–2025
+### Barkhausen Institut — 2024–2026
 
 Portail de déplacements professionnels d'un institut de recherche.
 

@@ -9,7 +9,7 @@
         "De l’idée à la mise en ligne.",
         "<em>Curieux</em> depuis 2004."
       ],
-      "lede": "Un seul interlocuteur pour la conception, l’UX et l’architecture. Pour passer de la stratégie au logiciel.",
+      "lede": "Un seul interlocuteur pour l’architecture, l’UX et l’IA. Pour passer de la stratégie au logiciel.",
       "facts": {
         "base": {
           "label": "Base",
@@ -51,7 +51,7 @@
       },
       "photoCaption": "Photo · non générée",
       "photoAlt": "Portrait de Manuel Dugué",
-      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je refonds un catalogue de composants 5G et je conseille l’équipe."
+      "fallback": "Depuis 2004, je développe des logiciels avec lesquels on aime travailler.\n\nChez Estino, je rends lisibles les signaux des véhicules utilitaires. Au Fraunhofer HHI, je veille à une architecture dans laquelle des agents de code peuvent aussi travailler."
     },
     "docs": {
       "label": "Documents",
@@ -65,12 +65,12 @@
         "desc": "Plus de vingt ans sur une page.",
         "cta": "Ouvrir",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Des produits logiciels depuis 2004 : conception, UX, architecture et coaching."
+        "sheetSubtitle": "Des produits logiciels depuis 2004 : architecture, UX, IA et coaching."
       },
       "profile": {
         "num": "02",
         "title": "Profil de compétences",
-        "desc": "Ce que je développe, comment je travaille et avec quoi.",
+        "desc": "Ce que je développe, comment je travaille et où les agents interviennent.",
         "cta": "Ouvrir",
         "sheetTitle": "Profil de compétences",
         "sheetSubtitle": "Compétences, stack et tous les projets en détail."
@@ -213,7 +213,7 @@
         "hhi": {
           "kind": "Architecture & refonte",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Audit d’architecture et refonte d’un catalogue qui gère les composants 5G sur tout leur cycle de vie. Moins de complexité, typé de bout en bout, rapide à modifier.",
+          "desc": "Audit d’architecture et refonte d’un catalogue qui gère les composants 5G sur tout leur cycle de vie. Typé de bout en bout, et pensé pour que des agents de code puissent y contribuer.",
           "meta": "Depuis 2025 · 8 personnes conseillées"
         },
         "estino": {

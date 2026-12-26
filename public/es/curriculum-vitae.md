@@ -7,17 +7,17 @@ updated: 2026-12-26
 
 ## Perfil
 
-Desde 2004 desarrollo productos de software, siempre a partir de las personas que trabajan con ellos. Mi especialidad es la web: concepto, UX, arquitectura y desarrollo, del primer boceto a la aplicación entregada.
+Desde 2004 desarrollo productos de software, siempre a partir de las personas que trabajan con ellos: del primer boceto a la aplicación entregada, pasando por la UX, la arquitectura de la información y la arquitectura de software.
 
-Asesoro a equipos en arquitecturas robustas y control de calidad automatizado. La técnica depende de la tarea. La IA es una herramienta entre varias, tanto en el desarrollo como en el producto. Donde más disfruto es cuando un concepto se convierte en producto.
+Integro funciones LLM y agentes a medida en productos. Asesoro a equipos en arquitecturas robustas, control de calidad automatizado y desarrollo asistido por IA. Donde más disfruto es cuando un concepto se convierte en producto.
 
 ## Colaboraciones destacadas
 
-- **Fraunhofer Heinrich-Hertz-Institut, desde 2025.** Catálogo de componentes 5G con gestión del ciclo de vida y autorización detallada. Auditoría de arquitectura, diseño y desarrollo de la nueva versión. Asesoramiento a tres desarrolladores, tres diseñadores y dos responsables de producto: arquitectura, entrega y coordinación.
+- **Fraunhofer Heinrich-Hertz-Institut, desde 2025.** Catálogo de componentes 5G con gestión del ciclo de vida y autorización detallada, preparado para que colaboren agentes de código. Asesoramiento a tres desarrolladores, tres diseñadores y dos responsables de producto: arquitectura, entrega y coordinación.
 - **Árboles genealógicos, desde 2020.** Plataforma genealógica para cuatro grandes familias alemanas, realizada con cuidado y discreción.
 - **Urahn, producto propio, desde 2026.** Conservar la historia de una familia sin dejarla en manos de terceros: una aplicación para macOS, Windows y el navegador, nacida del trabajo con árboles genealógicos para clientes. Sin cuenta, sin nube, con una fuente para cada dato. En beta pública desde diciembre de 2026. [urahn.app](https://urahn.app/en/)
 - **Estino GmbH, desde 2018.** Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Ciclos cortos y contacto directo con los clientes.
-- **Barkhausen Institut, 2024–2025.** Arquitectura robusta y control de calidad automatizado para el portal interno de un instituto de investigación.
+- **Barkhausen Institut, 2024–2026.** Arquitectura robusta y control de calidad automatizado para el portal interno de un instituto de investigación.
 - **weg.de (ahora grupo lastminute.com), 2016–2020.** Relanzamiento del portal de reservas, componentes centrales, coaching de diez desarrolladores y dos diseñadores. Menos errores, menos rebote y churn, iteraciones más rápidas. Parte de la base para la compra por lastminute.com.
 
 ## Formación
@@ -29,11 +29,11 @@ Asesoro a equipos en arquitecturas robustas y control de calidad automatizado. L
 
 ## Competencias
 
-- **Arquitectura.** Typesafety de extremo a extremo, pruebas e2e, CI/CD. TypeScript, Next.js, React, Tailwind, Drizzle ORM.
+- **Agentic & IA.** Agentes a medida, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang.
+- **Arquitectura.** Typesafety de extremo a extremo, bases de código agent-first, pruebas e2e, CI/CD. TypeScript, Next.js, React, Tailwind, Drizzle ORM.
 - **Visualización.** Diseño de información para datos dinámicos, complejos y geográficos, D3, Mapbox GL, DeckGL, Three.js, WebGL.
 - **Runtime y datos.** Bun, Node.js, PostgreSQL, GraphQL, bases de datos vectoriales.
 - **Coaching.** Talleres, revisiones de código, alineación entre ingeniería y negocio.
-- **La IA como herramienta.** En el desarrollo y, donde ayuda a los usuarios, en el producto: Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang.
 
 ## Idiomas
 

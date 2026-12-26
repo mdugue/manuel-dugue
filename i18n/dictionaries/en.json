@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
       "title": ["From first idea to live.", "<em>Curious</em> since 2004."],
-      "lede": "Concept, UX and architecture from one person. Turning strategy into software.",
+      "lede": "One person for architecture, UX and AI. Turning strategy into software.",
       "facts": {
         "base": {
           "label": "Base",
@@ -48,7 +48,7 @@
       },
       "photoCaption": "Photo · not generated",
       "photoAlt": "Portrait of Manuel Dugué",
-      "fallback": "Since 2004 I've been developing software that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I'm rebuilding a catalogue for 5G components and advising the team."
+      "fallback": "Since 2004 I've been developing software that people enjoy working with.\n\nAt Estino I make signals from commercial vehicles readable. At Fraunhofer HHI I look after an architecture that coding agents can work in too."
     },
     "docs": {
       "label": "Documents",
@@ -62,12 +62,12 @@
         "desc": "Twenty-plus years on one page.",
         "cta": "Open",
         "sheetTitle": "Curriculum Vitae",
-        "sheetSubtitle": "Software products since 2004: concept, UX, architecture and coaching."
+        "sheetSubtitle": "Software products since 2004: architecture, UX, AI and coaching."
       },
       "profile": {
         "num": "02",
         "title": "Skill Profile",
-        "desc": "What I develop, how I work and what I work with.",
+        "desc": "What I develop, how I work and where the agents come in.",
         "cta": "Open",
         "sheetTitle": "Skill Profile",
         "sheetSubtitle": "Skills, stack and every project in detail."
@@ -210,7 +210,7 @@
         "hhi": {
           "kind": "Architecture & rebuild",
           "client": "Fraunhofer Heinrich Hertz Institute",
-          "desc": "Architecture audit and rebuild of a catalogue that manages 5G components across their whole life cycle. Less complexity, type-safe throughout, quick to change.",
+          "desc": "Architecture audit and rebuild of a catalogue that manages 5G components across their whole life cycle. Type-safe throughout, and set up so coding agents can contribute.",
           "meta": "Since 2025 · advised 8 people"
         },
         "estino": {

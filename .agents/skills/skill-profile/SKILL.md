@@ -25,8 +25,8 @@ Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `a
 1. `# Skill Profile` (or locale-equivalent H1)
 2. **Opener** — two short first-person paragraphs directly under the H1, no heading. Names the year "since 2004".
 3. **Profile table** — Title, Born, Nationality, Languages, Personal interests.
-4. **What I do table** — 5 rows, AI last: Build / Architect / Visualise / Coach / AI as a tool (localised).
-5. **Stack today table** — 6 rows, AI last: Languages / Frameworks / Runtime & data / Practices / Tools / AI tools.
+4. **What I do table** — 5 rows, agentic first: Agentic & AI / Build / Architect / Visualise / Coach (localised).
+5. **Stack today table** — 6 rows, agentic first: Agentic & AI / Languages / Frameworks / Runtime & data / Practices / Tools.
 6. **Projects** — H2. Recent projects get full H3 entries; everything 2008–2014 lives in the "Earlier work" subsection.
 7. **Education** — H2. Diploma, Research project, Minor, Internship, Abitur.
 8. **Awards** — H2. Each award is its own H3 with year in the heading.
@@ -40,7 +40,7 @@ Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `a
 - Closed engagements come next, ordered by the **most recent year of activity descending**.
 - Within the same year, preserve the existing relative order unless there's a reason to change.
 
-When adding a project, walk the list and decide exactly where it slots before editing. If adding a 2024 closed project, it goes after the last ongoing entry (currently Estino, since 2018) and after Barkhausen Institut (closed 2025).
+When adding a project, walk the list and decide exactly where it slots before editing. If adding a 2024 closed project, it goes after the last ongoing entry (currently Estino, since 2018) and after Barkhausen Institut (closed mid-2026).
 
 ## Project entry template
 
@@ -97,13 +97,13 @@ When translating:
 
 - **Rewrite, don't transliterate.** Each locale gets a version that sounds native.
 - **Keep tech names in English** (Next.js, Drizzle ORM, PostgreSQL, Playwright, Vercel AI SDK, Claude Code, Cursor, MCP, Agent Skills, SGLang, OpenRouter).
-- **AI rows**: "AI as a tool" / "AI tools" becomes `KI als Werkzeug` / `KI-Werkzeuge` (DE), `L'IA comme outil` / `Outils d'IA` (FR), `La IA como herramienta` / `Herramientas de IA` (ES).
+- **"Agentic & AI" is partially translated**: `Agentic & KI` (DE), `Agentic & IA` (FR), `Agentic & IA` (ES). We kept "Agentic" in English because no established German/French/Spanish term exists yet.
 - **"since 2008"** becomes `seit 2008` / `depuis 2008` / `desde 2008`.
 - **Cities with exonyms**: Munich is OK, but the company's registered address wins for proper nouns. We use `Duisburg` in all four locales (not `Duisbourg`), `Dresden` / `Dresde`, `München` / `Munich` / `Múnich`, `Hamburg` / `Hambourg` / `Hamburgo` by locale.
 
 ## Opener
 
-Two short first-person paragraphs, the same in the CV: what he does and since when (2004), then coaching and how he likes to work. Keep it independent of any technology: AI is one tool among several and gets one short sentence, without product names. Edit the existing text in all four locales rather than starting from a template. No "Deep in X; broad across Y".
+Two short first-person paragraphs, the same in the CV: what he does and since when (2004), then LLM features and agents, coaching and how he likes to work. Name no platform or product here: the web is his medium, not his subject. Edit the existing text in all four locales rather than starting from a template. No "Deep in X; broad across Y".
 
 ## Tone: concise, professional, specific
 
@@ -124,7 +124,7 @@ Readers don't know the clients, projects or tools. Every name needs its context 
 | Finished work | A closed range of years, past tense where there is a verb. Never "since". |
 | Old work | As an early example of something he still does ("even then, the task was …"), and say that the technology is of its time. |
 | His own products | The need first, then where the idea came from (client work), then the platform. Not "my family-tree program". |
-| Technology and AI | The task first, tools in the `*Stack:*` line. |
+| Technology | The task first, tools in the `*Stack:*` line. The web is a means, so don't lead with it. AI and agents are part of his expertise and stay prominent. |
 | Trials and previews | Say so ("so far only trialled internally"). Agents at Estino are in this state as of December 2026. |
 | Private interests | In their own section or after a bridge such as "outside work". |
 
@@ -169,7 +169,7 @@ The self-portrait prompt (`i18n/self-presentation-prompt.ts`) follows the same r
 2. If the project appeared in the opener as an example, update the opener too.
 
 **Update the Stack today table:**
-1. Match the order Languages → Frameworks → Runtime & data → Practices → Tools → AI tools.
+1. Match the order Agentic & AI → Languages → Frameworks → Runtime & data → Practices → Tools.
 2. When a tech graduates from "new and interesting" to "everyday", consider whether it still earns a Stack-today row or whether it should only live on project entries.
 3. Mirror additions/removals in all four locales.
 

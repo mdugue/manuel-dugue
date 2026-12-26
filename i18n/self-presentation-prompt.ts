@@ -83,27 +83,27 @@ function sideProjects(lang: Locale): string {
 const themeFocus = [
   "Preserving family histories. Since 2020 he has made digital family trees for four large German families (families, not dynasties), where patchwork families, changed names and relatives in more than one branch have to be shown with care. Before that: a digital family and company history covering 350 years for Franz Haniel & Cie. (2018, 2020), and a large genealogy product at T-Systems (2009 to 2012 and 2014). Out of this work came a product of his own, Urahn: people record their family's history on their own computer and every fact has a source. It has been in public beta since December 2026.",
   "Making complicated things simple to use. Today: dashboards for Estino that show what is happening inside commercial vehicles (since 2018). Early examples of the same concern: for Saxoprint, an interactive print preview that brings six hundred very different products, from folding tents to books and packaging, into one consistent way of working (2016). For Exelonix, Android tablets for older people, simple to use and maintained remotely by their relatives (2013 to 2014).",
-  "Software for research institutes, where he develops and also advises or teaches. At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025). Before that, at Barkhausen Institut, a portal for business travel, with advising, training and new features (2024 to 2025, finished).",
+  "Software for research institutes, where he develops and also advises or teaches. At Fraunhofer HHI, a catalogue for 5G components, where he reviewed the architecture, designed the rewrite, works on it and advises the team (since 2025). Alongside it until mid-2026, at Barkhausen Institut, a portal for business travel, with advising, training and new features (started in 2024, finished).",
   "Exhibitions and history. A digital exhibition about political education in Saxony for JoDDiD (2022 to 2023). The digital family history of Franz Haniel & Cie. (2018, 2020). As an early example, virtual books for the museum terminals of the Military History Museum in Dresden (2011 to 2013). All of these are finished.",
 ];
 
 const collaborationFocus = [
   "He talks directly to the people who use or commission a product, and he would rather show an early prototype than describe a concept at length.",
   "He teaches in almost every project, so that the team can carry on without him. The documents list training, workshops or advising in most engagements.",
-  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI, as it was before at Barkhausen Institut.",
+  "He prefers fewer parts to clever ones. Where it shows: reducing complexity is part of his approach at Fraunhofer HHI, as it was at Barkhausen Institut until mid-2026.",
   "The moment he likes in a project: things come together, the foundations are in place and the project picks up speed, or a group of individuals turns into a team. The documents don't describe this moment in a particular project, so name no client or engagement and don't invent a scene. A very short text is fine here.",
 ];
 
 const stanceFocus = [
-  "He used to see tests as something added at the end. Now automated tests are what make fast change possible. Where it shows: the automated quality assurance he worked on in a research institute's travel portal (Barkhausen Institut, 2024 to 2025, finished).",
-  "He used to want to write every detail himself. Now he more often writes the rules that coding agents work by. Where it shows: at Fraunhofer HHI he sets up the codebase so that new people and coding agents quickly find their way around. The change is in how he works, so tell it as that. The tool is secondary.",
+  "He used to see tests as something added at the end. Now automated tests are what make fast change possible. Where it shows: the automated quality assurance he worked on in a research institute's travel portal (Barkhausen Institut, 2024 to mid-2026, finished).",
+  "He used to want to write every detail himself. Now he more often writes the rules that coding agents work by. Where it shows: at Fraunhofer HHI the codebase is laid out so that coding agents can contribute, and he coaches teams on AI-assisted development (<skill-profile>).",
   "He used to think good software would win people over on its own. Now he knows that coordinating with everyone involved is at least as much work as the code. Where it shows: at Fraunhofer HHI he also advises the team on how to coordinate with everyone involved.",
 ];
 
 // Always a question from his work first. Private interests may only follow it,
 // and as such.
 const curiosityFocus = [
-  "Where the limits of agents in products lie, and how people actually want to use them. Start from what people want to get done, and treat agents as one possible means. In his own coding he now more often writes the rules that coding agents work by (<notes>). At Estino, agents are only being trialled internally as a preview: leave that out, or call it exactly that.",
+  "Where the limits of agents in products lie, and how people actually want to use them. He integrates LLM features and custom agents into products (<skill-profile>), and in his own coding he now more often writes the rules that coding agents work by (<notes>). At Estino, agents are only being trialled internally as a preview: leave that out, or call it exactly that.",
   "What can be made out of open geodata. Visualising complex and geographic data is one of his professional skills. He tries things out in projects of his own: a digital model of Dresden that is meant to look beautiful without being photorealistic, and Bergauf, which shows which passes are rideable and when. He rides a road bike himself; that belongs in one short remark at most.",
   "How people can record something as personal as their family's history without handing it over to a platform. He knows the subject from making family trees for clients since 2020. Urahn, a product of his own in public beta, is his attempt at an answer: the data stays on the user's computer, without an account, and every fact has a source.",
 ];
@@ -177,7 +177,7 @@ The reader knows nothing about Manuel's clients, projects or tools. Before a nam
 - Clients and projects: say what the task was and for whom, then the name. Use a name only where it proves the point.
 - Finished work: past tense. If it ended more than about five years ago, introduce it as an early example of something he still cares about ("as early as 2016", "even back then"), with the year once, and lead back to what he does today. Never present old work as if it were current.
 - Products of his own: start with the need they answer and where the idea came from, then call them his own product or project. Say "beta" if it is one. Avoid labels like "my genealogy program".
-- Technology and AI: a means to an end. Name the task first, and the tool only if the point is lost without it. Never let AI or agents open the text or carry it, unless the subject above is about them. Something that is only being tried out is called that.
+- Technology: a means to an end. Name the task first, and the tool only if the point is lost without it. The web is the medium he works in, not his subject. AI and agents are part of his expertise: say what they do for the people who use them or for the team. Something that is only being tried out is called that.
 - Private interests: a short bridge such as "outside work" or "in my own time", and only if they connect to the subject.
 - Studies and film: say what they still contribute to his work.
 

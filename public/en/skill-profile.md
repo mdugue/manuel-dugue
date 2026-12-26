@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Skill Profile
 
-Since 2004 I've been developing software products, always starting from the people who work with them. My focus is the web: concept, UX, architecture and implementation, from the first sketch to the shipped app.
+Since 2004 I've been developing software products, always starting from the people who work with them: from the first sketch through UX, information architecture and software architecture to the shipped app.
 
-I coach teams on robust architecture and automated quality assurance. The technology follows from the task. AI is one tool among several, in development as well as in the product. I'm happiest where a concept becomes a product.
+I integrate LLM features and custom agents into products. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
 
 ## Profile
 
@@ -21,24 +21,24 @@ I coach teams on robust architecture and automated quality assurance. The techno
 
 ## What I do
 
-|                  |                                                                                                     |
-| ---------------- | --------------------------------------------------------------------------------------------------- |
-| **Build**        | User-facing web products end-to-end — from first sketch to shipped, observable software             |
-| **Architect**    | End-to-end type safety, e2e testing, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM              |
-| **Visualise**    | Information design for dynamic, complex and geographic data, D3, Mapbox GL, DeckGL, Three.js, WebGL |
-| **Coach**        | Training, workshops, code reviews, stakeholder alignment across engineering and business            |
-| **AI as a tool** | In development and, where it helps users, in the product: LLM features, agents, coaching teams      |
+|                  |                                                                                                               |
+| ---------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Agentic & AI** | Custom agents, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                            |
+| **Build**        | User-facing products end-to-end — from first sketch to shipped, observable software                           |
+| **Architect**    | End-to-end type safety, agent-first codebases, e2e testing, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
+| **Visualise**    | Information design for dynamic, complex and geographic data, D3, Mapbox GL, DeckGL, Three.js, WebGL           |
+| **Coach**        | Training, workshops, code reviews, stakeholder alignment across engineering and business                      |
 
 ## Stack today
 
 |                    |                                                                                          |
 | ------------------ | ---------------------------------------------------------------------------------------- |
+| **Agentic & AI**   | AI SDKs, OpenRouter, Claude Code, Cursor, Agent Skills, MCP, custom agents, SGLang       |
 | **Languages**      | TypeScript, HTML, CSS, SQL, SVG, WebGL / GLSL                                            |
 | **Frameworks**     | Next.js, React, Tailwind, shadcn/ui, Playwright, XState, D3, Mapbox GL, DeckGL, Three.js |
 | **Runtime & data** | Bun, Node.js, PostgreSQL, Drizzle ORM, GraphQL, vector databases                         |
 | **Practices**      | UX, performance, accessibility, SEO, eCommerce                                           |
 | **Tools**          | VS Code, Cursor, Git, Docker, Figma                                                      |
-| **AI tools**       | Claude Code, Cursor, Agent Skills, MCP, AI SDKs, OpenRouter, SGLang                      |
 
 ## Projects
 
@@ -48,7 +48,7 @@ Catalogue for 5G components with lifecycle management, fine-grained authorisatio
 
 _Role:_ Architecture audit, design and implementation of the rewrite; advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
 
-_Approach:_ End-to-end type safety, less complexity, fast iteration. The codebase is laid out so that new people and coding agents quickly find their way around.
+_Approach:_ End-to-end type safety, less complexity, fast iteration. The codebase is laid out so that coding agents can contribute with little effort.
 
 _Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
@@ -80,7 +80,7 @@ _Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind
 
 [estino.de](https://estino.de)
 
-### Barkhausen Institut — 2024–2025
+### Barkhausen Institut — 2024–2026
 
 Business-travel portal for a research institute.
 

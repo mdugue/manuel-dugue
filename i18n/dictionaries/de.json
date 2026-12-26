@@ -6,7 +6,7 @@
     "hero": {
       "eyebrow": "Product Engineer · Dresden",
       "title": ["Von der Idee bis live.", "<em>Neugierig</em> seit 2004."],
-      "lede": "Konzept, UX und Architektur aus einer Hand. Damit aus Strategie Software wird.",
+      "lede": "Architektur, UX und KI aus einer Hand. Damit aus Strategie Software wird.",
       "facts": {
         "base": {
           "label": "Basis",
@@ -48,7 +48,7 @@
       },
       "photoCaption": "Foto · nicht generiert",
       "photoAlt": "Porträt von Manuel Dugué",
-      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI baue ich einen Katalog für 5G-Komponenten neu und berate das Team."
+      "fallback": "Seit 2004 entwickle ich Software, mit der Menschen gern arbeiten.\n\nBei Estino mache ich Signale aus Nutzfahrzeugen lesbar. Beim Fraunhofer HHI sorge ich für eine Architektur, in der auch Coding-Agenten arbeiten können."
     },
     "docs": {
       "label": "Dokumente",
@@ -62,12 +62,12 @@
         "desc": "Über zwanzig Jahre auf einer Seite.",
         "cta": "Öffnen",
         "sheetTitle": "Lebenslauf",
-        "sheetSubtitle": "Software-Produkte seit 2004: Konzept, UX, Architektur und Coaching."
+        "sheetSubtitle": "Software-Produkte seit 2004: Architektur, UX, KI und Coaching."
       },
       "profile": {
         "num": "02",
         "title": "Kompetenzprofil",
-        "desc": "Was ich entwickle, wie ich arbeite und womit.",
+        "desc": "Was ich entwickle, wie ich arbeite und wo Agenten mitarbeiten.",
         "cta": "Öffnen",
         "sheetTitle": "Kompetenzprofil",
         "sheetSubtitle": "Kompetenzen, Stack und alle Projekte im Detail."
@@ -210,7 +210,7 @@
         "hhi": {
           "kind": "Architektur & Neubau",
           "client": "Fraunhofer Heinrich-Hertz-Institut",
-          "desc": "Architektur-Audit und Neubau eines Katalogs, der 5G-Komponenten über ihren ganzen Lebenszyklus verwaltet. Weniger Komplexität, durchgängig typsicher, schnell zu ändern.",
+          "desc": "Architektur-Audit und Neubau eines Katalogs, der 5G-Komponenten über ihren ganzen Lebenszyklus verwaltet. Durchgängig typsicher und so angelegt, dass Coding-Agenten mitarbeiten können.",
           "meta": "Seit 2025 · 8 Personen beraten"
         },
         "estino": {

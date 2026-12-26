@@ -5,9 +5,9 @@ updated: 2026-12-26
 
 # Kompetenzprofil
 
-Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten. Mein Schwerpunkt ist das Web: Konzept, UX, Architektur und Umsetzung, von der ersten Skizze bis zur ausgelieferten App.
+Seit 2004 entwickle ich Software-Produkte, immer von den Menschen her gedacht, die damit arbeiten: von der ersten Skizze über UX, Informationsarchitektur und Software-Architektur bis zur ausgelieferten App.
 
-Teams coache ich zu robusten Architekturen und automatisierter Qualitätssicherung. Die Technik richtet sich nach der Aufgabe. KI ist dabei ein Werkzeug unter mehreren, in der Entwicklung wie im Produkt. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
+Ich integriere LLM-Features und eigene Agenten in Produkte. Teams coache ich zu robusten Architekturen, automatisierter Qualitätssicherung und KI-gestützter Entwicklung. Am liebsten arbeite ich dort, wo aus einem Konzept ein Produkt wird.
 
 ## Profil
 
@@ -21,24 +21,24 @@ Teams coache ich zu robusten Architekturen und automatisierter Qualitätssicheru
 
 ## Was ich mache
 
-|                     |                                                                                                         |
-| ------------------- | ------------------------------------------------------------------------------------------------------- |
-| **Entwicklung**     | Nutzerzentrierte Web-Produkte von der ersten Skizze bis zur ausgelieferten, beobachtbaren App           |
-| **Architektur**     | End-to-End-Typsicherheit, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM           |
-| **Visualisierung**  | Informationsdesign für dynamische, komplexe und geografische Daten, D3, Mapbox, DeckGL, Three.js, WebGL |
-| **Coaching**        | Schulungen, Workshops, Code Reviews, Stakeholder-Abstimmung zwischen Engineering und Business           |
-| **KI als Werkzeug** | In der Entwicklung und, wo es den Nutzern hilft, im Produkt: LLM-Features, Agenten, Coaching von Teams  |
+|                    |                                                                                                                       |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| **Agentic & KI**   | Eigene Agenten, MCP, Agent Skills, AI-SDKs, Claude Code, Cursor, OpenRouter, SGLang                                   |
+| **Entwicklung**    | Nutzerzentrierte Produkte von der ersten Skizze bis zur ausgelieferten, beobachtbaren App                             |
+| **Architektur**    | End-to-End-Typsicherheit, agent-first-Codestacks, End-to-End-Tests, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
+| **Visualisierung** | Informationsdesign für dynamische, komplexe und geografische Daten, D3, Mapbox, DeckGL, Three.js, WebGL               |
+| **Coaching**       | Schulungen, Workshops, Code Reviews, Stakeholder-Abstimmung zwischen Engineering und Business                         |
 
 ## Aktueller Stack
 
 |                     |                                                                                          |
 | ------------------- | ---------------------------------------------------------------------------------------- |
+| **Agentic & KI**    | AI-SDKs, OpenRouter, Claude Code, Cursor, Agent Skills, MCP, eigene Agenten, SGLang      |
 | **Sprachen**        | TypeScript, HTML, CSS, SQL, SVG, WebGL / GLSL                                            |
 | **Frameworks**      | Next.js, React, Tailwind, shadcn/ui, Playwright, XState, D3, Mapbox GL, DeckGL, Three.js |
 | **Runtime & Daten** | Bun, Node.js, PostgreSQL, Drizzle ORM, GraphQL, Vektordatenbanken                        |
 | **Schwerpunkte**    | UX, Performance, Barrierefreiheit, SEO, eCommerce                                        |
 | **Tools**           | VS Code, Cursor, Git, Docker, Figma                                                      |
-| **KI-Werkzeuge**    | Claude Code, Cursor, Agent Skills, MCP, AI-SDKs, OpenRouter, SGLang                      |
 
 ## Projekte
 
@@ -48,7 +48,7 @@ Katalog für 5G-Komponenten mit Lebenszyklus-Management, feingranularer Autorisi
 
 _Rolle:_ Architektur-Audit, Entwurf und Umsetzung des Rewrites; Beratung von drei Entwicklern, drei Designern und zwei Führungskräften zu Architektur, Delivery und Abstimmung.
 
-_Ansatz:_ Durchgängige Typsicherheit, weniger Komplexität, schnelle Iteration. Die Codebasis ist so angelegt, dass sich neue Leute und Coding-Agenten schnell zurechtfinden.
+_Ansatz:_ Durchgängige Typsicherheit, weniger Komplexität, schnelle Iteration. Die Codebasis ist so angelegt, dass Coding-Agenten ohne großen Aufwand mitarbeiten können.
 
 _Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
 
@@ -80,7 +80,7 @@ _Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind
 
 [estino.de](https://estino.de)
 
-### Barkhausen Institut — 2024–2025
+### Barkhausen Institut — 2024–2026
 
 Dienstreise-Portal eines Forschungsinstituts.
 
