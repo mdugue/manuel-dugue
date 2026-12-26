@@ -13,15 +13,15 @@
     "typecheck": "bun check"
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.200",
+    "@ai-sdk/react": "^4.0.213",
     "@formatjs/intl-localematcher": "^0.10.4",
     "@react-pdf/renderer": "^4.9.2",
-    "@ui-sdk/core": "0.1.0-beta.24",
-    "@ui-sdk/react": "0.1.0-beta.24",
-    "@vercel/functions": "^4.0.0",
-    "ai": "^7.1.4",
+    "@ui-sdk/core": "0.1.0-beta.26",
+    "@ui-sdk/react": "0.1.0-beta.26",
+    "@vercel/functions": "^4.0.7",
+    "ai": "^7.1.17",
     "negotiator": "^1.1.0",
-    "next": "16.5.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
@@ -35,16 +35,16 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/negotiator": "^0.6.5",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "schema-dts": "^2.1.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "ultracite": "^8.3.2"
+    "typescript": "^7.1.2",
+    "ultracite": "^8.4.0"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }

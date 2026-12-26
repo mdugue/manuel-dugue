@@ -1,7 +1,7 @@
 import { createTextStreamResponse, Output, streamText, toTextStream } from "ai";
 
 import { readMarkdownSource } from "@/app/components/markdown-source";
-import { isAiModelId } from "@/i18n/ai-models";
+import { aiModelSettings, isAiModelId } from "@/i18n/ai-models";
 import { hasLocale } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
 import { buildSocialProofPrompt } from "@/i18n/social-proof-prompt";
@@ -49,6 +49,7 @@ export async function POST(req: Request) {
   const skills = await readMarkdownSource("skill-profile", locale);
 
   const result = streamText({
+    ...aiModelSettings[model],
     instructions: buildSocialProofPrompt(locale),
     model,
     onEnd: async ({ text }) => {
@@ -56,7 +57,6 @@ export async function POST(req: Request) {
     },
     output: Output.object({ schema: socialProofSchema }),
     prompt: `<skill-profile>\n${skills.body}\n</skill-profile>`,
-    temperature: 0.85,
   });
 
   return createTextStreamResponse({

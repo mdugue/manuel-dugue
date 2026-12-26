@@ -11,7 +11,7 @@ Personal site of Manuel Dugué, an independent product engineer in Dresden. It i
 
 ## Development
 
-Requires Bun 1.4.3 (pinned in `packageManager` in `package.json`). Bun installs the dependencies, runs Next.js (`bun --bun`) and type-checks; on Vercel the Functions run on Bun too (`bunVersion` in `vercel.json`).
+Requires Bun (version pinned in `packageManager` in `package.json`). Bun installs the dependencies, runs Next.js (`bun --bun`) and type-checks; on Vercel the Functions run on Bun too (`bunVersion` in `vercel.json`).
 
 ```sh
 bun install
