@@ -7,6 +7,7 @@
   "scripts": {
     "build": "bun --bun next build",
     "dev": "bun --bun next dev",
+    "eval:self-presentation": "bun --conditions=react-server evals/self-presentation/run.ts",
     "fix": "ultracite fix",
     "lint": "ultracite check",
     "start": "bun --bun next start",
@@ -42,6 +43,7 @@
     "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.1.2000",
     "schema-dts": "^2.1.0",
+    "server-only": "^0.0.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
     "ultracite": "^8.4.0"
