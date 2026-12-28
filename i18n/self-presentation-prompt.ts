@@ -104,43 +104,40 @@ export interface SelfPresentationSources {
 
 // What the model looks for in the documents. An angle with several questions
 // moves on to the next one each day.
-const questions: Record<SelfPresentationAngle, readonly string[]> = {
-  collaboration: [
-    "How does he find out what the people who use or commission a product need?",
-    "What does a team have from working with him, also once he has left?",
-    "How does he keep a product and its codebase easy to work on for others?",
-    "When does a project feel right to him?",
-  ],
-  curiosity: [
-    "What does he want to find out about AI agents inside the products he builds for clients, and where is he trying them out?",
-    "What is he learning from this website, where language models write texts from his documents?",
-    "What is he trying out with open geodata and the digital model of Dresden?",
-    "What is he working out with Urahn about personal data and who holds it?",
-  ],
-  path: [
-    "What did he bring with him from studying art and design and from film, and where does it show in his work?",
-  ],
-  stance: [
-    "How has his own part in programming changed with coding agents?",
-    "What does a product need besides good code?",
-    "What makes it possible to keep changing a product quickly, and how has his view of that changed?",
-    "The technology has changed completely since his first projects. What has stayed the same?",
-  ],
-  theme: [
-    "Which subjects that are complicated in themselves has he made easy to use?",
-    "What keeps drawing him to family histories, and what makes them demanding?",
-    "What does he look at first in a project, before any technology?",
-    "How does he tell history and culture digitally so that people stay with it?",
-  ],
-};
+const questions: Record<SelfPresentationAngle, readonly [string, ...string[]]> =
+  {
+    collaboration: [
+      "How does he find out what the people who use or commission a product need?",
+      "What does a team have from working with him, also once he has left?",
+      "How does he keep a product and its codebase easy to work on for others?",
+      "When does a project feel right to him?",
+    ],
+    curiosity: [
+      "What does he want to find out about AI agents inside the products he builds for clients, and where is he trying them out?",
+      "What is he learning from this website, where language models write texts from his documents?",
+      "What is he trying out with open geodata and the digital model of Dresden?",
+      "What is he working out with Urahn about personal data and who holds it?",
+    ],
+    path: [
+      "What did he bring with him from studying art and design and from film, and where does it show in his work?",
+    ],
+    stance: [
+      "How has his own part in programming changed with coding agents?",
+      "What does a product need besides good code?",
+      "What makes it possible to keep changing a product quickly, and how has his view of that changed?",
+      "The technology has changed completely since his first projects. What has stayed the same?",
+    ],
+    theme: [
+      "Which subjects that are complicated in themselves has he made easy to use?",
+      "What keeps drawing him to family histories, and what makes them demanding?",
+      "What does he look at first in a project, before any technology?",
+      "How does he tell history and culture digitally so that people stay with it?",
+    ],
+  };
 
 function pickQuestion(angle: SelfPresentationAngle, focus: number): string {
   const options = questions[angle];
-  const question = options[focus % options.length] ?? options[0];
-  if (!question) {
-    throw new Error(`No self-portrait question for the angle "${angle}"`);
-  }
-  return question;
+  return options[focus % options.length] ?? options[0];
 }
 
 /** Step one: from the documents to a brief. */
