@@ -25,6 +25,7 @@ export function Portfolio({
       <MobileBar labels={dict.nav} lang={lang} />
       <main className="relative mx-auto max-w-345 px-(--pad-x) pl-[calc(var(--pad-x)+60px)] max-lg:pl-(--pad-x)">
         <Hero hero={dict.hero} lang={lang} />
+        <Work lang={lang} work={dict.work} />
         <Suspense
           fallback={
             <SelfPresentationClient
@@ -40,7 +41,6 @@ export function Portfolio({
             self={dict.self}
           />
         </Suspense>
-        <Work lang={lang} work={dict.work} />
         <Documents docs={dict.docs} lang={lang} />
         <Lab lab={dict.lab} />
         {/*         <Suspense

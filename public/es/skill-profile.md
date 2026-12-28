@@ -1,13 +1,13 @@
 ---
 published: 2021-04-20
-updated: 2026-12-05
+updated: 2026-12-26
 ---
 
 # Perfil de competencias
 
-Ingeniero de producto centrado en software orientado al usuario desde 2004. Profundo en web tech; amplio en UX, arquitectura de la información, ingeniería de IA agéntica y coaching.
+Desde 2004 desarrollo productos digitales, siempre a partir de las personas que trabajan con ellos: del primer boceto a la aplicación entregada, pasando por la UX, la arquitectura de la información y la arquitectura técnica.
 
-Integro funcionalidades LLM y agentes a medida en equipos de producto con MCP, Agent Skills y los AI SDKs. Acompañamiento en pilas resilientes de extremo a extremo, calidad automatizada y flujos nativos de IA. Cómodo donde la estrategia conceptual se une a la orquestación práctica.
+Integro funciones LLM y agentes a medida en productos. Asesoro a equipos en arquitecturas robustas, control de calidad automatizado y desarrollo asistido por IA. Donde más disfruto es cuando un concepto se convierte en producto.
 
 ## Perfil
 
@@ -24,7 +24,7 @@ Integro funcionalidades LLM y agentes a medida en equipos de producto con MCP, A
 |                   |                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **Agentic & IA**  | Agentes a medida, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                                      |
-| **Desarrollo**    | Productos web orientados al usuario, del primer boceto al software entregado y observable                                  |
+| **Desarrollo**    | Productos orientados al usuario, del primer boceto al software entregado y observable                                      |
 | **Arquitectura**  | Typesafety de extremo a extremo, bases de código agent-first, tests e2e, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
 | **Visualización** | Diseño de información para datos dinámicos, complejos y geográficos, D3, Mapbox GL, DeckGL, Three.js, WebGL                |
 | **Coaching**      | Formaciones, talleres, revisiones de código, alineación entre ingeniería y negocio                                         |
@@ -42,9 +42,27 @@ Integro funcionalidades LLM y agentes a medida en equipos de producto con MCP, A
 
 ## Proyectos
 
-### Urahn — desde 2026
+### Fraunhofer Heinrich-Hertz-Institut — desde 2025
 
-Mi propio programa de genealogía para macOS, Windows y el navegador, como app de escritorio con Tauri. En marcha desde noviembre de 2026, en beta pública desde diciembre. Los datos se quedan en el ordenador de quien lo usa: sin cuenta, sin nube, una fuente detrás de cada dato. Tras años con los árboles de otros, por fin la herramienta que siempre quise tener.
+Catálogo de componentes 5G con gestión del ciclo de vida, autorización detallada y varias vistas de cada componente. Los componentes 5G tienen vida propia, y el catálogo los acompaña en ella.
+
+_Rol:_ Auditoría de arquitectura, diseño y desarrollo de la nueva versión; asesoramiento a tres desarrolladores, tres diseñadores y dos responsables de producto en arquitectura, entrega y coordinación.
+
+_Enfoque:_ Tipado de extremo a extremo, menos complejidad, iteración rápida. La base de código está organizada para que los agentes de código puedan colaborar sin mucho esfuerzo.
+
+_Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
+
+### Árboles genealógicos — desde 2020
+
+Árboles genealógicos de cuatro grandes familias alemanas, realizados con cuidado y discreción. Con todo lo que eso implica: familias reconstituidas, nombres cambiados o recuperados, parientes en más de una rama.
+
+_Rol:_ Conceptualización, diseño, arquitectura, desarrollo, integración, formación.
+
+_Stack:_ React, GEDCOM, Figma, Lovable.
+
+### Urahn, producto propio — desde 2026
+
+Conservar la historia de una familia sin dejarla en manos de terceros. Nació del trabajo con los árboles genealógicos para clientes: una aplicación para macOS, Windows y el navegador en la que todos los datos se quedan en el ordenador de quien la usa. Sin cuenta, sin nube, con una fuente para cada dato. En marcha desde noviembre de 2026, en beta pública desde diciembre.
 
 _Rol:_ Idea, concepción, UX, desarrollo, publicación de versiones.
 
@@ -52,39 +70,9 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 y 7.0, PWA, Sentry.
 
 [urahn.app](https://urahn.app/en/)
 
-### Fraunhofer Heinrich-Hertz-Institut — desde 2025
-
-Catálogo de componentes 5G con gestión del ciclo de vida, autorización fina y vistas multifacéticas de las entidades. Los componentes 5G tienen vida propia; el catálogo los acompaña en ella.
-
-_Rol:_ Auditoría de arquitectura, diseño de la reescritura, implementación práctica; asesoramiento a tres ingenieros, tres diseñadores y dos responsables de producto en arquitectura, entrega y alineación de interesados.
-
-_Enfoque:_ Typesafety de extremo a extremo, reducción de complejidad, velocidad de iteración; la base de código está organizada para un acceso agent-first, de modo que agentes de codificación puedan contribuir sin ceremonia.
-
-_Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
-
-### Barkhausen Institut — desde 2024
-
-Portal de gestión de viajes de negocio para un instituto de investigación.
-
-_Rol:_ Consultoría, formación, desarrollo de funcionalidades.
-
-_Enfoque:_ Arquitecturas resilientes, aseguramiento automatizado de la calidad, reducción de complejidad.
-
-_Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
-
-[barkhauseninstitut.org](https://www.barkhauseninstitut.org)
-
-### Árboles genealógicos — desde 2020
-
-Árboles genealógicos de cuatro grandes familias alemanas. Tratamiento cuidadoso y discreto de la complejidad humana y social — constelaciones reconstituidas, nombres modificados o recuperados, parientes que aparecen en más de una rama, y los silencios discretos que guarda toda familia antigua.
-
-_Rol:_ Conceptualización, diseño, arquitectura, desarrollo, integración, formación.
-
-_Stack:_ React, GEDCOM, Figma, Lovable.
-
 ### Estino GmbH — desde 2018
 
-Cuadros de mando B2B para la ingeniería de producto en automoción: visualización de señales, gestión de entidades, diseño de agentes. Señales, máquinas, mapas — hacer legible lo invisible del hardware.
+Cuadros de mando B2B para el desarrollo de vehículos industriales: visualización de señales y gestión de entidades. Muestran lo que ocurre dentro del hardware. Los primeros agentes propios están, por ahora, en versión preliminar interna.
 
 _Rol:_ Conceptualización, UX, formación, desarrollo.
 
@@ -92,9 +80,21 @@ _Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind
 
 [estino.de](https://estino.de)
 
+### Barkhausen Institut — 2024–2026
+
+Portal de viajes de trabajo de un instituto de investigación.
+
+_Rol:_ Consultoría, formación, desarrollo de funcionalidades.
+
+_Enfoque:_ Arquitectura robusta, control de calidad automatizado, menos complejidad.
+
+_Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
+
+[barkhauseninstitut.org](https://www.barkhauseninstitut.org)
+
 ### Fioscope — 2024
 
-Prototipo de cuadro de mando para flujos de cámara en directo desde el interior de hornos en marcha, junto a métricas derivadas de las imágenes como el avance de la fusión. Una mirada al fuego — traducida en cifras con las que el operador puede trabajar.
+Prototipo de cuadro de mando para vídeo en directo desde hornos en marcha, con métricas extraídas de las imágenes, como el avance de la fusión. Una mirada al fuego, traducida en cifras con las que el operador puede trabajar.
 
 _Rol:_ Conceptualización, UX, desarrollo del prototipo.
 
@@ -102,7 +102,7 @@ _Rol:_ Conceptualización, UX, desarrollo del prototipo.
 
 ### Wildstyle Network, Dresde — 2016–2017, 2023
 
-Consultoría e implementación de estrategias de QA y CI para aplicaciones web basadas en microservicios. Procesos y herramientas para medir la calidad del software, estándares definidos y despliegues automatizados en los que los equipos pueden confiar.
+Estrategias de QA y CI para aplicaciones web basadas en microservicios, de la consultoría a la puesta en marcha. Calidad del software medible, estándares claros y despliegues automatizados en los que los equipos pueden confiar.
 
 _Stack:_ Docker, npm, AWS, TypeScript, Drone CI, Jira, Bitbucket, Three.js, WebGL, Next.js.
 
@@ -124,7 +124,7 @@ Consultoría UX para landing pages, testimonios y widgets interactivos. A travé
 
 ### Baselworld — 2021
 
-Frontend Lead para la intranet de Baselworld / Houruniverse (hoy «Watches and Wonders»). Los relojes miden el tiempo; una intranet mide una empresa — ambos dependen de diminutos engranajes que encajan.
+Frontend Lead para la intranet de Baselworld / Houruniverse (hoy «Watches and Wonders»).
 
 _Rol:_ Desarrollo, formación, consultoría.
 
@@ -132,15 +132,15 @@ _Rol:_ Desarrollo, formación, consultoría.
 
 ### Comvel GmbH, Múnich — 2016–2020
 
-Relanzamiento y evolución del portal de reservas Weg.de / lastminute.com. Las vacaciones deberían sentirse como el viaje — también al reservarlas.
+Relanzamiento y evolución del portal de reservas Weg.de / lastminute.com. Las vacaciones deberían empezar al reservarlas.
 
-_Rol:_ Relanzamiento del portal, componentes clave, capacitación de diez desarrolladores y dos diseñadores. Menos bugs, rebote y churn a la baja, iteración más rápida — parte de la base para la adquisición por lastminute.com.
+_Rol:_ Componentes centrales, coaching de diez desarrolladores y dos diseñadores. Menos errores, menos rebote y churn, iteraciones más rápidas. Parte de la base para la compra por lastminute.com.
 
 _Stack:_ Next.js, React, Redux, Webpack, Jest, ES6, CSSNEXT, Node.js.
 
 ### Franz Haniel & Cie. GmbH, Duisburgo — 2018, 2020
 
-Historia familiar digital que abarca 350 años de historia familiar y empresarial.
+350 años de historia familiar y empresarial, contados en digital.
 
 _Rol:_ Concepto UX y pitches, alineación con la dirección de accionistas, tooling, despliegue, QA.
 
@@ -148,13 +148,13 @@ _Stack:_ React, Webpack, Figma, CSS-in-JS, Vercel.
 
 ### Schacht One, Essen — 2018
 
-Formación de personal de TI y gestión de proyectos en desarrollo web moderno. Prototipado, evaluación de viabilidad y aplicación práctica de herramientas modernas.
+Formación de personal de TI y gestión de proyectos en desarrollo web moderno: prototipado, viabilidad y práctica con herramientas actuales.
 
 _Temas:_ React, Node.js, frameworks UI, gestión de formularios, QA.
 
 ### Glashaus Till Garten GmbH, Medingen — 2015–2017
 
-Tienda en línea de cultura de jardín: accesorios, muebles, herramientas de jardín. Trasladar la experiencia de compra de la tienda física al comercio electrónico, ampliar la gama, aumentar la visibilidad.
+Tienda en línea de jardinería: accesorios, muebles, herramientas. La experiencia de compra de la tienda llevada a la red, con más surtido y más visibilidad.
 
 _Rol:_ Concepto, implementación técnica, dirección de diseño, coordinación de equipo (5 personas), estrategia en redes sociales.
 
@@ -164,7 +164,7 @@ _Stack:_ Oxid eSales, Google Ads, HTML5, JavaScript.
 
 ### SAXOPRINT GmbH, Dresde — 2016
 
-Vista previa de impresión interactiva para el portal Saxoprint.de. Seiscientos productos muy diversos — carpas plegables, folletos plegables, libros, embalajes — todos previsualizados con un único modelo de interacción.
+Vista previa de impresión interactiva para el portal Saxoprint.de. Seiscientos productos muy distintos, de la carpa plegable al embalaje, y una sola forma de manejarlos.
 
 _Stack:_ React, Redux, ES6/7, CSSNEXT, Jest, Enzyme, Webpack, Node.js, Three.js, WebGL.
 
@@ -185,6 +185,8 @@ Acompañamiento en la transformación de soportes publicitarios a anuncios HTML5
 _Stack:_ CSS3, Gulp, Node.js, ES6.
 
 ### Trabajos anteriores — 2008–2014
+
+Ya entonces se trataba de hacer comprensibles y fáciles de usar contenidos complejos: historias familiares, libros antiguos, organizaciones enteras. La técnica es la de su época, de Flash a los inicios de HTML5.
 
 - **T-Systems MMS, Dresde — 2009–2012, 2014.** Producto de genealogía: árbol familiar a gran escala, originalmente en Flash, luego portado a HTML5 con impresión en PDF, integración con Jive, soporte móvil, búsqueda y filtrado en tiempo real. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
 - **Exelonix GmbH, Dresde — 2013–2014.** Tabletas Android para personas mayores — facilidad de uso, mantenimiento remoto por familiares, aplicaciones de salud, comunicación, seguridad, entretenimiento. _Java, Android, HTTP._

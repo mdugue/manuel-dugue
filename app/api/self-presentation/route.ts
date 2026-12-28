@@ -16,6 +16,7 @@ import type { AiModelId } from "@/i18n/ai-models";
 import { hasLocale } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
 import {
+  buildSelfPresentationBriefPrompt,
   buildSelfPresentationInstructions,
   buildSelfPresentationPrompt,
   buildSelfPresentationReview,
@@ -30,9 +31,21 @@ import {
 
 export const maxDuration = 60;
 
-// Leaves the streamed answer enough of the function's time when the draft
-// is slow.
-const DRAFT_TIMEOUT_MS = 20_000;
+// Leave the streamed answer enough of the function's time when the steps
+// before it are slow.
+const BRIEF_TIMEOUT_MS = 20_000;
+const DRAFT_TIMEOUT_MS = 15_000;
+
+// Reads the documents and picks what the text is about.
+async function writeBrief(model: AiModelId, prompt: string): Promise<string> {
+  const { text } = await generateText({
+    ...aiModelSettings[model],
+    model,
+    prompt,
+    timeout: BRIEF_TIMEOUT_MS,
+  });
+  return text.trim();
+}
 
 // The draft for models that revise it before streaming. A slow or failed
 // draft is skipped, and the streamed call then writes the text in one pass.
@@ -121,15 +134,27 @@ export async function POST(req: Request) {
     readMarkdownSource("skill-profile", locale),
     readMarkdownSource("notes", locale),
   ]);
-
-  const instructions = buildSelfPresentationInstructions(locale, angle, focus);
-  const messages: ModelMessage[] = [
-    {
-      content: buildSelfPresentationPrompt(locale, angle, {
+  let brief = "";
+  try {
+    brief = await writeBrief(
+      model,
+      buildSelfPresentationBriefPrompt(angle, focus, {
         cv: cv.body,
         notes: notes.body,
         skills: skills.body,
-      }),
+      })
+    );
+  } catch {
+    // Handled below, like an empty brief.
+  }
+  if (!brief) {
+    return new Response("no brief", { status: 502 });
+  }
+
+  const instructions = buildSelfPresentationInstructions(locale, angle);
+  const messages: ModelMessage[] = [
+    {
+      content: buildSelfPresentationPrompt(locale, angle, brief),
       role: "user",
     },
   ];

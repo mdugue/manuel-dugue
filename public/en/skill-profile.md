@@ -1,13 +1,13 @@
 ---
 published: 2021-04-20
-updated: 2026-12-05
+updated: 2026-12-26
 ---
 
 # Skill Profile
 
-Product engineer focused on user-facing software products since 2004. Deep in web tech; broad across UX, information architecture, agentic AI engineering and coaching.
+Since 2004 I've been developing digital products, always starting from the people who work with them: from the first sketch through UX, information architecture and technical architecture to the shipped app.
 
-Weaving LLM features and custom agents into product teams via MCP, Agent Skills and the AI SDKs. Coaching teams on resilient end-to-end tech stacks, automated quality assurance and AI-native workflows. At home where conceptual strategy meets hands-on orchestration.
+I integrate LLM features and custom agents into products. I coach teams on robust architecture, automated quality assurance and AI-assisted development. I'm happiest where a concept becomes a product.
 
 ## Profile
 
@@ -24,7 +24,7 @@ Weaving LLM features and custom agents into product teams via MCP, Agent Skills 
 |                  |                                                                                                               |
 | ---------------- | ------------------------------------------------------------------------------------------------------------- |
 | **Agentic & AI** | Custom agents, MCP, Agent Skills, AI SDKs, Claude Code, Cursor, OpenRouter, SGLang                            |
-| **Build**        | User-facing web products end-to-end — from first sketch to shipped, observable software                       |
+| **Build**        | User-facing products end-to-end — from first sketch to shipped, observable software                           |
 | **Architect**    | End-to-end type safety, agent-first codebases, e2e testing, CI/CD, TypeScript, Next.js, Tailwind, Drizzle ORM |
 | **Visualise**    | Information design for dynamic, complex and geographic data, D3, Mapbox GL, DeckGL, Three.js, WebGL           |
 | **Coach**        | Training, workshops, code reviews, stakeholder alignment across engineering and business                      |
@@ -42,9 +42,27 @@ Weaving LLM features and custom agents into product teams via MCP, Agent Skills 
 
 ## Projects
 
-### Urahn — since 2026
+### Fraunhofer Heinrich-Hertz-Institut — since 2025
 
-My own family-tree program for macOS, Windows and the browser, built as a Tauri desktop app. In the works since November 2026, in public beta since December. The data stays on the user's own computer: no account, no cloud, a source behind every fact. After years spent on other people's family trees, finally the tool I always wanted for the job.
+Catalogue for 5G components with lifecycle management, fine-grained authorisation and several views of each component. 5G components have a life of their own, and the catalogue follows them through it.
+
+_Role:_ Architecture audit, design and implementation of the rewrite; advising three developers, three designers and two product-side leads on architecture, delivery and coordination.
+
+_Approach:_ End-to-end type safety, less complexity, fast iteration. The codebase is laid out so that coding agents can contribute with little effort.
+
+_Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
+
+### Family trees — since 2020
+
+Family trees for four large German families, handled with care and discretion. With everything that comes with them: patchwork constellations, changed and reclaimed names, relatives in more than one branch.
+
+_Role:_ Concept, design, architecture, development, integration, training.
+
+_Stack:_ React, GEDCOM, Figma, Lovable.
+
+### Urahn, my own product — since 2026
+
+Recording a family's history without handing it over to anyone. It grew out of making family trees for clients: an app for macOS, Windows and the browser that keeps all data on the user's own computer. No account, no cloud, a source for every fact. In the works since November 2026, in public beta since December.
 
 _Role:_ Idea, concept, UX, development, releases.
 
@@ -52,39 +70,9 @@ _Stack:_ Tauri, React, SQLite, GEDCOM 5.5.1 and 7.0, PWA, Sentry.
 
 [urahn.app](https://urahn.app/en/)
 
-### Fraunhofer Heinrich-Hertz-Institut — since 2025
-
-Catalogue for 5G components with lifecycle management, fine-grained authorisation and multi-faceted entity views. 5G components have a life of their own; the catalogue follows them through it.
-
-_Role:_ Architecture audit, rewrite design, hands-on implementation; advising three developers, three designers and two product-side leads on architecture, delivery and stakeholder alignment.
-
-_Approach:_ End-to-end type safety, complexity reduction, iteration speed; the codebase is laid out for agent-first access so coding agents can contribute without ceremony.
-
-_Stack:_ Next.js, RSC, Drizzle ORM, PostgreSQL, Bun, Playwright, Claude Code, Cursor, Agent Skills.
-
-### Barkhausen Institut — since 2024
-
-Business-trip management portal for a research institute.
-
-_Role:_ Consulting, training, feature development.
-
-_Approach:_ Resilient architectures, automated quality assurance, complexity reduction.
-
-_Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
-
-[barkhauseninstitut.org](https://www.barkhauseninstitut.org)
-
-### Family trees — since 2020
-
-Family trees for four large German dynasties. Careful, discreet treatment of human and social complexity — patchwork constellations, changed and reclaimed names, relatives who appear in more than one branch, and the quiet edges every old family carries.
-
-_Role:_ Concept, design, architecture, development, integration, training.
-
-_Stack:_ React, GEDCOM, Figma, Lovable.
-
 ### Estino GmbH — since 2018
 
-B2B automotive engineering dashboards: signal visualisation, entity management, agent design. Signals, machines, maps — making the invisible workings of hardware readable.
+B2B dashboards for commercial-vehicle development: signal visualisation and entity management. They show what is happening inside the hardware. First custom agents are so far in internal preview.
 
 _Role:_ Concept, UX, training, development.
 
@@ -92,9 +80,21 @@ _Stack:_ Next.js, D3, Mapbox, DeckGL, GraphQL, Apollo, Playwright, Bun, Tailwind
 
 [estino.de](https://estino.de)
 
+### Barkhausen Institut — 2024–2026
+
+Business-travel portal for a research institute.
+
+_Role:_ Consulting, training, feature development.
+
+_Approach:_ Robust architecture, automated quality assurance, less complexity.
+
+_Stack:_ Nuxt, Vue.js, TypeScript, Sentry, Playwright, Claude Code, Cursor.
+
+[barkhauseninstitut.org](https://www.barkhauseninstitut.org)
+
 ### Fioscope — 2024
 
-Dashboard prototype for live camera streams from inside running furnaces, paired with image-derived metrics like melting progress. A window into the fire — translated into numbers the operator can read.
+Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images, such as melting progress. A window into the fire, translated into numbers the operator can work with.
 
 _Role:_ Concept, UX, prototype development.
 
@@ -102,7 +102,7 @@ _Role:_ Concept, UX, prototype development.
 
 ### Wildstyle Network, Dresden — 2016–2017, 2023
 
-Consulting and implementation of QA and CI strategies for microservice-based web applications. Set up processes and tools for measuring software quality, defined standards and delivered automated deployments teams could trust.
+QA and CI strategies for microservice-based web applications, from consulting to implementation. Measurable software quality, clear standards and automated deployments that teams can rely on.
 
 _Stack:_ Docker, npm, AWS, TypeScript, Drone CI, Jira, Bitbucket, Three.js, WebGL, Next.js.
 
@@ -124,7 +124,7 @@ UX consulting for landing pages, testimonials and interactive widgets. Via Mille
 
 ### Baselworld — 2021
 
-Frontend lead for the intranet of Baselworld / Houruniverse (now "Watches and Wonders"). Watches measure time; an intranet measures a company — both rely on tiny gears meshing.
+Frontend lead for the intranet of Baselworld / Houruniverse (now "Watches and Wonders").
 
 _Role:_ Development, training, consulting.
 
@@ -132,15 +132,15 @@ _Role:_ Development, training, consulting.
 
 ### Comvel GmbH, Munich — 2016–2020
 
-Relaunch and evolution of the Weg.de / lastminute.com booking portal. Holidays should feel like the trip — even the booking flow.
+Relaunch and further development of the Weg.de / lastminute.com booking portal. The holiday should start with the booking.
 
-_Role:_ Booking portal relaunch, core components, team enablement for ten developers and two designers; fewer bugs, lower bounce and churn, faster iteration — part of the groundwork for the lastminute.com acquisition.
+_Role:_ Core components, coaching for ten developers and two designers. Fewer bugs, lower bounce and churn, faster iteration. Part of the groundwork for the acquisition by lastminute.com.
 
 _Stack:_ Next.js, React, Redux, Webpack, Jest, ES6, CSSNEXT, Node.js.
 
 ### Franz Haniel & Cie. GmbH, Duisburg — 2018, 2020
 
-A digital family history covering 350 years of family and company history.
+350 years of family and company history, told digitally.
 
 _Role:_ UX concept and pitching, alignment with shareholder management, tooling, deployment, QA.
 
@@ -148,13 +148,13 @@ _Stack:_ React, Webpack, Figma, CSS-in-JS, Vercel.
 
 ### Schacht One, Essen — 2018
 
-Training IT and project-management staff in modern web development. Prototyping, feasibility assessment, and hands-on application of modern tooling.
+Training for IT and project-management staff in modern web development: prototyping, feasibility, hands-on work with current tools.
 
 _Topics:_ React, Node.js, UI frameworks, form handling, QA.
 
 ### Glashaus Till Garten GmbH, Medingen — 2015–2017
 
-Online shop for garden culture: accessories, furniture, garden tools. Carrying the physical store's shopping experience over into eCommerce, expanding the range, increasing visibility.
+Online shop for garden culture: accessories, furniture, garden tools. The shop's buying experience brought online, with a wider range and more visibility.
 
 _Role:_ Concept, technical implementation, design lead, team coordination (5 people), social media strategy.
 
@@ -164,7 +164,7 @@ _Stack:_ Oxid eSales, Google Ads, HTML5, JavaScript.
 
 ### SAXOPRINT GmbH, Dresden — 2016
 
-Interactive print preview for the Saxoprint.de print portal. Six hundred very different products — folding tents, wrap-around brochures, books, packaging — all previewed through one unified interaction model.
+Interactive print preview for the Saxoprint.de print portal. Six hundred very different products, from folding tents to packaging, and one way of using them all.
 
 _Stack:_ React, Redux, ES6/7, CSSNEXT, Jest, Enzyme, Webpack, Node.js, Three.js, WebGL.
 
@@ -185,6 +185,8 @@ Supporting the transition of advertising assets into modern HTML5 ads: animation
 _Stack:_ CSS3, Gulp, Node.js, ES6.
 
 ### Earlier work — 2008–2014
+
+Even then, the task was to make complex content understandable and usable: family histories, historical books, whole organisations. The technology is of its time, from Flash to early HTML5.
 
 - **T-Systems MMS, Dresden — 2009–2012, 2014.** Genealogy product: large-scale family tree, originally Flash, later ported to HTML5 with PDF print, Jive integration, mobile support, instant search and filtering. _HTML5, CoffeeScript, Spine MVC, Raphael.js, jQuery, React._
 - **Exelonix GmbH, Dresden — 2013–2014.** Android tablets for seniors — ease of use, remote maintenance by relatives, apps for health, communication, safety, entertainment. _Java, Android, HTTP._

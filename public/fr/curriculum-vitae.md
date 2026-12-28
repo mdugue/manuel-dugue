@@ -1,24 +1,24 @@
 ---
 published: 2021-04-20
-updated: 2026-12-05
+updated: 2026-12-26
 ---
 
 # Curriculum Vitae
 
 ## Profil
 
-Ingénieur produit centré sur les logiciels orientés utilisateur depuis 2004. Spécialiste du web ; polyvalent en UX, architecture de l'information, ingénierie de l'IA agentique et coaching.
+Depuis 2004, je développe des produits numériques en partant toujours des personnes qui travaillent avec : de la première esquisse à l'application livrée, en passant par l'UX, l'architecture de l'information et l'architecture technique.
 
-J'intègre des fonctionnalités LLM et des agents sur mesure dans les équipes produit, via MCP, Agent Skills et les AI SDKs. J'accompagne les équipes sur des stacks résilientes de bout en bout, l'assurance qualité automatisée et les workflows natifs IA. À l'aise là où la stratégie conceptuelle rencontre l'orchestration concrète.
+J'intègre des fonctions LLM et des agents sur mesure dans des produits. Je coache des équipes sur les architectures robustes, l'assurance qualité automatisée et le développement assisté par IA. Ce que je préfère, c'est le moment où un concept devient un produit.
 
 ## Missions sélectionnées
 
-- **Estino GmbH, depuis 2018.** Tableaux de bord B2B pour l'ingénierie automobile : visualisation de signaux, gestion d'entités, conception d'agents. Rythme de startup agile : contact client direct, écoute, priorisation, livraison des bonnes fonctionnalités.
-- **weg.de (désormais groupe lastminute.com), 2016–2020.** Refonte du portail de réservation, composants clés, accompagnement d'une équipe de dix ingénieurs et deux designers. Moins de bugs, rebond et churn en baisse, itération plus rapide, en partie à la base du rachat par lastminute.com.
-- **Barkhausen Institut, depuis 2024.** Architecture résiliente et assurance qualité automatisée pour le portail interne d'un institut de recherche.
-- **Arbres généalogiques, depuis 2020.** Plateforme pour quatre grandes dynasties allemandes. Prise en compte soignée et discrète de la complexité humaine et sociale.
-- **Urahn, depuis 2026.** Mon propre logiciel de généalogie pour macOS, Windows et le navigateur, en application de bureau Tauri ; en chantier depuis novembre 2026, en bêta publique depuis décembre. Hors ligne, sans compte, sans cloud ; lit et écrit le GEDCOM 5.5.1 et 7.0. [urahn.app](https://urahn.app/en/)
-- **Fraunhofer Heinrich-Hertz-Institut, depuis 2025.** Catalogue agent-first pour composants 5G avec gestion du cycle de vie et autorisations fines. Conseil auprès de trois ingénieurs, trois designers et deux responsables côté produit : architecture, livraison, alignement des parties prenantes.
+- **Fraunhofer Heinrich-Hertz-Institut, depuis 2025.** Catalogue de composants 5G avec gestion du cycle de vie et autorisations fines, conçu pour que des agents de code puissent y contribuer. Conseil auprès de trois développeurs, trois designers et deux responsables côté produit : architecture, livraison, coordination.
+- **Arbres généalogiques, depuis 2020.** Plateforme généalogique pour quatre grandes familles allemandes, réalisée avec soin et discrétion.
+- **Urahn, mon propre produit, depuis 2026.** Conserver l'histoire d'une famille sans la confier à une plateforme : une application pour macOS, Windows et le navigateur, née de mon travail sur des arbres généalogiques pour des clients. Sans compte, sans cloud, avec une source pour chaque information. En bêta publique depuis décembre 2026. [urahn.app](https://urahn.app/en/)
+- **Estino GmbH, depuis 2018.** Tableaux de bord B2B pour le développement de véhicules utilitaires : visualisation de signaux et gestion d'entités. Premiers agents en préversion interne. Cycles courts et contact direct avec les clients.
+- **Barkhausen Institut, 2024–2026.** Architecture robuste et assurance qualité automatisée pour le portail interne d'un institut de recherche.
+- **weg.de (désormais groupe lastminute.com), 2016–2020.** Refonte du portail de réservation, composants clés, coaching de dix développeurs et deux designers. Moins de bugs, rebond et churn en baisse, itérations plus rapides. L'une des bases du rachat par lastminute.com.
 
 ## Formation
 
