@@ -60,7 +60,7 @@ de lenguaje. Al abrir la página y cada vez que haces clic en «Regenerar», tu
 navegador solicita un texto a este sitio. Si no hay un texto reciente en
 caché, la solicitud se reenvía a través del Vercel AI Gateway al proveedor del
 modelo elegido (OpenAI, Anthropic o Google). El modelo solo recibe mi
-currículum, mi perfil de habilidades y mis instrucciones; ningún dato sobre
+currículum, mi perfil de habilidades, mis notas y mis instrucciones; ningún dato sobre
 ti. Los textos generados se guardan en la caché de Vercel durante 24 horas
 como máximo y se muestran también a otros visitantes.
 

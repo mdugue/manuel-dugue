@@ -1,6 +1,6 @@
 ---
 published: 2026-10-06
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Notizen
@@ -30,6 +30,7 @@ Was nicht in Lebenslauf und Kompetenzprofil steht. Auch das Selbstporträt auf d
 ## Was ich gerade wissen will
 
 - Wo die Grenzen von Agenten in Produkten liegen und wie Nutzer sie eigentlich verwenden wollen.
+- Ob sich etwas so Unscharfes wie ein guter Ton messen lässt. Diese Website ist mein Versuchsfeld: Sprachmodelle schreiben hier kurze Texte aus meinen Dokumenten. Eine erste Erkenntnis: Mehr Regeln haben die Texte nicht besser werden lassen, ein klares Ziel schon.
 - Ob sich aus offenen Geodaten ein digitaler Zwilling von Dresden bauen lässt, der schön ist, ohne fotorealistisch zu sein.
 - Und privat: wohin ich mit dem Rennrad wann fahren kann, also welche Pässe und Anstiege in den Alpen, im Erzgebirge oder auf Mallorca gerade gut fahrbar sind.
 

@@ -57,7 +57,7 @@ language model. When you open the page, and each time you click "Regenerate",
 your browser requests a text from this website. If no recent text is cached,
 the request is forwarded via the Vercel AI Gateway to the provider of the
 selected model (OpenAI, Anthropic or Google). The model only receives my CV,
-my skill profile and my instructions — no data about you. The finished texts
+my skill profile, my notes and my instructions — no data about you. The finished texts
 are cached at Vercel for up to 24 hours and shown to other visitors as well.
 
 To prevent abuse and unnecessary costs, the website accepts only a limited

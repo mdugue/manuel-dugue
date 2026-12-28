@@ -116,7 +116,7 @@ The goal: a possible client who has never heard of the project understands in on
 
 "Dashboard prototype for live camera streams from inside running furnaces, with metrics taken from the images" is right.
 
-The self-portrait on the home page is a different kind of text with its own goal, see `i18n/self-presentation-prompt.ts`. Its briefs repeat facts from the documents (dates, clients, status), so update them when those change.
+The self-portrait on the home page is a different kind of text with its own goal, see `i18n/self-presentation-prompt.ts`. It is generated from the skill profile, the CV and the notes, so a change here reaches it by itself. Bump the self-presentation revision in `lib/ai-cache.ts` to refresh it at once.
 
 ## Formatting rules (enforce automatically)
 

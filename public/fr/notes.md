@@ -1,6 +1,6 @@
 ---
 published: 2026-10-06
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Notes
@@ -30,6 +30,7 @@ Ce qui ne figure ni dans le CV ni dans le profil de compétences. L'autoportrait
 ## Ce que je cherche à savoir
 
 - Où se situent les limites des agents dans les produits, et comment les utilisateurs veulent vraiment s'en servir.
+- Si l'on peut mesurer quelque chose d'aussi flou qu'un ton juste. Ce site est mon terrain d'essai : des modèles de langage y écrivent de courts textes à partir de mes documents. Premier constat : ajouter des règles n'a pas amélioré les textes, un objectif clair, si.
 - Si l'on peut tirer des données géographiques ouvertes un jumeau numérique de Dresde qui soit beau sans être photoréaliste.
 - Et côté privé, où aller avec le vélo de route, et quand, c'est-à-dire quels cols et montées des Alpes, des monts Métallifères ou de Majorque sont praticables en ce moment.
 

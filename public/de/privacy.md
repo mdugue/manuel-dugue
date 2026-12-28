@@ -60,8 +60,8 @@ Sprachmodell. Beim Aufruf der Seite und bei jedem Klick auf „Neu generieren“
 fragt Ihr Browser dafür einen Text bei dieser Website an. Liegt kein aktueller
 Text im Zwischenspeicher, wird die Anfrage über das Vercel AI Gateway an den
 Anbieter des gewählten Modells (OpenAI, Anthropic oder Google) weitergeleitet.
-Das Modell erhält nur meinen Lebenslauf, mein Kompetenzprofil und meine
-Anweisungen — keine Daten über Sie. Die fertigen Texte werden bis zu
+Das Modell erhält nur meinen Lebenslauf, mein Kompetenzprofil, meine Notizen
+und meine Anweisungen — keine Daten über Sie. Die fertigen Texte werden bis zu
 24 Stunden bei Vercel zwischengespeichert und auch anderen Besuchern angezeigt.
 
 Um Missbrauch und unnötige Kosten zu vermeiden, nimmt die Website pro

@@ -1,6 +1,6 @@
 ---
 published: 2026-10-06
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Notes
@@ -30,6 +30,7 @@ What isn't in the CV or the skill profile. The self-portrait on the home page dr
 ## What I want to find out
 
 - Where the limits of agents in products lie, and how people actually want to use them.
+- Whether something as vague as a good tone can be measured. This website is my test bed: language models write short texts here from my documents. One early finding: more rules didn't make the texts better, a clear goal did.
 - Whether open geodata can make a digital twin of Dresden that is beautiful without being photorealistic.
 - And outside work: where to take the road bike, and when. In other words, which passes and climbs in the Alps, the Ore Mountains or on Mallorca are rideable right now.
 

@@ -1,6 +1,6 @@
 ---
 published: 2026-10-06
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Notas
@@ -30,6 +30,7 @@ Lo que no está en el currículum ni en el perfil de habilidades. El autorretrat
 ## Lo que quiero averiguar
 
 - Dónde están los límites de los agentes en los productos y cómo quieren usarlos de verdad las personas.
+- Si se puede medir algo tan difuso como un buen tono. Esta web es mi campo de pruebas: aquí los modelos de lenguaje escriben textos breves a partir de mis documentos. Una primera conclusión: más reglas no mejoraron los textos, un objetivo claro sí.
 - Si con datos geográficos abiertos se puede hacer un gemelo digital de Dresde que sea bonito sin ser fotorrealista.
 - Y en lo personal, adónde ir con la bici de carretera, y cuándo, es decir, qué puertos y subidas de los Alpes, los Montes Metálicos o Mallorca se pueden subir ahora mismo.
 
