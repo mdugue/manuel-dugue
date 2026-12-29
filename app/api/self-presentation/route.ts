@@ -1,26 +1,8 @@
-import {
-  createTextStreamResponse,
-  generateText,
-  streamText,
-  toTextStream,
-} from "ai";
-import type { ModelMessage } from "ai";
+import { createTextStreamResponse, streamText, toTextStream } from "ai";
 
-import { readMarkdownSource } from "@/app/components/markdown-source";
-import {
-  aiModelSettings,
-  aiModelsThatReviseDraft,
-  isAiModelId,
-} from "@/i18n/ai-models";
-import type { AiModelId } from "@/i18n/ai-models";
+import { aiModelSettings, isAiModelId } from "@/i18n/ai-models";
 import { hasLocale } from "@/i18n/config";
 import type { Locale } from "@/i18n/config";
-import {
-  buildSelfPresentationBriefPrompt,
-  buildSelfPresentationInstructions,
-  buildSelfPresentationPrompt,
-  buildSelfPresentationReview,
-} from "@/i18n/self-presentation-prompt";
 import { readAiCacheText, writeAiCacheText } from "@/lib/ai-cache";
 import { checkRateLimit, rateLimited } from "@/lib/rate-limit";
 import {
@@ -28,32 +10,9 @@ import {
   selfPresentationAngle,
   selfPresentationDay,
 } from "@/lib/self-presentation-angle";
+import { prepareSelfPresentation } from "@/lib/self-presentation-writer";
 
 export const maxDuration = 60;
-
-// Leave the streamed answer enough of the function's time when the steps
-// before it are slow.
-const BRIEF_TIMEOUT_MS = 20_000;
-const DRAFT_TIMEOUT_MS = 15_000;
-
-// A step whose text feeds the next call instead of the visitor. Returns an
-// empty string when it fails or runs out of time.
-async function writeStep(options: {
-  instructions?: string;
-  messages: ModelMessage[];
-  model: AiModelId;
-  timeout: number;
-}): Promise<string> {
-  try {
-    const { text } = await generateText({
-      ...aiModelSettings[options.model],
-      ...options,
-    });
-    return text.trim();
-  } catch {
-    return "";
-  }
-}
 
 export async function POST(req: Request) {
   const rate = await checkRateLimit("self-presentation", req);
@@ -118,56 +77,17 @@ export async function POST(req: Request) {
     });
   }
 
-  const [cv, skills, notes] = await Promise.all([
-    readMarkdownSource("curriculum-vitae", locale),
-    readMarkdownSource("skill-profile", locale),
-    readMarkdownSource("notes", locale),
-  ]);
-  const brief = await writeStep({
-    messages: [
-      {
-        content: buildSelfPresentationBriefPrompt(angle, focus, {
-          cv: cv.body,
-          notes: notes.body,
-          skills: skills.body,
-        }),
-        role: "user",
-      },
-    ],
-    model,
-    timeout: BRIEF_TIMEOUT_MS,
-  });
-  if (!brief) {
+  let prepared: Awaited<ReturnType<typeof prepareSelfPresentation>>;
+  try {
+    prepared = await prepareSelfPresentation({ angle, focus, locale, model });
+  } catch {
     return new Response("no brief", { status: 502 });
-  }
-
-  const instructions = buildSelfPresentationInstructions(locale, angle);
-  const messages: ModelMessage[] = [
-    {
-      content: buildSelfPresentationPrompt(locale, angle, brief),
-      role: "user",
-    },
-  ];
-  // Without a draft, the streamed call writes the text in one pass.
-  const draft = aiModelsThatReviseDraft.has(model)
-    ? await writeStep({
-        instructions,
-        messages,
-        model,
-        timeout: DRAFT_TIMEOUT_MS,
-      })
-    : "";
-  if (draft) {
-    messages.push(
-      { content: draft, role: "assistant" },
-      { content: buildSelfPresentationReview(locale), role: "user" }
-    );
   }
 
   const result = streamText({
     ...aiModelSettings[model],
-    instructions,
-    messages,
+    instructions: prepared.instructions,
+    messages: prepared.messages,
     model,
     onEnd: async ({ text }) => {
       if (pinnedAngle) {
