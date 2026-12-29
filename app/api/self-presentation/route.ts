@@ -36,29 +36,18 @@ export const maxDuration = 60;
 const BRIEF_TIMEOUT_MS = 20_000;
 const DRAFT_TIMEOUT_MS = 15_000;
 
-// Reads the documents and picks what the text is about.
-async function writeBrief(model: AiModelId, prompt: string): Promise<string> {
-  const { text } = await generateText({
-    ...aiModelSettings[model],
-    model,
-    prompt,
-    timeout: BRIEF_TIMEOUT_MS,
-  });
-  return text.trim();
-}
-
-// The draft for models that revise it before streaming. A slow or failed
-// draft is skipped, and the streamed call then writes the text in one pass.
-async function writeDraft(options: {
-  instructions: string;
+// A step whose text feeds the next call instead of the visitor. Returns an
+// empty string when it fails or runs out of time.
+async function writeStep(options: {
+  instructions?: string;
   messages: ModelMessage[];
   model: AiModelId;
+  timeout: number;
 }): Promise<string> {
   try {
     const { text } = await generateText({
       ...aiModelSettings[options.model],
       ...options,
-      timeout: DRAFT_TIMEOUT_MS,
     });
     return text.trim();
   } catch {
@@ -134,19 +123,20 @@ export async function POST(req: Request) {
     readMarkdownSource("skill-profile", locale),
     readMarkdownSource("notes", locale),
   ]);
-  let brief = "";
-  try {
-    brief = await writeBrief(
-      model,
-      buildSelfPresentationBriefPrompt(angle, focus, {
-        cv: cv.body,
-        notes: notes.body,
-        skills: skills.body,
-      })
-    );
-  } catch {
-    // Handled below, like an empty brief.
-  }
+  const brief = await writeStep({
+    messages: [
+      {
+        content: buildSelfPresentationBriefPrompt(angle, focus, {
+          cv: cv.body,
+          notes: notes.body,
+          skills: skills.body,
+        }),
+        role: "user",
+      },
+    ],
+    model,
+    timeout: BRIEF_TIMEOUT_MS,
+  });
   if (!brief) {
     return new Response("no brief", { status: 502 });
   }
@@ -158,8 +148,14 @@ export async function POST(req: Request) {
       role: "user",
     },
   ];
+  // Without a draft, the streamed call writes the text in one pass.
   const draft = aiModelsThatReviseDraft.has(model)
-    ? await writeDraft({ instructions, messages, model })
+    ? await writeStep({
+        instructions,
+        messages,
+        model,
+        timeout: DRAFT_TIMEOUT_MS,
+      })
     : "";
   if (draft) {
     messages.push(

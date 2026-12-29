@@ -30,7 +30,7 @@ export const aiModelSettings: Partial<Record<AiModelId, AiModelSettings>> = {
   "google/gemini-helium": { reasoning: "low", temperature: 0.85 },
 };
 
-// Models that write a draft and then check it against the prompt's rules in
+// Models that write a draft and then check it against the brief in
 // a second pass before the text is streamed. Gemini's short thinking skips
 // that check and otherwise adds reasons, general claims and punchlines.
 export const aiModelsThatReviseDraft: ReadonlySet<AiModelId> = new Set([

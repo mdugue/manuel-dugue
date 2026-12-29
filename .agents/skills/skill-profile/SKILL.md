@@ -16,7 +16,7 @@ Guardrails, conventions, and the exact template for editing the Skill Profile do
 | FR     | `public/fr/skill-profile.md`          |
 | ES     | `public/es/skill-profile.md`          |
 
-The CV is a separate document (`public/{lang}/curriculum-vitae.md`) — do not touch it unless the user explicitly asks.
+The CV is a separate document (`public/{lang}/curriculum-vitae.md`) — do not touch it unless the user explicitly asks. The exception is the opener, which both share (see "Tune the opener").
 
 Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `app/[lang]/skill-profile/pdf/route.tsx` (PDF). Supported markdown is GFM — tables, headings H1–H4, bullet lists, bold, italic, inline code, links, thematic breaks. **H1 is hidden in both renderers.** Avoid HTML escapes.
 
@@ -40,7 +40,7 @@ Rendering pipeline, for reference: `app/[lang]/skill-profile/page.tsx` (web), `a
 - Closed engagements come next, ordered by the **most recent year of activity descending**.
 - Within the same year, preserve the existing relative order unless there's a reason to change.
 
-When adding a project, walk the list and decide exactly where it slots before editing. If adding a 2024 closed project, it goes after the last ongoing entry (currently Estino, since 2018) and after Barkhausen Institut (closed mid-2026).
+When adding a project, walk the list and decide exactly where it slots before editing.
 
 ## Project entry template
 
@@ -98,7 +98,7 @@ When translating:
 - **Rewrite, don't transliterate.** Each locale gets a version that sounds native.
 - **Keep tech names in English** (Next.js, Drizzle ORM, PostgreSQL, Playwright, Vercel AI SDK, Claude Code, Cursor, MCP, Agent Skills, SGLang, OpenRouter).
 - **"Agentic & AI" is partially translated**: `Agentic & KI` (DE), `Agentic & IA` (FR), `Agentic & IA` (ES). We kept "Agentic" in English because no established German/French/Spanish term exists yet.
-- **"since 2008"** becomes `seit 2008` / `depuis 2008` / `desde 2008`.
+- **"since YYYY"** becomes `seit YYYY` / `depuis YYYY` / `desde YYYY`.
 - **Cities with exonyms**: Munich is OK, but the company's registered address wins for proper nouns. We use `Duisburg` in all four locales (not `Duisbourg`), `Dresden` / `Dresde`, `München` / `Munich` / `Múnich`, `Hamburg` / `Hambourg` / `Hamburgo` by locale.
 
 ## Opener
