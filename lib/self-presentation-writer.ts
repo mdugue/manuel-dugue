@@ -19,34 +19,18 @@ import type { SelfPresentationAngle } from "@/lib/self-presentation-angle";
 const BRIEF_TIMEOUT_MS = 20_000;
 const DRAFT_TIMEOUT_MS = 15_000;
 
-// Reads the documents and picks what the text is about.
-async function writeBrief(model: AiModelId, prompt: string): Promise<string> {
-  const { text } = await generateText({
-    ...aiModelSettings[model],
-    model,
-    prompt,
-    timeout: BRIEF_TIMEOUT_MS,
-  });
-  return text.trim();
-}
-
-// The draft for models that revise it before streaming. A slow or failed
-// draft is skipped, and the final call then writes the text in one pass.
-async function writeDraft(options: {
-  instructions: string;
+// A step whose text feeds the next call instead of the visitor.
+async function writeStep(options: {
+  instructions?: string;
   messages: ModelMessage[];
   model: AiModelId;
+  timeout: number;
 }): Promise<string> {
-  try {
-    const { text } = await generateText({
-      ...aiModelSettings[options.model],
-      ...options,
-      timeout: DRAFT_TIMEOUT_MS,
-    });
-    return text.trim();
-  } catch {
-    return "";
-  }
+  const { text } = await generateText({
+    ...aiModelSettings[options.model],
+    ...options,
+  });
+  return text.trim();
 }
 
 /**
@@ -69,14 +53,20 @@ export async function prepareSelfPresentation({
     readMarkdownSource("skill-profile", locale),
     readMarkdownSource("notes", locale),
   ]);
-  const brief = await writeBrief(
+  const brief = await writeStep({
+    messages: [
+      {
+        content: buildSelfPresentationBriefPrompt(angle, focus, {
+          cv: cv.body,
+          notes: notes.body,
+          skills: skills.body,
+        }),
+        role: "user",
+      },
+    ],
     model,
-    buildSelfPresentationBriefPrompt(angle, focus, {
-      cv: cv.body,
-      notes: notes.body,
-      skills: skills.body,
-    })
-  );
+    timeout: BRIEF_TIMEOUT_MS,
+  });
   if (!brief) {
     throw new Error("The model wrote an empty brief");
   }
@@ -88,8 +78,15 @@ export async function prepareSelfPresentation({
       role: "user",
     },
   ];
+  // A slow or failed draft is skipped, and the final call then writes the text
+  // in one pass.
   const draft = aiModelsThatReviseDraft.has(model)
-    ? await writeDraft({ instructions, messages, model })
+    ? await writeStep({
+        instructions,
+        messages,
+        model,
+        timeout: DRAFT_TIMEOUT_MS,
+      }).catch(() => "")
     : "";
   if (draft) {
     messages.push(

@@ -1,7 +1,7 @@
 import { aiModels } from "@/i18n/ai-models";
 import type { AiModelId } from "@/i18n/ai-models";
 
-/** The question a self-portrait answers. Briefs live in i18n/self-presentation-prompt.ts. */
+/** The angle a self-portrait is written from. Its questions live in i18n/self-presentation-prompt.ts. */
 export const selfPresentationAngles = [
   "theme",
   "path",
